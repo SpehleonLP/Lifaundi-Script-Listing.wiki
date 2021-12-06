@@ -12,7 +12,11 @@
 
 [dictionary](dictionary)
 
+[future](future)
+
 [grid](grid)
+
+[promise](promise)
 
 ### Math
 [box2F](box2F)
@@ -92,8 +96,4 @@
 [SpriteComponent](SpriteComponent)
 
 [TextComponent](TextComponent)
-
-[future](future)
-
-[promise](promise)
 

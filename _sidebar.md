@@ -14,9 +14,10 @@
 
 [grid](grid)
 
-### quat
 ### Math
 [box2F](box2F)
+
+[quat](quat)
 
 [vec2](vec2)
 
@@ -37,8 +38,6 @@
 
 [UI::MouseEvent](UI__MouseEvent)
 
-[quat](quat)
-
  --- 
 [Agent](Agent)
 
@@ -55,8 +54,6 @@
 [Creature](Creature)
 
 [EmitterComponent](EmitterComponent)
-
-[Future](Future)
 
 [GameObject](GameObject)
 
@@ -84,8 +81,6 @@
 
 [PortComponent](PortComponent)
 
-[Promise](Promise)
-
 [Regex](Regex)
 
 [Fluid::Reservoir](Fluid__Reservoir)
@@ -97,4 +92,8 @@
 [SpriteComponent](SpriteComponent)
 
 [TextComponent](TextComponent)
+
+[future](future)
+
+[promise](promise)
 

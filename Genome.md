@@ -57,3 +57,15 @@
 | Old | 6 |  |
 | Ancient | 7 |  |
 
+# Age
+| Name | Value | Description |
+| --- | --- | --- |
+| Embryo | 0 |  |
+| Infant | 1 |  |
+| Child | 2 |  |
+| Adolescent | 3 |  |
+| Youth | 4 |  |
+| Adult | 5 |  |
+| Old | 6 |  |
+| Ancient | 7 |  |
+

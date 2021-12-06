@@ -20,18 +20,9 @@
 
 [regex](regex)
 
-### Render Components
-[EmitterComponent](EmitterComponent)
+[math](math)
 
-[InstancedMeshComponent](InstancedMeshComponent)
-
-[MeshComponent](MeshComponent)
-
-[ScreenComponent](ScreenComponent)
-
-[SpriteComponent](SpriteComponent)
-
-[TextComponent](TextComponent)
+[UI](UI)
 
 ### Math
 [box2F](box2F)
@@ -54,6 +45,23 @@
 [LightComponent](LightComponent)
 
 [PortComponent](PortComponent)
+
+### Render Components
+[EmitterComponent](EmitterComponent)
+
+[InstancedMeshComponent](InstancedMeshComponent)
+
+[MeshComponent](MeshComponent)
+
+[ScreenComponent](ScreenComponent)
+
+[SpriteComponent](SpriteComponent)
+
+[TextComponent](TextComponent)
+
+[Debug](Debug)
+
+[Settings::Graphics](Settings_:_:Graphics)
 
 ### No module.
 [CollisionData](CollisionData)

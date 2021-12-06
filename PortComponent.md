@@ -83,3 +83,13 @@
 | ElectricConnector | 4 |  |
 | FluidConnector | 5 |  |
 
+# PortType
+| Name | Value | Description |
+| --- | --- | --- |
+| Boolean | 0 |  |
+| Decimal | 1 |  |
+| Integer | 2 |  |
+| Fluid | 3 |  |
+| ElectricConnector | 4 |  |
+| FluidConnector | 5 |  |
+

@@ -30,3 +30,11 @@ e.g. 'object << genome'; loads genome into the object, (assuming object has no g
 | Plant | 2 |  |
 | Critter | 3 |  |
 
+# Type
+| Name | Value | Description |
+| --- | --- | --- |
+| Creature | 0 |  |
+| Texture | 1 |  |
+| Plant | 2 |  |
+| Critter | 3 |  |
+

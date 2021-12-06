@@ -55,3 +55,74 @@ Used to load a metaroom from a file.
 
 **[Atmosphere](Atmosphere "")@ atmosphere**
 
+### Global Functions
+**[Metaroom](Metaroom "")@ Get([Location](Location ""))**
+
+**[Metaroom](Metaroom "")@ Get([GameObject](GameObject "")@)**
+
+**[Metaroom](Metaroom "")@ GetIfLoaded([string](string ""))**
+
+**[Metaroom](Metaroom "")@ CreateIfNotLoaded([string](string ""), [string](string "") RoomSystem = "", [string](string "") Background = "")**
+
+**[Metaroom](Metaroom "")@ GetOrCreate([string](string ""), [string](string "") RoomSystem = "", [string](string "") Background = "")**
+
+**bool IsConnected(const [Metaroom](Metaroom "")@, const [Metaroom](Metaroom "")@)**
+
+**bool Connect([Metaroom](Metaroom "")@, [Metaroom](Metaroom "")@, [Direction](Direction "") direction, [Alignment](Alignment "") alignment = Alignment :: Center, int offset = 0)**
+
+**bool Disconnect([Metaroom](Metaroom "")@, [Metaroom](Metaroom "")@)**
+
+**bool DisconnectAll([Metaroom](Metaroom "")@)**
+
+**[box2F](box2F "") GetConnectedAABB(const [Metaroom](Metaroom "")@, const [Metaroom](Metaroom "")@)**
+
+**bool CreateSmellLink([Metaroom](Metaroom "")@, int, [Metaroom](Metaroom "")@, int, float)**
+
+**bool DestroySmellLink([Metaroom](Metaroom "")@, int, [Metaroom](Metaroom "")@, int)**
+
+# Direction
+| Name | Value | Description |
+| --- | --- | --- |
+| Left | 0 |  |
+| Right | 1 |  |
+| Top | 2 |  |
+| Bottom | 3 |  |
+| West | 0 |  |
+| East | 1 |  |
+| North | 2 |  |
+| South | 3 |  |
+| Up | 2 |  |
+| Down | 3 |  |
+
+# Alignment
+| Name | Value | Description |
+| --- | --- | --- |
+| Left | 0 |  |
+| Top | 0 |  |
+| Center | 1 |  |
+| Right | 2 |  |
+| Bottom | 2 |  |
+
+# Direction
+| Name | Value | Description |
+| --- | --- | --- |
+| Left | 0 |  |
+| Right | 1 |  |
+| Top | 2 |  |
+| Bottom | 3 |  |
+| West | 0 |  |
+| East | 1 |  |
+| North | 2 |  |
+| South | 3 |  |
+| Up | 2 |  |
+| Down | 3 |  |
+
+# Alignment
+| Name | Value | Description |
+| --- | --- | --- |
+| Left | 0 |  |
+| Top | 0 |  |
+| Center | 1 |  |
+| Right | 2 |  |
+| Bottom | 2 |  |
+

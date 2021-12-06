@@ -34,7 +34,7 @@
 
 **[string](string "") animation**
 
-**[Regex](Regex "")@ animation**
+**const [Regex](Regex "")@ animation**
 
 **bool isDecal**
 

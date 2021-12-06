@@ -4,13 +4,13 @@
 **const_weakref(const T@)**
 
 ### Methods
-**const T@ opImplCast() const**
+**const T@ @= const [const_weakref](const_weakref "")<T>**
 
 **const T@ get() const**
 
 **[const_weakref](const_weakref "")<T>&inout opHndlAssign(const [const_weakref](const_weakref "")<T>)**
 
-**[const_weakref](const_weakref "")<T>&inout opAssign(const [const_weakref](const_weakref "")<T>)**
+**[const_weakref](const_weakref "")<T>&inout = [const_weakref](const_weakref "")<T> *=* const [const_weakref](const_weakref "")<T>**
 
 **bool opEquals(const [const_weakref](const_weakref "")<T>) const**
 

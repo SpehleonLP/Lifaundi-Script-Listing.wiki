@@ -60,7 +60,7 @@
 **bool IsPortOutput(const [string](string "")) const**
 
 ### Properties
-**uint noConnections**
+**const uint noConnections**
 
 **uint noInputs**
 

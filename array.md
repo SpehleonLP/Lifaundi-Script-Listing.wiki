@@ -6,11 +6,11 @@
 **array(uint length, const T value)**
 
 ### Methods
-**T&inout opIndex(uint index)**
+**T&inout = [array](array "")<T>*[uint index]***
 
-**const T&inout opIndex(uint index) const**
+**const T&inout = const [array](array "")<T>*[uint index]***
 
-**[array](array "")<T>&inout opAssign(const [array](array "")<T>)**
+**[array](array "")<T>&inout = [array](array "")<T> *=* const [array](array "")<T>**
 
 **void insertAt(uint index, const T value)**
 

@@ -5,7 +5,7 @@
 
 **bool empty() const**
 
-**void opShl\_r([GameObject](GameObject "")@)**
+**void = [GameObject](GameObject "")@ *<<* [GenomeSlot](GenomeSlot "")**
 e.g. 'object << genome'; loads genome into the object, (assuming object has no genome set).  Blocking.
 **[Future](Future "")<T>@ initialConcentrations() const**
 

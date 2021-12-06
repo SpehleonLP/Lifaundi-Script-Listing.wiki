@@ -1,7 +1,7 @@
 ### Overview
 Used to load a metaroom from a file.
 ### Methods
-**[Location](Location "") opImplConv() const**
+**[Location](Location "") = const [Metaroom](Metaroom "")**
 
 **int size() const**
 

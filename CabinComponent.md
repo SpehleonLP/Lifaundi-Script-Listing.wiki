@@ -32,7 +32,7 @@
 
 **[vec2](vec2 "") offset**
 
-**void offet**
+**const void offet**
 
 **[vec2](vec2 "") size**
 

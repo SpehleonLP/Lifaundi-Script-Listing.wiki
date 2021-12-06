@@ -6,25 +6,25 @@
 **datetime(uint, uint, uint, uint = 0, uint = 0, uint = 0)**
 
 ### Methods
-**[datetime](datetime "")&inout opAssign(const [datetime](datetime ""))**
+**[datetime](datetime "")&inout = [datetime](datetime "") *=* const [datetime](datetime "")**
 
 **bool setDate(uint year, uint month, uint day)**
 
 **bool setTime(uint hour, uint minute, uint second)**
 
-**double opSub(const [datetime](datetime "")) const**
+**double = const [datetime](datetime "") *-* const [datetime](datetime "")**
 
-**[datetime](datetime "") opAdd(int64 seconds) const**
+**[datetime](datetime "") = const [datetime](datetime "") *+* int64**
 
-**[datetime](datetime "") opAdd\_r(int64 seconds) const**
+**[datetime](datetime "") = int64 *+* const [datetime](datetime "")**
 
-**[datetime](datetime "")&inout opAddAssign(int64 seconds)**
+**[datetime](datetime "")&inout = [datetime](datetime "") *+=* int64**
 
-**[datetime](datetime "") opSub(int64 seconds) const**
+**[datetime](datetime "") = const [datetime](datetime "") *-* int64**
 
-**[datetime](datetime "") opSub\_r(int64 seconds) const**
+**[datetime](datetime "") = int64 *-* const [datetime](datetime "")**
 
-**[datetime](datetime "")&inout opSubAssign(int64 seconds)**
+**[datetime](datetime "")&inout = [datetime](datetime "") *-=* int64**
 
 **bool opEquals(const [datetime](datetime "")) const**
 

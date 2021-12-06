@@ -28,7 +28,7 @@
 
 **bool dead**
 
-**float latency**
+**const float latency**
 
 **int age**
 

@@ -16,34 +16,34 @@ w = cos(angle/2)
 **quat([quat](quat ""))**
 
 ### Methods
-**[quat](quat "") opAdd(const [quat](quat "")) const**
+**[quat](quat "") = const [quat](quat "") *+* const [quat](quat "")**
 
-**[quat](quat "") opMul(const [quat](quat "")) const**
+**[quat](quat "") = const [quat](quat "") *\** const [quat](quat "")**
 
-**[vec3](vec3 "") opMul(const [vec3](vec3 "")) const**
+**[vec3](vec3 "") = const [quat](quat "") *\** const [vec3](vec3 "")**
 
-**[vec4](vec4 "") opMul(const [vec4](vec4 "")) const**
+**[vec4](vec4 "") = const [quat](quat "") *\** const [vec4](vec4 "")**
 
-**[quat](quat "")&inout opAddAssign(const [quat](quat "")) const**
+**[quat](quat "")&inout = const [quat](quat "") *+=* const [quat](quat "")**
 
-**[quat](quat "")&inout opMulAssign(const [quat](quat "")) const**
+**[quat](quat "")&inout = const [quat](quat "") *\*=* const [quat](quat "")**
 
-**[quat](quat "") opMul(float) const**
+**[quat](quat "") = const [quat](quat "") *\** float**
 
-**[quat](quat "") opDiv(float) const**
+**[quat](quat "") = const [quat](quat "") */* float**
 
-**[quat](quat "")&inout opMulAssign(float) const**
+**[quat](quat "")&inout = const [quat](quat "") *\*=* float**
 
-**[quat](quat "")&inout opDivAssign(float) const**
+**[quat](quat "")&inout = const [quat](quat "") */=* float**
 
-**[quat](quat "") opMul\_r(float) const**
+**[quat](quat "") = float *\** const [quat](quat "")**
 
 ### Properties
-**float x**
+**const float x**
 
-**float y**
+**const float y**
 
-**float z**
+**const float z**
 
-**float w**
+**const float w**
 

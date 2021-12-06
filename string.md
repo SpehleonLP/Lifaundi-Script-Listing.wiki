@@ -6,15 +6,15 @@
 **string(?, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
 
 ### Methods
-**[string](string "")&inout opAssign(const [string](string ""))**
+**[string](string "")&inout = [string](string "") *=* const [string](string "")**
 
-**[string](string "")&inout opAddAssign(const [string](string ""))**
+**[string](string "")&inout = [string](string "") *+=* const [string](string "")**
 
 **bool opEquals(const [string](string "")) const**
 
 **int opCmp(const [string](string "")) const**
 
-**[string](string "") opAdd(const [string](string "")) const**
+**[string](string "") = const [string](string "") *+* const [string](string "")**
 
 **uint length() const**
 
@@ -22,49 +22,49 @@
 
 **bool isEmpty() const**
 
-**uint8&inout opIndex(uint)**
+**uint8&inout = [string](string "")*[uint]***
 
-**const uint8&inout opIndex(uint) const**
+**const uint8&inout = const [string](string "")*[uint]***
 
-**[string](string "")&inout opAssign(double)**
+**[string](string "")&inout = [string](string "") *=* double**
 
-**[string](string "")&inout opAddAssign(double)**
+**[string](string "")&inout = [string](string "") *+=* double**
 
-**[string](string "") opAdd(double) const**
+**[string](string "") = const [string](string "") *+* double**
 
-**[string](string "") opAdd\_r(double) const**
+**[string](string "") = double *+* const [string](string "")**
 
-**[string](string "")&inout opAssign(float)**
+**[string](string "")&inout = [string](string "") *=* float**
 
-**[string](string "")&inout opAddAssign(float)**
+**[string](string "")&inout = [string](string "") *+=* float**
 
-**[string](string "") opAdd(float) const**
+**[string](string "") = const [string](string "") *+* float**
 
-**[string](string "") opAdd\_r(float) const**
+**[string](string "") = float *+* const [string](string "")**
 
-**[string](string "")&inout opAssign(int64)**
+**[string](string "")&inout = [string](string "") *=* int64**
 
-**[string](string "")&inout opAddAssign(int64)**
+**[string](string "")&inout = [string](string "") *+=* int64**
 
-**[string](string "") opAdd(int64) const**
+**[string](string "") = const [string](string "") *+* int64**
 
-**[string](string "") opAdd\_r(int64) const**
+**[string](string "") = int64 *+* const [string](string "")**
 
-**[string](string "")&inout opAssign(uint64)**
+**[string](string "")&inout = [string](string "") *=* uint64**
 
-**[string](string "")&inout opAddAssign(uint64)**
+**[string](string "")&inout = [string](string "") *+=* uint64**
 
-**[string](string "") opAdd(uint64) const**
+**[string](string "") = const [string](string "") *+* uint64**
 
-**[string](string "") opAdd\_r(uint64) const**
+**[string](string "") = uint64 *+* const [string](string "")**
 
-**[string](string "")&inout opAssign(bool)**
+**[string](string "")&inout = [string](string "") *=* bool**
 
-**[string](string "")&inout opAddAssign(bool)**
+**[string](string "")&inout = [string](string "") *+=* bool**
 
-**[string](string "") opAdd(bool) const**
+**[string](string "") = const [string](string "") *+* bool**
 
-**[string](string "") opAdd\_r(bool) const**
+**[string](string "") = bool *+* const [string](string "")**
 
 **[string](string "") substr(uint start = 0, int count = - 1) const**
 

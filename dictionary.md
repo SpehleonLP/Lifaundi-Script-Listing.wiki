@@ -2,7 +2,7 @@
 **dictionary()**
 
 ### Methods
-**[dictionary](dictionary "")&inout opAssign(const [dictionary](dictionary ""))**
+**[dictionary](dictionary "")&inout = [dictionary](dictionary "") *=* const [dictionary](dictionary "")**
 
 **void set(const [string](string ""), const ?)**
 
@@ -28,9 +28,9 @@
 
 **[array](array "")<T>@ getKeys() const**
 
-**[dictionaryValue](dictionaryValue "")&inout opIndex(const [string](string ""))**
+**[dictionaryValue](dictionaryValue "")&inout = [dictionary](dictionary "")*[const [string](string "")]***
 
-**const [dictionaryValue](dictionaryValue "")&inout opIndex(const [string](string "")) const**
+**const [dictionaryValue](dictionaryValue "")&inout = const [dictionary](dictionary "")*[const [string](string "")]***
 
 **bool empty() const**
 

@@ -6,9 +6,9 @@
 **grid(uint, uint, const T)**
 
 ### Methods
-**T&inout opIndex(uint, uint)**
+**T&inout = [grid](grid "")<T>*[uint, uint]***
 
-**const T&inout opIndex(uint, uint) const**
+**const T&inout = const [grid](grid "")<T>*[uint, uint]***
 
 **void resize(uint width, uint height)**
 

@@ -8,7 +8,7 @@
 **any(const double)**
 
 ### Methods
-**[any](any "")&inout opAssign([any](any ""))**
+**[any](any "")&inout = [any](any "") *=* [any](any "")**
 
 **void store(?)**
 

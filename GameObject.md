@@ -24,7 +24,7 @@
 
 **bool get\_IsPaused()**
 
-**[ScriptObject](ScriptObject "")@ opImplCast()**
+**[ScriptObject](ScriptObject "")@ @= [GameObject](GameObject "")**
 
 **[GameObject](GameObject "")@ clone()**
 
@@ -109,7 +109,7 @@
 **void clearSmell(int = - 1)**
 
 ### Properties
-**float timerPeriod**
+**const float timerPeriod**
 
 **float density**
 

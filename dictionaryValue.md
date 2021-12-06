@@ -2,23 +2,23 @@
 **dictionaryValue()**
 
 ### Methods
-**[dictionaryValue](dictionaryValue "")&inout opAssign(const [dictionaryValue](dictionaryValue ""))**
+**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* const [dictionaryValue](dictionaryValue "")**
 
 **[dictionaryValue](dictionaryValue "")&inout opHndlAssign(const ?)**
 
 **[dictionaryValue](dictionaryValue "")&inout opHndlAssign(const [dictionaryValue](dictionaryValue ""))**
 
-**[dictionaryValue](dictionaryValue "")&inout opAssign(const ?)**
+**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* const ?**
 
-**[dictionaryValue](dictionaryValue "")&inout opAssign(double)**
+**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* double**
 
-**[dictionaryValue](dictionaryValue "")&inout opAssign(int64)**
+**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* int64**
 
 **void opCast(?&out)**
 
 **void opConv(?&out)**
 
-**int64 opConv()**
+**int64 = *int64*([dictionaryValue](dictionaryValue ""))**
 
-**double opConv()**
+**double = *double*([dictionaryValue](dictionaryValue ""))**
 

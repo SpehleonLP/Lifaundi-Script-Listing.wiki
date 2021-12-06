@@ -2,7 +2,7 @@
 **ScriptObject()**
 
 ### Methods
-**[GameObject](GameObject "")@ opCast()**
+**[GameObject](GameObject "")@ @= *cast< [GameObject](GameObject "")@>*([ScriptObject](ScriptObject ""))**
 
 **bool hasCoroutine()**
 
@@ -25,7 +25,7 @@
 **bool get\_IsPaused()**
 
 ### Properties
-**float timerPeriod**
+**const float timerPeriod**
 
 **bool timerPolite**
 

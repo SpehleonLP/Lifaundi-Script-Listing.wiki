@@ -43,7 +43,7 @@
 **void addFluid(float amount, float temp, float ph, float salt, float vitamin, float mineral)**
 
 ### Properties
-**[vec2](vec2 "") size**
+**const [vec2](vec2 "") size**
 
 **float height**
 

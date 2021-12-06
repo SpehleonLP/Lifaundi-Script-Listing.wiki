@@ -1,11 +1,11 @@
 ### Properties
-**uint scancode**
+**const uint scancode**
 
-**int keycode**
+**const int keycode**
 
-**uint16 modifiers**
+**const uint16 modifiers**
 
-**uint8 repeat**
+**const uint8 repeat**
 
 **bool isPressed**
 

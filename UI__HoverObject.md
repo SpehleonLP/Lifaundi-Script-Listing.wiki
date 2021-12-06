@@ -1,11 +1,11 @@
 ### Properties
-**uint8 partNo**
+**const uint8 partNo**
 
-**[string](string "") port**
+**const [string](string "") port**
 
-**bool isOutput**
+**const bool isOutput**
 
-**[vec3](vec3 "") position**
+**const [vec3](vec3 "") position**
 
 **[GameObject](GameObject "")@ object**
 

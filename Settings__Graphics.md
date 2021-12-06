@@ -1,4 +1,4 @@
-### Properties
+## Properties
 **const bool Settings::Graphics::haveVsync**
 
 **const bool Settings::Graphics::haveAdaptiveSync**

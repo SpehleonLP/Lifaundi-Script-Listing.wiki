@@ -1,4 +1,4 @@
-### Functions
+## Functions
 **float math::fpFromIEEE(uint)**
 
 **uint math::fpToIEEE(float)**

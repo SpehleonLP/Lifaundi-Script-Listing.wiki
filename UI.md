@@ -1,4 +1,4 @@
-# HoverObject
+## HoverObject
 ### Properties
 **const uint8 partNo**
 
@@ -16,7 +16,7 @@
 
 **bool isPort**
 
-# KeyEvent
+## KeyEvent
 ### Properties
 **const uint scancode**
 
@@ -32,7 +32,7 @@
 
 **bool isReleaseEvent**
 
-# MouseEvent
+## MouseEvent
 ### Properties
 **const uint8 button**
 
@@ -46,7 +46,7 @@
 
 **const uint16 modifiers**
 
-### Functions
+## Functions
 **[UI::ModifierKeys](UI__ModifierKeys "") UI::GetModState()**
 
 **bool UI::IsUiObject([GameObject](GameObject "")@)**

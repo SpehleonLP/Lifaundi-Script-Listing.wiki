@@ -40,6 +40,74 @@
 
 **double parseFloat(const [string](string ""), uint&out byteCount = 0)**
 
+**float math::fpFromIEEE(uint)**
+
+**uint math::fpToIEEE(float)**
+
+**double math::fpFromIEEE(uint64)**
+
+**uint64 math::fpToIEEE(double)**
+
+**bool math::closeTo(float, float, float = 0.00001f)**
+
+**bool math::closeTo(double, double, double = 0.0000000001)**
+
+**float math::cos(float)**
+
+**float math::sin(float)**
+
+**float math::tan(float)**
+
+**float math::acos(float)**
+
+**float math::asin(float)**
+
+**float math::atan(float)**
+
+**float math::atan2(float, float)**
+
+**float math::cosh(float)**
+
+**float math::sinh(float)**
+
+**float math::tanh(float)**
+
+**float math::log(float)**
+
+**float math::log10(float)**
+
+**float math::pow(float, float)**
+
+**float math::sqrt(float)**
+
+**float math::ceil(float)**
+
+**float math::abs(float)**
+
+**float math::floor(float)**
+
+**float math::fraction(float)**
+
+**int math::random()**
+
+**int math::random(int, int)**
+
+**int math::randomSign()**
+
+**double math::nan()**
+
+**double math::randomF()**
+
+**double math::randomF(double, double)**
+
+**double math::clamp(double, double, double)**
+
+**double math::min(double, double)**
+
+**double math::max(double, double)**
+
+**double math::mix(double, double, double)**
+
 **int64 clamp(int64, int64, int64)**
 
 **int64 min(int64, int64)**
@@ -88,29 +156,7 @@
 
 **int no\_type(const [ScriptObject](ScriptObject "")@)**
 
-**bool GetDistance([Location](Location ""), [Location](Location ""), [vec2](vec2 "")&out)**
-
-**bool SameSection([Location](Location ""), [Location](Location ""))**
-
-**bool CastRay([CollisionData](CollisionData "")&out, [Location](Location ""), [vec2](vec2 ""), int = 0)**
-
-**bool CastParticle([CollisionData](CollisionData "")&out, [Location](Location ""), [vec2](vec2 ""), int = 0)**
-
 **[GameObjectPtr](GameObjectPtr "")@ GetAttention(const [GameObject](GameObject "")@ it)**
-
-**void Fluid::AddToRoom([Location](Location "") where, float amount, float temp = 20, float ph = 7, float salt = 0, float vitamin = 0, float mineral = 0)**
-
-**float Fluid::NutrientLevel([Location](Location ""), [Fluid::Nutrient](Fluid__Nutrient ""), [Fluid::Unit](Fluid__Unit ""))**
-
-**float Fluid::AdjustNutrient([Location](Location ""), [Fluid::Nutrient](Fluid__Nutrient ""), [Fluid::Unit](Fluid__Unit ""))**
-
-**float Fluid::SoilNutrientLevel([Location](Location ""), [Fluid::Nutrient](Fluid__Nutrient ""), [Fluid::Unit](Fluid__Unit ""))**
-
-**float Fluid::AdjustSoilNutrient([Location](Location ""), [Fluid::Nutrient](Fluid__Nutrient ""), [Fluid::Unit](Fluid__Unit ""))**
-
-**float Fluid::NoLiters([Location](Location ""))**
-
-**float Fluid::WaterLevel([Location](Location ""))**
 
 **[TextComponent](TextComponent "")@ GetText([GameObject](GameObject "")@, int = - 1)**
 
@@ -167,6 +213,10 @@
 **[Agent](Agent "")@ GetAgent([string](string "") author, [string](string "") agent, float minVersion = 0)**
 
 **bool SoundEffect([Location](Location ""), [string](string ""), float volume = 1.f, float pitch = 0.f, float frequency = 0.f, float delay = 0.f)**
+
+[Fluid::Nutrient](Fluid__Nutrient)
+
+[Fluid::Unit](Fluid__Unit)
 
 [UI::ModifierKeys](UI__ModifierKeys)
 

@@ -45,13 +45,12 @@
 ### Constructors
 **dictionaryValue()**
 
-### Methods
-**[dictionaryValue](dictionaryValue "")&inout opHndlAssign(const ?)**
-
-**[dictionaryValue](dictionaryValue "")&inout opHndlAssign(const [dictionaryValue](dictionaryValue ""))**
-
 ### Operators
 **[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* const [dictionaryValue](dictionaryValue "")**
+
+**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *@=* const ?**
+
+**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *@=* const [dictionaryValue](dictionaryValue "")**
 
 **[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* const ?**
 
@@ -71,13 +70,12 @@
 ### Constructors
 **dictionaryValue()**
 
-### Methods
-**[dictionaryValue](dictionaryValue "")&inout opHndlAssign(const ?)**
-
-**[dictionaryValue](dictionaryValue "")&inout opHndlAssign(const [dictionaryValue](dictionaryValue ""))**
-
 ### Operators
 **[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* const [dictionaryValue](dictionaryValue "")**
+
+**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *@=* const ?**
+
+**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *@=* const [dictionaryValue](dictionaryValue "")**
 
 **[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* const ?**
 

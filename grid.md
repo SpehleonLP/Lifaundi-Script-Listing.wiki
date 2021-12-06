@@ -1,3 +1,5 @@
+### Overview
+The grid type is a template object that allow the scripts to declare 2D grids of any type. In many ways it is similar to the array template object, but it is specialized for use with areas.
 ### Factories
 **grid()**
 

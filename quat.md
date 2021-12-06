@@ -15,28 +15,8 @@ w = cos(angle/2)
 
 **quat([quat](quat ""))**
 
-### Methods
+### Operators
 **[quat](quat "") = const [quat](quat "") *+* const [quat](quat "")**
-
-**[quat](quat "") = const [quat](quat "") *\** const [quat](quat "")**
-
-**[vec3](vec3 "") = const [quat](quat "") *\** const [vec3](vec3 "")**
-
-**[vec4](vec4 "") = const [quat](quat "") *\** const [vec4](vec4 "")**
-
-**[quat](quat "")&inout = const [quat](quat "") *+=* const [quat](quat "")**
-
-**[quat](quat "")&inout = const [quat](quat "") *\*=* const [quat](quat "")**
-
-**[quat](quat "") = const [quat](quat "") *\** float**
-
-**[quat](quat "") = const [quat](quat "") */* float**
-
-**[quat](quat "")&inout = const [quat](quat "") *\*=* float**
-
-**[quat](quat "")&inout = const [quat](quat "") */=* float**
-
-**[quat](quat "") = float *\** const [quat](quat "")**
 
 ### Properties
 **const float x**

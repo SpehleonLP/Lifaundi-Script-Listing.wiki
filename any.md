@@ -7,18 +7,6 @@
 
 **any(const double)**
 
-### Methods
+### Operators
 **[any](any "")&inout = [any](any "") *=* [any](any "")**
-
-**void store(?)**
-
-**void store(const int64)**
-
-**void store(const double)**
-
-**bool retrieve(?&out)**
-
-**bool retrieve(int64&out)**
-
-**bool retrieve(double&out)**
 

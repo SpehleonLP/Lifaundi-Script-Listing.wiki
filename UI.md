@@ -1,3 +1,51 @@
+# HoverObject
+### Properties
+**const uint8 partNo**
+
+**const [string](string "") port**
+
+**const bool isOutput**
+
+**const [vec3](vec3 "") position**
+
+**[GameObject](GameObject "")@ object**
+
+**[Components](Components "") partType**
+
+**bool isInput**
+
+**bool isPort**
+
+# KeyEvent
+### Properties
+**const uint scancode**
+
+**const int keycode**
+
+**const uint16 modifiers**
+
+**const uint8 repeat**
+
+**bool isPressed**
+
+**bool isPressEvent**
+
+**bool isReleaseEvent**
+
+# MouseEvent
+### Properties
+**const uint8 button**
+
+**const uint8 clicks**
+
+**const bool isPressed**
+
+**const bool isScroll**
+
+**const [vec2](vec2 "") scrolled**
+
+**const uint16 modifiers**
+
 ### Functions
 **[UI::ModifierKeys](UI__ModifierKeys "") UI::GetModState()**
 

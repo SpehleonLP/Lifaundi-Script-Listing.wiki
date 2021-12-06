@@ -32,8 +32,6 @@
 
 **[vec2](vec2 "") offset**
 
-**const void offet**
-
 **[vec2](vec2 "") size**
 
 ### Global Functions

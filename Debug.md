@@ -1,3 +1,10 @@
+### Functions
+**void Debug::SetDebugBreak()**
+
+**void Debug::SetBreakpointObject(const [GameObject](GameObject "")@)**
+
+**bool Debug::SoundTest(int)**
+
 ### Properties
 **int Debug::DebugBlit**
 
@@ -44,11 +51,4 @@
 **int Debug::DrawCaLevels**
 
 **int Debug::BreakpointRoom**
-
-### Functions
-**void Debug::SetDebugBreak()**
-
-**void Debug::SetBreakpointObject(const [GameObject](GameObject "")@)**
-
-**bool Debug::SoundTest(int)**
 

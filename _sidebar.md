@@ -28,7 +28,8 @@
 
 [Fluid::Reservoir](Fluid__Reservoir)
 
-### Math
+### [Math](Math)
+
 [box2F](box2F)
 
 [quat](quat)
@@ -40,16 +41,11 @@
 [vec4](vec4)
 
 ### Support
-[datetime](datetime)
-
-[string](string)
-
-[weakref](weakref)
-
- --- 
 [any](any)
 
 [array](array)
+
+[datetime](datetime)
 
 [dictionary](dictionary)
 
@@ -61,6 +57,10 @@
 
 [regex](regex)
 
+[string](string)
+
+[weakref](weakref)
+
 ### [UI](UI)
 
 ### [Debug](Debug)
@@ -68,22 +68,15 @@
 ### [Settings::Graphics](Settings__Graphics)
 
 ### No module.
-[CollisionData](CollisionData)
-
-[FMOD_GUID](FMOD_GUID)
-
-[UI::KeyEvent](UI__KeyEvent)
-
-[Location](Location)
-
-[UI::MouseEvent](UI__MouseEvent)
-
- --- 
 [Agent](Agent)
 
 [Atmosphere](Atmosphere)
 
+[CollisionData](CollisionData)
+
 [Creature](Creature)
+
+[FMOD_GUID](FMOD_GUID)
 
 [GameObject](GameObject)
 
@@ -97,9 +90,15 @@
 
 [UI::HoverObject](UI__HoverObject)
 
+[UI::KeyEvent](UI__KeyEvent)
+
 [LifeEvent](LifeEvent)
 
+[Location](Location)
+
 [Metaroom](Metaroom)
+
+[UI::MouseEvent](UI__MouseEvent)
 
 [ScriptObject](ScriptObject)
 

@@ -1,15 +1,4 @@
 ### Math
-[vec2](vec2)
-
-### Math
-[vec4](vec4)
-
-### Math
-[vec3](vec3)
-
-### Math
-[Box2F](Box2F)
-
 ### No module.
 [weakref](weakref)
 

@@ -1,3 +1,6 @@
+### Global Functions
+**[InstancedMeshComponent](InstancedMeshComponent "")@ GetInstancedMesh([GameObject](GameObject "")@, int = - 1)**
+
 ### Methods
 **bool empty() const**
 
@@ -117,7 +120,4 @@
 **[quat](quat "") rotation**
 
 **[string](string "") file**
-
-### Global Functions
-**[InstancedMeshComponent](InstancedMeshComponent "")@ GetInstancedMesh([GameObject](GameObject "")@, int = - 1)**
 

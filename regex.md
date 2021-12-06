@@ -23,10 +23,3 @@ regexes from the [re2 library](https://github.com/google/re2/wiki/Syntax)
 | FromStart | 1 |  |
 | FullLine | 2 |  |
 
-# Anchor
-| Name | Value | Description |
-| --- | --- | --- |
-| Anywhere | 0 |  |
-| FromStart | 1 |  |
-| FullLine | 2 |  |
-

@@ -1,3 +1,5 @@
+### Overview
+The datetime object provides a way to get the (system) date and time.
 ### Constructors
 **datetime()**
 

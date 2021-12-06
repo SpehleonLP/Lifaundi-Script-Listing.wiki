@@ -1,19 +1,3 @@
-### Methods
-**bool random([GameObject](GameObject "")@&out, [vec2](vec2 "")&out) const**
-
-**bool front([GameObject](GameObject "")@&out, [vec2](vec2 "")&out) const**
-
-**[GameObjectRange](GameObjectRange "")@ shuffle() const**
-
-**void popFront()**
-
-### Properties
-**[GameObject](GameObject "")@ random**
-
-**[GameObject](GameObject "")@ front**
-
-**[vec2](vec2 "") offset**
-
 ### Global Functions
 **[GameObjectRange](GameObjectRange "")@ GetTouching([GameObject](GameObject "")@, [CategoryFilter](CategoryFilter "") = true)**
 
@@ -38,4 +22,20 @@
 **[GameObjectRange](GameObjectRange "")@ Objects([CategoryFilter](CategoryFilter "") category)**
 
 **[GameObjectRange](GameObjectRange "")@ Objects([string](string ""))**
+
+### Methods
+**bool random([GameObject](GameObject "")@&out, [vec2](vec2 "")&out) const**
+
+**bool front([GameObject](GameObject "")@&out, [vec2](vec2 "")&out) const**
+
+**[GameObjectRange](GameObjectRange "")@ shuffle() const**
+
+**void popFront()**
+
+### Properties
+**[GameObject](GameObject "")@ random**
+
+**[GameObject](GameObject "")@ front**
+
+**[vec2](vec2 "") offset**
 

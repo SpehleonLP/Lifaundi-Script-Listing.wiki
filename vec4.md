@@ -1,5 +1,16 @@
 ### Overview
 Represents a 4D point/vector; an x,y,z,w set.
+### Global Functions
+**float length(const [vec4](vec4 ""))**
+
+**float length2(const [vec4](vec4 ""))**
+
+**[vec4](vec4 "") normalize(const [vec4](vec4 ""))**
+
+**float dot(const [vec4](vec4 ""), const [vec4](vec4 ""))**
+
+**[vec4](vec4 "") mix(const [vec4](vec4 ""), const [vec4](vec4 ""), float)**
+
 ### Constructors
 **vec4()**
 
@@ -80,15 +91,4 @@ Represents a 4D point/vector; an x,y,z,w set.
 **float b**
 
 **float a**
-
-### Global Functions
-**float length(const [vec4](vec4 ""))**
-
-**float length2(const [vec4](vec4 ""))**
-
-**[vec4](vec4 "") normalize(const [vec4](vec4 ""))**
-
-**float dot(const [vec4](vec4 ""), const [vec4](vec4 ""))**
-
-**[vec4](vec4 "") mix(const [vec4](vec4 ""), const [vec4](vec4 ""), float)**
 

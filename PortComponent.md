@@ -1,3 +1,8 @@
+### Global Functions
+**bool Connect([GameObject](GameObject "")@, const [string](string ""), [GameObject](GameObject "")@, const [string](string ""))**
+
+**[PortComponent](PortComponent "")@ GetPorts([GameObject](GameObject "")@)**
+
 ### Methods
 **void AddInput(const [string](string ""), bool value, [vec3](vec3 "") position, [vec3](vec3 "") direction, int message)**
 
@@ -67,21 +72,6 @@
 **uint noOutputs**
 
 **uint noPorts**
-
-### Global Functions
-**bool Connect([GameObject](GameObject "")@, const [string](string ""), [GameObject](GameObject "")@, const [string](string ""))**
-
-**[PortComponent](PortComponent "")@ GetPorts([GameObject](GameObject "")@)**
-
-# PortType
-| Name | Value | Description |
-| --- | --- | --- |
-| Boolean | 0 |  |
-| Decimal | 1 |  |
-| Integer | 2 |  |
-| Fluid | 3 |  |
-| ElectricConnector | 4 |  |
-| FluidConnector | 5 |  |
 
 # PortType
 | Name | Value | Description |

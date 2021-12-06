@@ -1,5 +1,14 @@
 ### Overview
 Locations represent metaroom/position pairs.
+### Global Functions
+**bool GetDistance([Location](Location ""), [Location](Location ""), [vec2](vec2 "")&out)**
+
+**bool SameSection([Location](Location ""), [Location](Location ""))**
+
+**bool CastRay([CollisionData](CollisionData "")&out, [Location](Location ""), [vec2](vec2 ""), int = 0)**
+
+**bool CastParticle([CollisionData](CollisionData "")&out, [Location](Location ""), [vec2](vec2 ""), int = 0)**
+
 ### Constructors
 **Location()**
 
@@ -38,13 +47,4 @@ Locations represent metaroom/position pairs.
 
 ### Properties
 **[vec2](vec2 "") position**
-
-### Global Functions
-**bool GetDistance([Location](Location ""), [Location](Location ""), [vec2](vec2 "")&out)**
-
-**bool SameSection([Location](Location ""), [Location](Location ""))**
-
-**bool CastRay([CollisionData](CollisionData "")&out, [Location](Location ""), [vec2](vec2 ""), int = 0)**
-
-**bool CastParticle([CollisionData](CollisionData "")&out, [Location](Location ""), [vec2](vec2 ""), int = 0)**
 

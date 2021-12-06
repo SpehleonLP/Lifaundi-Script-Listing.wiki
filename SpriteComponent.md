@@ -1,3 +1,8 @@
+### Global Functions
+**[SpriteComponent](SpriteComponent "")@ GetSprite([GameObject](GameObject "")@, int = - 1)**
+
+**void over([SpriteComponent](SpriteComponent "")@)**
+
 ### Methods
 **bool isAnimating() const**
 
@@ -35,9 +40,4 @@
 **[vec2](vec2 "") dimensions**
 
 **int frame**
-
-### Global Functions
-**[SpriteComponent](SpriteComponent "")@ GetSprite([GameObject](GameObject "")@, int = - 1)**
-
-**void over([SpriteComponent](SpriteComponent "")@)**
 

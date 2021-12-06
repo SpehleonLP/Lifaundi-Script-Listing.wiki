@@ -1,3 +1,16 @@
+### Global Functions
+**[string](string "") get\_OwnerName()**
+
+**[string](string "") get\_OwnerContact()**
+
+**[string](string "") get\_OwnerHomepage()**
+
+**void set\_OwnerName(const [string](string ""))**
+
+**void set\_OwnerContact(const [string](string ""))**
+
+**void set\_OwnerHomePage(const [string](string ""))**
+
 ### Factories
 **Creature(const [GameObject](GameObject "")@)**
 

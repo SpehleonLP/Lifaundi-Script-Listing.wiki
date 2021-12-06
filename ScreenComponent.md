@@ -1,3 +1,6 @@
+### Global Functions
+**[ScreenComponent](ScreenComponent "")@ GetScreen([GameObject](GameObject "")@, int = - 1)**
+
 ### Properties
 **[vec4](vec4 "") tint**
 
@@ -14,7 +17,4 @@
 **[quat](quat "") rotation**
 
 **[GameObject](GameObject "")@ camera**
-
-### Global Functions
-**[ScreenComponent](ScreenComponent "")@ GetScreen([GameObject](GameObject "")@, int = - 1)**
 

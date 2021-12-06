@@ -76,27 +76,11 @@
 
 **void Println(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
 
-**[dictionary](dictionary "")@ dictionary::LoadFromText([string](string ""))**
-
-**[dictionary](dictionary "")@ dictionary::LoadFromBinary([string](string ""))**
-
-**void dictionary::SaveToText(const [dictionary](dictionary "")@, [string](string ""))**
-
-**void dictionary::SaveToBinary(const [dictionary](dictionary "")@, [string](string ""))**
-
 **int no\_type([string](string ""))**
 
 **int no\_type(const [ScriptObject](ScriptObject "")@)**
 
 **[GameObjectPtr](GameObjectPtr "")@ GetAttention(const [GameObject](GameObject "")@ it)**
-
-**[TextComponent](TextComponent "")@ GetText([GameObject](GameObject "")@, int = - 1)**
-
-**[GameObject](GameObject "")@ Genome::GetSelected()**
-
-**bool Genome::SetSelected(const [GameObject](GameObject "")@ it)**
-
-**bool Genome::IsSelected(const [GameObject](GameObject "")@ it)**
 
 **bool Distance([GameObject](GameObject "")@, [GameObject](GameObject "")@, [vec2](vec2 "")&out)**
 
@@ -107,18 +91,6 @@
 **bool Nudge([GameObject](GameObject "")@, int noun, int verb, float strength)**
 
 **int Nudge([GameObjectRange](GameObjectRange "")@, int noun, int verb, float strength)**
-
-**[string](string "") get\_OwnerName()**
-
-**[string](string "") get\_OwnerContact()**
-
-**[string](string "") get\_OwnerHomepage()**
-
-**void set\_OwnerName(const [string](string ""))**
-
-**void set\_OwnerContact(const [string](string ""))**
-
-**void set\_OwnerHomePage(const [string](string ""))**
 
 **[Creature](Creature "")@ firstCreature()**
 
@@ -137,12 +109,6 @@
 **bool PlayEvent([string](string ""))**
 
 **bool RoomPlayEvent([string](string ""))**
-
-**[Agent](Agent "")@ GetAgent([string](string "") path)**
-
-**[Agent](Agent "")@ GetAgent(int id)**
-
-**[Agent](Agent "")@ GetAgent([string](string "") author, [string](string "") agent, float minVersion = 0)**
 
 **bool SoundEffect([Location](Location ""), [string](string ""), float volume = 1.f, float pitch = 0.f, float frequency = 0.f, float delay = 0.f)**
 

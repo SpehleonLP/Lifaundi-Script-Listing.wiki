@@ -4,6 +4,23 @@ Represents a 3D rotation; can be thought of as an angle/axis pair. In specific:
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
 w = cos(angle/2)
+### Global Functions
+**float length(const [quat](quat ""))**
+
+**float length2(const [quat](quat ""))**
+
+**[quat](quat "") conjugate(const [quat](quat ""))**
+
+**[quat](quat "") inverse(const [quat](quat ""))**
+
+**[quat](quat "") normalize(const [quat](quat ""))**
+
+**[quat](quat "") cross(const [quat](quat ""), const [quat](quat ""))**
+
+**float dot(const [quat](quat ""), const [quat](quat ""))**
+
+**[quat](quat "") mix(const [quat](quat ""), const [quat](quat ""), float)**
+
 ### Constructors
 **quat()**
 
@@ -46,21 +63,4 @@ w = cos(angle/2)
 **const float z**
 
 **const float w**
-
-### Global Functions
-**float length(const [quat](quat ""))**
-
-**float length2(const [quat](quat ""))**
-
-**[quat](quat "") conjugate(const [quat](quat ""))**
-
-**[quat](quat "") inverse(const [quat](quat ""))**
-
-**[quat](quat "") normalize(const [quat](quat ""))**
-
-**[quat](quat "") cross(const [quat](quat ""), const [quat](quat ""))**
-
-**float dot(const [quat](quat ""), const [quat](quat ""))**
-
-**[quat](quat "") mix(const [quat](quat ""), const [quat](quat ""), float)**
 

@@ -1,3 +1,8 @@
+### Global Functions
+**[CabinComponent](CabinComponent "")@ GetCabin([GameObject](GameObject "")@)**
+
+**[GameObject](GameObject "")@ GetVehicle([GameObject](GameObject "")@)**
+
 ### Methods
 **bool loadBackground([string](string ""))**
 
@@ -33,9 +38,4 @@
 **[vec2](vec2 "") offset**
 
 **[vec2](vec2 "") size**
-
-### Global Functions
-**[CabinComponent](CabinComponent "")@ GetCabin([GameObject](GameObject "")@)**
-
-**[GameObject](GameObject "")@ GetVehicle([GameObject](GameObject "")@)**
 

@@ -1,3 +1,6 @@
+### Global Functions
+**[EmitterComponent](EmitterComponent "")@ GetEmitter([GameObject](GameObject "")@, int = - 1)**
+
 ### Methods
 **void over() const**
 
@@ -11,7 +14,4 @@
 **[string](string "") datablock**
 
 **bool emitting**
-
-### Global Functions
-**[EmitterComponent](EmitterComponent "")@ GetEmitter([GameObject](GameObject "")@, int = - 1)**
 

@@ -1,3 +1,6 @@
+### Global Functions
+**[TextComponent](TextComponent "")@ GetText([GameObject](GameObject "")@, int = - 1)**
+
 ### Methods
 **int noLines() const**
 

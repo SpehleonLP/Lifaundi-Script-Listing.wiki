@@ -1,3 +1,18 @@
+### Global Functions
+**[Genome](Genome "")@ GetGenome([GameObject](GameObject "")@)**
+
+**bool IsSameSpecies(const [Genome](Genome "")@, const [Genome](Genome "")@)**
+
+**bool IsCompatibleGender(const [Genome](Genome "")@, const [Genome](Genome "")@)**
+
+**[GameObject](GameObject "")@ GetSelected()**
+
+**bool SetSelected(const [GameObject](GameObject "")@ it)**
+
+**bool IsSelected(const [GameObject](GameObject "")@ it)**
+
+**int MATE([Genome](Genome "")@, [Genome](Genome "")@, int = 1, float = .5)**
+
 ### Methods
 **int attention() const**
 
@@ -35,27 +50,6 @@
 **float drive**
 
 **[string](string "") embryo**
-
-### Global Functions
-**[Genome](Genome "")@ GetGenome([GameObject](GameObject "")@)**
-
-**bool IsSameSpecies(const [Genome](Genome "")@, const [Genome](Genome "")@)**
-
-**bool IsCompatibleGender(const [Genome](Genome "")@, const [Genome](Genome "")@)**
-
-**int MATE([Genome](Genome "")@, [Genome](Genome "")@, int = 1, float = .5)**
-
-# Age
-| Name | Value | Description |
-| --- | --- | --- |
-| Embryo | 0 |  |
-| Infant | 1 |  |
-| Child | 2 |  |
-| Adolescent | 3 |  |
-| Youth | 4 |  |
-| Adult | 5 |  |
-| Old | 6 |  |
-| Ancient | 7 |  |
 
 # Age
 | Name | Value | Description |

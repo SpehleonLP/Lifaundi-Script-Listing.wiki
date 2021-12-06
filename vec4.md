@@ -24,6 +24,46 @@ Represents a 4D point/vector; an x,y,z,w set.
 ### Operators
 **[vec4](vec4 "")&inout = [vec4](vec4 "") *+=* const [vec4](vec4 "")**
 
+**[vec4](vec4 "")&inout = [vec4](vec4 "") *-=* const [vec4](vec4 "")**
+
+**[vec4](vec4 "")&inout = [vec4](vec4 "") *\*=* const [vec4](vec4 "")**
+
+**[vec4](vec4 "")&inout = [vec4](vec4 "") */=* const [vec4](vec4 "")**
+
+**[vec4](vec4 "") = const [vec4](vec4 "") *+* const [vec4](vec4 "")**
+
+**[vec4](vec4 "") = const [vec4](vec4 "") *-* const [vec4](vec4 "")**
+
+**[vec4](vec4 "") = const [vec4](vec4 "") *\** const [vec4](vec4 "")**
+
+**[vec4](vec4 "") = const [vec4](vec4 "") */* const [vec4](vec4 "")**
+
+**[vec4](vec4 "")&inout = [vec4](vec4 "") *+=* float**
+
+**[vec4](vec4 "")&inout = [vec4](vec4 "") *-=* float**
+
+**[vec4](vec4 "")&inout = [vec4](vec4 "") *\*=* float**
+
+**[vec4](vec4 "")&inout = [vec4](vec4 "") */=* float**
+
+**[vec4](vec4 "") = const [vec4](vec4 "") *+* float**
+
+**[vec4](vec4 "") = const [vec4](vec4 "") *-* float**
+
+**[vec4](vec4 "") = const [vec4](vec4 "") *\** float**
+
+**[vec4](vec4 "") = const [vec4](vec4 "") */* float**
+
+**[vec4](vec4 "") = float *+* const [vec4](vec4 "")**
+
+**[vec4](vec4 "") = float *-* const [vec4](vec4 "")**
+
+**[vec4](vec4 "") = float *\** const [vec4](vec4 "")**
+
+**[vec4](vec4 "") = float */* const [vec4](vec4 "")**
+
+**[vec4](vec4 "") = *-* const [vec4](vec4 "")**
+
 ### Properties
 **float x**
 

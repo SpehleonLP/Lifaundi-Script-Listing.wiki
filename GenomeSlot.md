@@ -1,5 +1,17 @@
+### Methods
+**void takeFrom([GenomeSlot](GenomeSlot "")@)**
+
+**bool empty() const**
+
+**[future](future "")<T>@ initialConcentrations() const**
+
 ### Operators
 **void opCmp([GenomeSlot](GenomeSlot "")) const**
+
+**void = [GameObject](GameObject "")@ *<<* [GenomeSlot](GenomeSlot "")**
+e.g. 'object << genome'; loads genome into the object, (assuming object has no genome set).  Blocking.
+### Properties
+**[string](string "") moniker**
 
 ### Global Functions
 **[future](future "")<T>@ Load([Genome::Type](Genome__Type ""), const [string](string ""), float chance)**

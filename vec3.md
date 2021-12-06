@@ -18,6 +18,48 @@ Represents a 3D point/vector; an x,y,z triple.
 ### Operators
 **[vec3](vec3 "")&inout = [vec3](vec3 "") *+=* const [vec3](vec3 "")**
 
+**[vec3](vec3 "")&inout = [vec3](vec3 "") *-=* const [vec3](vec3 "")**
+
+**[vec3](vec3 "")&inout = [vec3](vec3 "") *\*=* const [vec3](vec3 "")**
+
+**[vec3](vec3 "")&inout = [vec3](vec3 "") */=* const [vec3](vec3 "")**
+
+**[vec3](vec3 "") = const [vec3](vec3 "") *+* const [vec3](vec3 "")**
+
+**[vec3](vec3 "") = const [vec3](vec3 "") *-* const [vec3](vec3 "")**
+
+**[vec3](vec3 "") = const [vec3](vec3 "") *\** const [vec3](vec3 "")**
+
+**[vec3](vec3 "") = const [vec3](vec3 "") */* const [vec3](vec3 "")**
+
+**[vec3](vec3 "")&inout = [vec3](vec3 "") *+=* float**
+
+**[vec3](vec3 "")&inout = [vec3](vec3 "") *-=* float**
+
+**[vec3](vec3 "")&inout = [vec3](vec3 "") *\*=* float**
+
+**[vec3](vec3 "")&inout = [vec3](vec3 "") */=* float**
+
+**[vec3](vec3 "") = const [vec3](vec3 "") *+* float**
+
+**[vec3](vec3 "") = const [vec3](vec3 "") *-* float**
+
+**[vec3](vec3 "") = const [vec3](vec3 "") *\** float**
+
+**[vec3](vec3 "") = const [vec3](vec3 "") */* float**
+
+**[vec3](vec3 "") = float *+* const [vec3](vec3 "")**
+
+**[vec3](vec3 "") = float *-* const [vec3](vec3 "")**
+
+**[vec3](vec3 "") = float *\** const [vec3](vec3 "")**
+
+**[vec3](vec3 "") = float */* const [vec3](vec3 "")**
+
+**[vec3](vec3 "") = *-* const [vec3](vec3 "")**
+
+**[vec2](vec2 "") @= const [vec3](vec3 "")**
+
 ### Properties
 **float x**
 

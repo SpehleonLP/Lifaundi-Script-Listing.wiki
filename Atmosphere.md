@@ -1,35 +1,35 @@
-# Factories
-### Atmosphere(float Br = .0025, float Bm = .0003, float g = .9800, [vec3](vec3 "") nitrogen = vec3 ( .650 , .570 , .475 ), float turbidity = 0)
+## Factories
+**Atmosphere(float Br = .0025, float Bm = .0003, float g = .9800, [vec3](vec3 "") nitrogen = vec3 ( .650 , .570 , .475 ), float turbidity = 0)**
 
 # Methods
-### void mixNitrogen([vec3](vec3 "") factor = 
+**void mixNitrogen([vec3](vec3 "") factor, float time, float delay = 0)**
 
-### void mixSunColor([vec3](vec3 "") factor = 
+**void mixSunColor([vec3](vec3 "") factor, float time, float delay = 0)**
 
-### void mixSunDir([vec3](vec3 "") factor = 
+**void mixSunDir([vec3](vec3 "") factor, float time, float delay = 0)**
 
-### void mixG(float factor = 
+**void mixG(float factor, float time, float delay = 0)**
 
-### void mixBr(float factor = 
+**void mixBr(float factor, float time, float delay = 0)**
 
-### void mixBm(float factor = 
+**void mixBm(float factor, float time, float delay = 0)**
 
-### void mixTurbidity(float factor = 
+**void mixTurbidity(float factor, float time, float delay = 0)**
 
-### void stop()
+**void stop()**
 
 # Properties
-### float Bm
+**float Bm**
 
-### float Br
+**float Br**
 
-### float g
+**float g**
 
-### [vec3](vec3 "") nitrogen
+**[vec3](vec3 "") nitrogen**
 
-### [vec3](vec3 "") sunColor
+**[vec3](vec3 "") sunColor**
 
-### [vec3](vec3 "") sunDir
+**[vec3](vec3 "") sunDir**
 
-### float turbidity
+**float turbidity**
 

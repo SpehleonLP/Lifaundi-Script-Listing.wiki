@@ -1,18 +1,18 @@
-# Factories
-### grid()
+## Factories
+**grid()**
 
-### grid(uint  = 
+**grid(uint, uint)**
 
-### grid(uint  = 
+**grid(uint, uint, const T)**
 
 # Methods
-### T&inout opIndex(uint  = 
+**T&inout opIndex(uint, uint)**
 
-### const T&inout opIndex(uint  = 
+**const T&inout opIndex(uint, uint) const**
 
-### void resize(uint width = 
+**void resize(uint width, uint height)**
 
-### uint width() const
+**uint width() const**
 
-### uint height() const
+**uint height() const**
 

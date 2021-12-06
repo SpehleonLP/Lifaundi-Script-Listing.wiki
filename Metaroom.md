@@ -1,56 +1,56 @@
-# Overview
+## Overview
 Used to load a metaroom from a file.
 # Methods
-### [Location](Location "") opImplConv() const
+**[Location](Location "") opImplConv() const**
 
-### int size() const
+**int size() const**
 
-### int FindRoom([vec2](vec2 "")  = 
+**int FindRoom([vec2](vec2 "")) const**
 
-### int FindClosestRoom([vec2](vec2 "")  = 
+**int FindClosestRoom([vec2](vec2 "")) const**
 
-### int get\_wallType(int  = 
+**int get\_wallType(int, int) const**
 
-### void set\_wallType(int  = 
+**void set\_wallType(int, int, int)**
 
-### [vec2](vec2 "") get\_vertex(int  = 
+**[vec2](vec2 "") get\_vertex(int, int) const**
 
-### [vec2](vec2 "") get\_ray(int  = 
+**[vec2](vec2 "") get\_ray(int, int) const**
 
-### [vec2](vec2 "") get\_normal(int  = 
+**[vec2](vec2 "") get\_normal(int, int) const**
 
-### float get\_length(int  = 
+**float get\_length(int, int) const**
 
-### void set\_gravity(int  = 
+**void set\_gravity(int, [vec2](vec2 "")) const**
 
-### [vec2](vec2 "") ReloadGravity(int  = 
+**[vec2](vec2 "") ReloadGravity(int) const**
 
-### float GetPermeability(int  = 
+**float GetPermeability(int, int) const**
 
-### void SetPermeability(int  = 
+**void SetPermeability(int, int, float)**
 
-### float AdjustSmellLevel(int  = 
+**float AdjustSmellLevel(int, int, float)**
 
-### void SetSmellLevel(int  = 
+**void SetSmellLevel(int, int, float)**
 
-### float GetSmellLevel(int  = 
+**float GetSmellLevel(int, int) const**
 
-### [vec2](vec2 "") GetSmellGradient(int  = 
+**[vec2](vec2 "") GetSmellGradient(int, int, float = 0.f) const**
 
-### [vec2](vec2 "") GetMostSmellyNeighbor(int  = 
+**[vec2](vec2 "") GetMostSmellyNeighbor(int, int, float = 0.f) const**
 
-### [vec2](vec2 "") GetLeastSmellylNeighbor(int  = 
+**[vec2](vec2 "") GetLeastSmellylNeighbor(int, int, float = 0.f) const**
 
 # Properties
-### float area
+**float area**
 
-### [Atmosphere](Atmosphere "")@ atmosphere
+**[Atmosphere](Atmosphere "")@ atmosphere**
 
-### [Box2F](Box2F "") boundingBox
+**[Box2F](Box2F "") boundingBox**
 
-### [vec2](vec2 "") center
+**[vec2](vec2 "") center**
 
-### [vec2](vec2 "") gravity
+**[vec2](vec2 "") gravity**
 
-### int roomType
+**int roomType**
 

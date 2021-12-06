@@ -1,8 +1,8 @@
-# Factories
-### Promise()
+## Factories
+**Promise()**
 
 # Methods
-### void setValue(const T  = 
+**void setValue(const T)**
 
-### [Future](Future "")<T>@ getFuture(const T  = 
+**[Future](Future "")<T>@ getFuture(const T)**
 

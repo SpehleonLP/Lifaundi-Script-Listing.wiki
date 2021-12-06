@@ -1,46 +1,46 @@
 # Methods
-### bool isAnimating()
+**bool isAnimating()**
 
-### [BlendTree](BlendTree "")@ loadBlendTree(const [string](string "")  = 
+**[BlendTree](BlendTree "")@ loadBlendTree(const [string](string ""), [AnimationCallback](AnimationCallback "")@ cb = null, [string](string "") boneNames = string ( ))**
 
-### [string](string "") blendTreeName() const
+**[string](string "") blendTreeName() const**
 
-### [BlendTree](BlendTree "")@ getBlendTree() const
+**[BlendTree](BlendTree "")@ getBlendTree() const**
 
-### bool playAnimation(const [string](string "")  = 
+**bool playAnimation(const [string](string ""), float rate = 1.f, int loops = 0)**
 
-### bool playAnimation([Regex](Regex "")@  = 
+**bool playAnimation([Regex](Regex "")@, float rate = 1.f, int loops = 0)**
 
-### void clearAnimation()
+**void clearAnimation()**
 
-### bool clearBlendTree()
+**bool clearBlendTree()**
 
 # Properties
-### [string](string "") animation
+**[string](string "") animation**
 
-### [string](string "") animation
+**[string](string "") animation**
 
-### uint16 clickScript
+**uint16 clickScript**
 
-### uint count
+**uint count**
 
-### [string](string "") file
+**[string](string "") file**
 
-### bool hide
+**bool hide**
 
-### int index
+**int index**
 
-### bool isDecal
+**bool isDecal**
 
-### [string](string "") name
+**[string](string "") name**
 
-### bool paused
+**bool paused**
 
-### [quat](quat "") rotation
+**[quat](quat "") rotation**
 
-### [vec3](vec3 "") scaling
+**[vec3](vec3 "") scaling**
 
-### [vec4](vec4 "") tint
+**[vec4](vec4 "") tint**
 
-### [vec3](vec3 "") translation
+**[vec3](vec3 "") translation**
 

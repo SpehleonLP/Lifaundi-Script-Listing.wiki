@@ -1,36 +1,36 @@
 # Methods
-### void mixParameter([string](string "")  = 
+**void mixParameter([string](string ""), float, float)**
 
-### void set\_parameter([string](string "")  = 
+**void set\_parameter([string](string ""), float) const**
 
-### void wakeUp()
+**void wakeUp()**
 
-### void clear()
+**void clear()**
 
-### void playAnimation(int layer = 
+**void playAnimation(int layer, [string](string ""), float rate = 1.f, int loops = 0, float mixTime = 0)**
 
-### bool clearAnimation(int layer = 
+**bool clearAnimation(int layer)**
 
-### void set\_weight(int layer = 
+**void set\_weight(int layer, float, float = 0)**
 
-### void setEditable()
+**void setEditable()**
 
-### bool getEditable() const
+**bool getEditable() const**
 
-### void clearEditable()
+**void clearEditable()**
 
 # Properties
-### bool additive
+**bool additive**
 
-### [string](string "") mask
+**[string](string "") mask**
 
-### [string](string "") meshName
+**[string](string "") meshName**
 
-### float parameter
+**float parameter**
 
-### bool sleepy
+**bool sleepy**
 
-### [string](string "") treeName
+**[string](string "") treeName**
 
-### float weight
+**float weight**
 

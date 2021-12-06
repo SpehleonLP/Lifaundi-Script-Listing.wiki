@@ -1,171 +1,171 @@
-# Factories
-### GameObject(uint  = 
+## Factories
+**GameObject(uint, [array](array "")<T>)**
 
-### GameObject(uint  = 0, uint  = 0)
+**GameObject(uint = 0, uint = 0)**
 
 # Methods
-### bool hasCoroutine()
+**bool hasCoroutine()**
 
-### void kill()
+**void kill()**
 
-### bool subscribe([ScriptObject](ScriptObject "")@  = 
+**bool subscribe([ScriptObject](ScriptObject "")@, int, int = - 1)**
 
-### bool unsubscribe([ScriptObject](ScriptObject "")@  = 
+**bool unsubscribe([ScriptObject](ScriptObject "")@, int)**
 
-### bool publish(int  = 
+**bool publish(int, ? _P1_ = null, ? _P2 = null, float delay = 0.f)**
 
-### bool hasCallback(int  = 
+**bool hasCallback(int) const**
 
-### bool send(int id = 
+**bool send(int id, [ScriptObject](ScriptObject "")@ to, ? _P1_ = null, ? _P2 = null, float delay = 0.f)**
 
-### void opCast(?&out  = 
+**void opCast(?&out)**
 
-### bool get\_bad()
+**bool get\_bad()**
 
-### bool get\_IsPaused()
+**bool get\_IsPaused()**
 
-### [ScriptObject](ScriptObject "")@ opImplCast()
+**[ScriptObject](ScriptObject "")@ opImplCast()**
 
-### [GameObject](GameObject "")@ clone()
+**[GameObject](GameObject "")@ clone()**
 
-### [CameraComponent](CameraComponent "")@ camera()
+**[CameraComponent](CameraComponent "")@ camera()**
 
-### const [CameraComponent](CameraComponent "")@ camera() const
+**const [CameraComponent](CameraComponent "")@ camera() const**
 
-### bool IsOnScreen() const
+**bool IsOnScreen() const**
 
-### bool isTouching([GameObject](GameObject "")@  = 
+**bool isTouching([GameObject](GameObject "")@) const**
 
-### bool isVisible([GameObject](GameObject "")@  = 
+**bool isVisible([GameObject](GameObject "")@) const**
 
-### bool playSound([string](string "")  = 
+**bool playSound([string](string ""), float = 1.f)**
 
-### bool loopSound([string](string "")  = 
+**bool loopSound([string](string ""), float = 1.f)**
 
-### void stopSound()
+**void stopSound()**
 
-### bool stimulate([GameObject](GameObject "")@  = 
+**bool stimulate([GameObject](GameObject "")@, int, float) const**
 
-### int stimulate([GameObjectRange](GameObjectRange "")@  = 
+**int stimulate([GameObjectRange](GameObjectRange "")@, int, float) const**
 
-### bool vocalize([string](string "")  = 
+**bool vocalize([string](string ""), float volume = 1.f, float pitch = .0f, float frequency = .0f, float delay = 0.f)**
 
-### void shout([string](string "")  = 
+**void shout([string](string ""))**
 
-### void shout([string](string "")  = 
+**void shout([string](string ""), [GameObject](GameObject "")@)**
 
-### void shout([string](string "")  = 
+**void shout([string](string ""), [GameObjectRange](GameObjectRange "")@)**
 
-### bool IsSomewhere() const
+**bool IsSomewhere() const**
 
-### bool InVehicle() const
+**bool InVehicle() const**
 
-### bool IsAttached() const
+**bool IsAttached() const**
 
-### bool IsAutonomous() const
+**bool IsAutonomous() const**
 
-### bool AttachTo([GameObject](GameObject "")@  = 
+**bool AttachTo([GameObject](GameObject "")@, [string](string "") = "") const**
 
-### bool FloatRelative([GameObject](GameObject "")@  = 
+**bool FloatRelative([GameObject](GameObject "")@) const**
 
-### bool IsRelativeTo([GameObject](GameObject "")@  = 
+**bool IsRelativeTo([GameObject](GameObject "")@) const**
 
-### [GameObject](GameObject "")@ GetAttached() const
+**[GameObject](GameObject "")@ GetAttached() const**
 
-### [GameObject](GameObject "")@ GetVehicle() const
+**[GameObject](GameObject "")@ GetVehicle() const**
 
-### [vec2](vec2 "") GetPosition() const
+**[vec2](vec2 "") GetPosition() const**
 
-### void SetPosition([vec2](vec2 "")  = 
+**void SetPosition([vec2](vec2 ""))**
 
-### [quat](quat "") GetRotation() const
+**[quat](quat "") GetRotation() const**
 
-### void SetRotation([quat](quat "")  = 
+**void SetRotation([quat](quat ""))**
 
-### float GetScaling() const
+**float GetScaling() const**
 
-### void SetScaling(float  = 
+**void SetScaling(float)**
 
-### [vec2](vec2 "") GetVelocity() const
+**[vec2](vec2 "") GetVelocity() const**
 
-### void SetVelocity([vec2](vec2 "")  = 
+**void SetVelocity([vec2](vec2 ""))**
 
-### void SetForwardVelocity([vec2](vec2 "")  = 
+**void SetForwardVelocity([vec2](vec2 ""))**
 
-### [vec2](vec2 "") GetForwardVelocity()
+**[vec2](vec2 "") GetForwardVelocity()**
 
-### [vec3](vec3 "") GetOmega() const
+**[vec3](vec3 "") GetOmega() const**
 
-### void SetOmega([vec3](vec3 "")  = 
+**void SetOmega([vec3](vec3 ""))**
 
-### bool SafePosition([vec2](vec2 "")  = 
+**bool SafePosition([vec2](vec2 ""))**
 
-### bool SafeTransform([Location](Location "")  = 
+**bool SafeTransform([Location](Location ""))**
 
-### uint noSmells() const
+**uint noSmells() const**
 
-### bool isEmitting() const
+**bool isEmitting() const**
 
-### void clearSmell(int  = - 1)
+**void clearSmell(int = - 1)**
 
 # Properties
-### float angDrag
+**float angDrag**
 
-### float bottom
+**float bottom**
 
-### bool carryable
+**bool carryable**
 
-### [Category](Category "") category
+**[Category](Category "") category**
 
-### bool creaturePermission
+**bool creaturePermission**
 
-### float density
+**float density**
 
-### float drag
+**float drag**
 
-### float drawDistance
+**float drawDistance**
 
-### float elasticity
+**float elasticity**
 
-### float friction
+**float friction**
 
-### [GameObject](GameObject "")@ heldBy
+**[GameObject](GameObject "")@ heldBy**
 
-### [GameObject](GameObject "")@ holding
+**[GameObject](GameObject "")@ holding**
 
-### bool immobile
+**bool immobile**
 
-### bool invisible
+**bool invisible**
 
-### float left
+**float left**
 
-### bool lockRotation
+**bool lockRotation**
 
-### bool mousable
+**bool mousable**
 
-### bool portable
+**bool portable**
 
-### float right
+**float right**
 
-### float smell
+**float smell**
 
-### bool sufferGravity
+**bool sufferGravity**
 
-### bool timerActive
+**bool timerActive**
 
-### bool timerOneShot
+**bool timerOneShot**
 
-### float timerPeriod
+**float timerPeriod**
 
-### bool timerPolite
+**bool timerPolite**
 
-### float top
+**float top**
 
-### [Location](Location "") transform
+**[Location](Location "") transform**
 
-### int typeId
+**int typeId**
 
-### [string](string "") typeName
+**[string](string "") typeName**
 
-### int voice
+**int voice**
 

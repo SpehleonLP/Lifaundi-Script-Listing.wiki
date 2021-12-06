@@ -1,5 +1,5 @@
 # Methods
-### bool Install([Location](Location "")  = 
+**bool Install([Location](Location ""), [dictionary](dictionary ""))**
 
-### bool Remove()
+**bool Remove()**
 

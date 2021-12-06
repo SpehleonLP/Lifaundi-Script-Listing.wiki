@@ -1,45 +1,45 @@
 # Constructors
-### datetime()
+** datetime()**
 
-### datetime(const [datetime](datetime "")  = 
+** datetime(const [datetime](datetime ""))**
 
-### datetime(uint  = 
+** datetime(uint, uint, uint, uint = 0, uint = 0, uint = 0)**
 
 # Methods
-### [datetime](datetime "")&inout opAssign(const [datetime](datetime "")  = 
+**[datetime](datetime "")&inout opAssign(const [datetime](datetime ""))**
 
-### bool setDate(uint year = 
+**bool setDate(uint year, uint month, uint day)**
 
-### bool setTime(uint hour = 
+**bool setTime(uint hour, uint minute, uint second)**
 
-### double opSub(const [datetime](datetime "")  = 
+**double opSub(const [datetime](datetime "")) const**
 
-### [datetime](datetime "") opAdd(int64 seconds = 
+**[datetime](datetime "") opAdd(int64 seconds) const**
 
-### [datetime](datetime "") opAdd\_r(int64 seconds = 
+**[datetime](datetime "") opAdd\_r(int64 seconds) const**
 
-### [datetime](datetime "")&inout opAddAssign(int64 seconds = 
+**[datetime](datetime "")&inout opAddAssign(int64 seconds)**
 
-### [datetime](datetime "") opSub(int64 seconds = 
+**[datetime](datetime "") opSub(int64 seconds) const**
 
-### [datetime](datetime "") opSub\_r(int64 seconds = 
+**[datetime](datetime "") opSub\_r(int64 seconds) const**
 
-### [datetime](datetime "")&inout opSubAssign(int64 seconds = 
+**[datetime](datetime "")&inout opSubAssign(int64 seconds)**
 
-### bool opEquals(const [datetime](datetime "")  = 
+**bool opEquals(const [datetime](datetime "")) const**
 
-### int opCmp(const [datetime](datetime "")  = 
+**int opCmp(const [datetime](datetime "")) const**
 
 # Properties
-### uint day
+**uint day**
 
-### uint hour
+**uint hour**
 
-### uint minute
+**uint minute**
 
-### uint month
+**uint month**
 
-### uint second
+**uint second**
 
-### uint year
+**uint year**
 

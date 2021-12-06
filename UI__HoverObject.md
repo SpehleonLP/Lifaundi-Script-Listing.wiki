@@ -1,17 +1,17 @@
 # Properties
-### bool isInput
+**bool isInput**
 
-### bool isOutput
+**bool isOutput**
 
-### bool isPort
+**bool isPort**
 
-### [GameObject](GameObject "")@ object
+**[GameObject](GameObject "")@ object**
 
-### uint8 partNo
+**uint8 partNo**
 
-### [Components](Components "") partType
+**[Components](Components "") partType**
 
-### [string](string "") port
+**[string](string "") port**
 
-### [vec3](vec3 "") position
+**[vec3](vec3 "") position**
 

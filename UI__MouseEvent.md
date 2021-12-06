@@ -1,13 +1,13 @@
 # Properties
-### uint8 button
+**uint8 button**
 
-### uint8 clicks
+**uint8 clicks**
 
-### bool isPressed
+**bool isPressed**
 
-### bool isScroll
+**bool isScroll**
 
-### uint16 modifiers
+**uint16 modifiers**
 
-### [vec2](vec2 "") scrolled
+**[vec2](vec2 "") scrolled**
 

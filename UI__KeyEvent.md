@@ -1,15 +1,15 @@
 # Properties
-### bool isPressEvent
+**bool isPressEvent**
 
-### bool isPressed
+**bool isPressed**
 
-### bool isReleaseEvent
+**bool isReleaseEvent**
 
-### int keycode
+**int keycode**
 
-### uint16 modifiers
+**uint16 modifiers**
 
-### uint8 repeat
+**uint8 repeat**
 
-### uint scancode
+**uint scancode**
 

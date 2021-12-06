@@ -1,72 +1,72 @@
 # Methods
-### int noLines() const
+**int noLines() const**
 
-### void setText(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
+**void setText(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
 
-### void setTextln(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
+**void setTextln(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
 
-### void append(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
+**void append(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
 
-### void appendln(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
+**void appendln(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
 
-### [string](string "") getText()
+**[string](string "") getText()**
 
-### void clear()
+**void clear()**
 
 # Properties
-### [string](string "") background
+**[string](string "") background**
 
-### uint16 clickScript
+**uint16 clickScript**
 
-### bool focus
+**bool focus**
 
-### int fontId
+**int fontId**
 
-### [string](string "") fontName
+**[string](string "") fontName**
 
-### [vec2](vec2 "") fontScale
+**[vec2](vec2 "") fontScale**
 
-### bool hide
+**bool hide**
 
-### int8 horizontalAlignment
+**int8 horizontalAlignment**
 
-### int indentLevel
+**int indentLevel**
 
-### float kerning
+**float kerning**
 
-### float leading
+**float leading**
 
-### float lineHeight
+**float lineHeight**
 
-### bool lockScale
+**bool lockScale**
 
-### [vec2](vec2 "") maxSize
+**[vec2](vec2 "") maxSize**
 
-### [vec2](vec2 "") minFontScale
+**[vec2](vec2 "") minFontScale**
 
-### [vec2](vec2 "") minSize
+**[vec2](vec2 "") minSize**
 
-### bool multiline
+**bool multiline**
 
-### bool readOnly
+**bool readOnly**
 
-### [quat](quat "") rotation
+**[quat](quat "") rotation**
 
-### [vec3](vec3 "") scaling
+**[vec3](vec3 "") scaling**
 
-### [string](string "") style
+**[string](string "") style**
 
-### float textHeight
+**float textHeight**
 
-### [vec2](vec2 "") textSize
+**[vec2](vec2 "") textSize**
 
-### float textWidth
+**float textWidth**
 
-### [vec4](vec4 "") tint
+**[vec4](vec4 "") tint**
 
-### [vec3](vec3 "") translation
+**[vec3](vec3 "") translation**
 
-### int8 verticalAlignment
+**int8 verticalAlignment**
 
-### bool wordWrap
+**bool wordWrap**
 

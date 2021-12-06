@@ -1,38 +1,38 @@
 # Methods
-### bool loadBackground([string](string "")  = 
+**bool loadBackground([string](string ""))**
 
-### uint getPassengers([CategoryFilter](CategoryFilter "")  = false)
+**uint getPassengers([CategoryFilter](CategoryFilter "") = false)**
 
-### uint dropPassengers([CategoryFilter](CategoryFilter "")  = true)
+**uint dropPassengers([CategoryFilter](CategoryFilter "") = true)**
 
-### uint getPassengers(const [string](string "")  = 
+**uint getPassengers(const [string](string ""))**
 
-### uint dropPassengers(const [string](string "")  = 
+**uint dropPassengers(const [string](string ""))**
 
-### bool getPassenger([GameObject](GameObject "")@  = 
+**bool getPassenger([GameObject](GameObject "")@)**
 
-### bool dropPassenger([GameObject](GameObject "")@  = 
+**bool dropPassenger([GameObject](GameObject "")@)**
 
 # Properties
-### bool canSeeIn
+**bool canSeeIn**
 
-### bool canSeeOut
+**bool canSeeOut**
 
-### bool canSeeWithin
+**bool canSeeWithin**
 
-### int capacity
+**int capacity**
 
-### [Box2F](Box2F "") dimensions
+**[Box2F](Box2F "") dimensions**
 
-### bool greedy
+**bool greedy**
 
-### [CategoryFilter](CategoryFilter "") greedyFilter
+**[CategoryFilter](CategoryFilter "") greedyFilter**
 
-### bool leaky
+**bool leaky**
 
-### void offet
+**void offet**
 
-### [vec2](vec2 "") offset
+**[vec2](vec2 "") offset**
 
-### void size
+**void size**
 

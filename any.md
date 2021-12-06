@@ -1,24 +1,24 @@
-# Factories
-### any()
+## Factories
+**any()**
 
-### any(?  = 
+**any(?)**
 
-### any(const int64  = 
+**any(const int64)**
 
-### any(const double  = 
+**any(const double)**
 
 # Methods
-### [any](any "")&inout opAssign([any](any "")  = 
+**[any](any "")&inout opAssign([any](any ""))**
 
-### void store(?  = 
+**void store(?)**
 
-### void store(const int64  = 
+**void store(const int64)**
 
-### void store(const double  = 
+**void store(const double)**
 
-### bool retrieve(?&out  = 
+**bool retrieve(?&out)**
 
-### bool retrieve(int64&out  = 
+**bool retrieve(int64&out)**
 
-### bool retrieve(double&out  = 
+**bool retrieve(double&out)**
 

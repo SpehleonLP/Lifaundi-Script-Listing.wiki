@@ -1,37 +1,37 @@
-# Factories
-### Fluid::Channel()
+## Factories
+**Fluid::Channel()**
 
 # Methods
-### bool attach([GameObject](GameObject "")@  = 
+**bool attach([GameObject](GameObject "")@, const [string](string "")) const**
 
-### void toggle()
+**void toggle()**
 
-### float getFlowRate()
+**float getFlowRate()**
 
-### bool setFlowCallback([ScriptObject](ScriptObject "")@  = 
+**bool setFlowCallback([ScriptObject](ScriptObject "")@, int id, float minFlowRate, float maxFlowRate, int enterMessageNo, int exitMessageNo = - 1) const**
 
-### bool setPressureCallback([ScriptObject](ScriptObject "")@  = 
+**bool setPressureCallback([ScriptObject](ScriptObject "")@, int id, float minFlowRate, float maxFlowRate, int enterMessageNo, int exitMessageNo = - 1) const**
 
 # Properties
-### float cosine
+**float cosine**
 
-### [vec3](vec3 "") direction
+**[vec3](vec3 "") direction**
 
-### float height
+**float height**
 
-### float inletRadius
+**float inletRadius**
 
-### float length
+**float length**
 
-### bool open
+**bool open**
 
-### float outletRadius
+**float outletRadius**
 
-### float radius
+**float radius**
 
-### [Fluid::Reservoir](Fluid__Reservoir "")@ reservoir
+**[Fluid::Reservoir](Fluid__Reservoir "")@ reservoir**
 
-### float strength
+**float strength**
 
-### [Location](Location "") transform
+**[Location](Location "") transform**
 

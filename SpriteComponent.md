@@ -1,38 +1,38 @@
 # Methods
-### bool isAnimating() const
+**bool isAnimating() const**
 
-### void over()
+**void over()**
 
-### bool playAnimation(const [string](string "")  = 
+**bool playAnimation(const [string](string ""), float fps = 20.f, int loops = 0)**
 
-### bool playAnimation(const [array](array "")<T>  = 
+**bool playAnimation(const [array](array "")<T>, float fps = 20.f, int loops = 0, int16 loopStart = - 1, int16 loopEnd = - 1)**
 
-### [vec2](vec2 "") attachment(const [string](string "")  = 
+**[vec2](vec2 "") attachment(const [string](string "")) const**
 
 # Properties
-### [string](string "") animation
+**[string](string "") animation**
 
-### uint16 clickScript
+**uint16 clickScript**
 
-### [vec2](vec2 "") dimensions
+**[vec2](vec2 "") dimensions**
 
-### [string](string "") file
+**[string](string "") file**
 
-### int frame
+**int frame**
 
-### float height
+**float height**
 
-### bool hide
+**bool hide**
 
-### bool paused
+**bool paused**
 
-### [quat](quat "") rotation
+**[quat](quat "") rotation**
 
-### [vec3](vec3 "") scaling
+**[vec3](vec3 "") scaling**
 
-### [vec4](vec4 "") tint
+**[vec4](vec4 "") tint**
 
-### [vec3](vec3 "") translation
+**[vec3](vec3 "") translation**
 
-### float width
+**float width**
 

@@ -1,24 +1,24 @@
 # Constructors
-### const_weakref()
+** const_weakref()**
 
-### const_weakref(const T@  = 
+** const_weakref(const T@)**
 
 # Methods
-### const T@ opImplCast() const
+**const T@ opImplCast() const**
 
-### const T@ get() const
+**const T@ get() const**
 
-### [const_weakref](const_weakref "")<T>&inout opHndlAssign(const [const_weakref](const_weakref "")<T>  = 
+**[const_weakref](const_weakref "")<T>&inout opHndlAssign(const [const_weakref](const_weakref "")<T>)**
 
-### [const_weakref](const_weakref "")<T>&inout opAssign(const [const_weakref](const_weakref "")<T>  = 
+**[const_weakref](const_weakref "")<T>&inout opAssign(const [const_weakref](const_weakref "")<T>)**
 
-### bool opEquals(const [const_weakref](const_weakref "")<T>  = 
+**bool opEquals(const [const_weakref](const_weakref "")<T>) const**
 
-### [const_weakref](const_weakref "")<T>&inout opHndlAssign(const T@  = 
+**[const_weakref](const_weakref "")<T>&inout opHndlAssign(const T@)**
 
-### bool opEquals(const T@  = 
+**bool opEquals(const T@) const**
 
-### [const_weakref](const_weakref "")<T>&inout opHndlAssign(const [weakref](weakref "")<T>  = 
+**[const_weakref](const_weakref "")<T>&inout opHndlAssign(const [weakref](weakref "")<T>)**
 
-### bool opEquals(const [weakref](weakref "")<T>  = 
+**bool opEquals(const [weakref](weakref "")<T>) const**
 

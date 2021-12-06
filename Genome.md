@@ -1,38 +1,38 @@
 # Methods
-### int attention() const
+**int attention() const**
 
-### int decision() const
+**int decision() const**
 
-### float getChemical(int  = 
+**float getChemical(int) const**
 
-### float adjustChemical(int  = 
+**float adjustChemical(int, float)**
 
-### bool isAwake() const
+**bool isAwake() const**
 
-### void die()
+**void die()**
 
-### bool IsPregnant() const
+**bool IsPregnant() const**
 
-### [GenomeSlot](GenomeSlot "")@ TransferEmbryo(int  = 0)
+**[GenomeSlot](GenomeSlot "")@ TransferEmbryo(int = 0)**
 
 # Properties
-### int age
+**int age**
 
-### bool asleep
+**bool asleep**
 
-### bool dead
+**bool dead**
 
-### bool dreaming
+**bool dreaming**
 
-### float drive
+**float drive**
 
-### [string](string "") embryo
+**[string](string "") embryo**
 
-### float latency
+**float latency**
 
-### bool paused
+**bool paused**
 
-### bool unconcious
+**bool unconcious**
 
-### bool zombie
+**bool zombie**
 

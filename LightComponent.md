@@ -1,22 +1,22 @@
 # Methods
-### [LightInfo](LightInfo "") getChannel(uint id = 
+**[LightInfo](LightInfo "") getChannel(uint id) const**
 
-### void setChannel(uint id = 
+**void setChannel(uint id, [LightInfo](LightInfo ""))**
 
 # Properties
-### bool castShadows
+**bool castShadows**
 
-### [vec3](vec3 "") direction
+**[vec3](vec3 "") direction**
 
-### float directionConstant
+**float directionConstant**
 
-### [vec3](vec3 "") offset
+**[vec3](vec3 "") offset**
 
-### bool on
+**bool on**
 
-### float radius
+**float radius**
 
-### float solidity
+**float solidity**
 
-### float spotlight
+**float spotlight**
 

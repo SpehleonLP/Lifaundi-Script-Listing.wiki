@@ -1,39 +1,39 @@
-# Factories
-### ScriptObject()
+## Factories
+**ScriptObject()**
 
 # Methods
-### [GameObject](GameObject "")@ opCast()
+**[GameObject](GameObject "")@ opCast()**
 
-### bool hasCoroutine()
+**bool hasCoroutine()**
 
-### void kill()
+**void kill()**
 
-### bool subscribe([ScriptObject](ScriptObject "")@  = 
+**bool subscribe([ScriptObject](ScriptObject "")@, int, int = - 1)**
 
-### bool unsubscribe([ScriptObject](ScriptObject "")@  = 
+**bool unsubscribe([ScriptObject](ScriptObject "")@, int)**
 
-### bool publish(int  = 
+**bool publish(int, ? _P1_ = null, ? _P2 = null, float delay = 0.f)**
 
-### bool hasCallback(int  = 
+**bool hasCallback(int) const**
 
-### bool send(int id = 
+**bool send(int id, [ScriptObject](ScriptObject "")@ to, ? _P1_ = null, ? _P2 = null, float delay = 0.f)**
 
-### void opCast(?&out  = 
+**void opCast(?&out)**
 
-### bool get\_bad()
+**bool get\_bad()**
 
-### bool get\_IsPaused()
+**bool get\_IsPaused()**
 
 # Properties
-### bool timerActive
+**bool timerActive**
 
-### bool timerOneShot
+**bool timerOneShot**
 
-### float timerPeriod
+**float timerPeriod**
 
-### bool timerPolite
+**bool timerPolite**
 
-### int typeId
+**int typeId**
 
-### [string](string "") typeName
+**[string](string "") typeName**
 

@@ -1,5 +1,5 @@
 # Properties
-### [vec2](vec2 "") screenSize
+**[vec2](vec2 "") screenSize**
 
-### float zoom
+**float zoom**
 

@@ -1,61 +1,61 @@
-# Factories
-### Creature(const [GameObject](GameObject "")@  = 
+## Factories
+**Creature(const [GameObject](GameObject "")@)**
 
-### Creature(const [string](string "")  = 
+**Creature(const [string](string ""))**
 
 # Methods
-### [Creature](Creature "")@ next() const
+**[Creature](Creature "")@ next() const**
 
-### [Creature](Creature "")@ prev() const
+**[Creature](Creature "")@ prev() const**
 
 # Properties
-### bool birthRegistered
+**bool birthRegistered**
 
-### bool born
+**bool born**
 
-### [string](string "") child
+**[string](string "") child**
 
-### bool concieved
+**bool concieved**
 
-### [string](string "") contact
+**[string](string "") contact**
 
-### bool deathRegistered
+**bool deathRegistered**
 
-### bool despawned
+**bool despawned**
 
-### bool died
+**bool died**
 
-### bool exported
+**bool exported**
 
-### [string](string "") father
+**[string](string "") father**
 
-### bool female
+**bool female**
 
-### [string](string "") homepage
+**[string](string "") homepage**
 
-### bool imported
+**bool imported**
 
-### bool male
+**bool male**
 
-### bool mated
+**bool mated**
 
-### [string](string "") moniker
+**[string](string "") moniker**
 
-### [string](string "") mother
+**[string](string "") mother**
 
-### [string](string "") name
+**[string](string "") name**
 
-### [string](string "") notes
+**[string](string "") notes**
 
-### [string](string "") owner
+**[string](string "") owner**
 
-### bool pregnant
+**bool pregnant**
 
-### bool selected
+**bool selected**
 
-### bool sick
+**bool sick**
 
-### bool spawned
+**bool spawned**
 
-### [string](string "") species
+**[string](string "") species**
 

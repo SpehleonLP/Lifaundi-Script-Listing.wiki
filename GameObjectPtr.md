@@ -1,7 +1,7 @@
 # Properties
-### [vec2](vec2 "") distance
+**[vec2](vec2 "") distance**
 
-### bool good
+**bool good**
 
-### [GameObject](GameObject "")@ object
+**[GameObject](GameObject "")@ object**
 

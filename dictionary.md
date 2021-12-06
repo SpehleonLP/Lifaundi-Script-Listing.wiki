@@ -24,7 +24,7 @@
 
 **void deleteAll()**
 
-**[array](array "")<T>@ getKeys() const**
+**[array](array "")<T><[string](string "")>@ getKeys() const**
 
 **bool empty() const**
 

@@ -3,3 +3,6 @@
 
 **float zoom**
 
+### Global Functions
+**[CameraComponent](CameraComponent "")@ GetCamera([GameObject](GameObject "")@)**
+

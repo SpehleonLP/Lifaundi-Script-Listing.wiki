@@ -12,3 +12,6 @@
 
 **bool emitting**
 
+### Global Functions
+**[EmitterComponent](EmitterComponent "")@ GetEmitter([GameObject](GameObject "")@, int = - 1)**
+

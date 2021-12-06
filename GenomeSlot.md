@@ -3,7 +3,7 @@
 
 **bool empty() const**
 
-**[future](future "")<T>@ initialConcentrations() const**
+**[future](future "")<T><[array](array "")<T><float>@>@ initialConcentrations() const**
 
 ### Operators
 **void opCmp([GenomeSlot](GenomeSlot "")) const**
@@ -14,13 +14,13 @@ e.g. 'object << genome'; loads genome into the object, (assuming object has no g
 **[string](string "") moniker**
 
 ### Global Functions
-**[future](future "")<T>@ Load([Genome::Type](Genome__Type ""), const [string](string ""), float chance)**
+**[future](future "")<T><[GenomeSlot](GenomeSlot "")@>@ Load([Genome::Type](Genome__Type ""), const [string](string ""), float chance)**
 
-**[future](future "")<T>@ Load([Genome::Type](Genome__Type ""), const [string](string ""), const [string](string ""), float chance)**
+**[future](future "")<T><[GenomeSlot](GenomeSlot "")@>@ Load([Genome::Type](Genome__Type ""), const [string](string ""), const [string](string ""), float chance)**
 
 **void RegisterBuilder([string](string "") genus, [Genome::GenomeBuilder](Genome__GenomeBuilder "")@)**
 
-**[future](future "")<T>@ Deifact([GenomeSlot](GenomeSlot "")@)**
+**[future](future "")<T><[GameObject](GameObject "")@>@ Deifact([GenomeSlot](GenomeSlot "")@)**
 
 # Type
 | Name | Value | Description |

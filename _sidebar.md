@@ -18,6 +18,21 @@
 
 [promise](promise)
 
+[regex](regex)
+
+### Render Components
+[EmitterComponent](EmitterComponent)
+
+[InstancedMeshComponent](InstancedMeshComponent)
+
+[MeshComponent](MeshComponent)
+
+[ScreenComponent](ScreenComponent)
+
+[SpriteComponent](SpriteComponent)
+
+[TextComponent](TextComponent)
+
 ### Math
 [box2F](box2F)
 
@@ -29,14 +44,23 @@
 
 [vec4](vec4)
 
+### Components
+[CabinComponent](CabinComponent)
+
+[CameraComponent](CameraComponent)
+
+[Genome](Genome)
+
+[LightComponent](LightComponent)
+
+[PortComponent](PortComponent)
+
 ### No module.
 [CollisionData](CollisionData)
 
 [FMOD_GUID](FMOD_GUID)
 
 [UI::KeyEvent](UI__KeyEvent)
-
-[LightInfo](LightInfo)
 
 [Location](Location)
 
@@ -47,17 +71,9 @@
 
 [Atmosphere](Atmosphere)
 
-[BlendTree](BlendTree)
-
-[CabinComponent](CabinComponent)
-
-[CameraComponent](CameraComponent)
-
 [Fluid::Channel](Fluid__Channel)
 
 [Creature](Creature)
-
-[EmitterComponent](EmitterComponent)
 
 [GameObject](GameObject)
 
@@ -65,35 +81,17 @@
 
 [GameObjectRange](GameObjectRange)
 
-[Genome](Genome)
-
 [GenomeSlot](GenomeSlot)
 
 [GridLayout](GridLayout)
 
 [UI::HoverObject](UI__HoverObject)
 
-[InstancedMeshComponent](InstancedMeshComponent)
-
 [LifeEvent](LifeEvent)
-
-[LightComponent](LightComponent)
-
-[MeshComponent](MeshComponent)
 
 [Metaroom](Metaroom)
 
-[PortComponent](PortComponent)
-
-[Regex](Regex)
-
 [Fluid::Reservoir](Fluid__Reservoir)
 
-[ScreenComponent](ScreenComponent)
-
 [ScriptObject](ScriptObject)
-
-[SpriteComponent](SpriteComponent)
-
-[TextComponent](TextComponent)
 

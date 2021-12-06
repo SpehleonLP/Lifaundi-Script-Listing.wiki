@@ -15,3 +15,6 @@
 
 **[GameObject](GameObject "")@ camera**
 
+### Global Functions
+**[ScreenComponent](ScreenComponent "")@ GetScreen([GameObject](GameObject "")@, int = - 1)**
+

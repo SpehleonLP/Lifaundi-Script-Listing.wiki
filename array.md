@@ -8,7 +8,7 @@
 ### Methods
 **void insertAt(uint index, const T value)**
 
-**void insertAt(uint index, const [array](array "")<T>&inout arr)**
+**void insertAt(uint index, const T[] arr)**
 
 **void insertLast(const T value)**
 
@@ -56,16 +56,16 @@
 
 **void insert(uint index, const T value)**
 
-**void insert(uint index, const [array](array "")<T>&inout arr)**
+**void insert(uint index, const T[] arr)**
 
 **void erase(uint)**
 
 ### Operators
-**T&inout = [array](array "")<T>*[uint index]***
+**T&inout = T[]*[uint index]***
 
-**const T&inout = const [array](array "")<T>*[uint index]***
+**const T&inout = const T[]*[uint index]***
 
-**[array](array "")<T>&inout = [array](array "")<T> *=* const [array](array "")<T>**
+**T[] = T[] *=* const T[]**
 
-**bool opEquals(const [array](array "")<T>) const**
+**bool opEquals(const T[]) const**
 

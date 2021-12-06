@@ -5,7 +5,7 @@
 
 **bool playAnimation(const [string](string ""), float fps = 20.f, int loops = 0)**
 
-**bool playAnimation(const [array](array "")<T>, float fps = 20.f, int loops = 0, int16 loopStart = - 1, int16 loopEnd = - 1)**
+**bool playAnimation(const [array](array "")<T><uint16>, float fps = 20.f, int loops = 0, int16 loopStart = - 1, int16 loopEnd = - 1)**
 
 **[vec2](vec2 "") attachment(const [string](string "")) const**
 
@@ -35,4 +35,9 @@
 **[vec2](vec2 "") dimensions**
 
 **int frame**
+
+### Global Functions
+**[SpriteComponent](SpriteComponent "")@ GetSprite([GameObject](GameObject "")@, int = - 1)**
+
+**void over([SpriteComponent](SpriteComponent "")@)**
 

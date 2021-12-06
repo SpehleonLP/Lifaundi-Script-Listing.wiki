@@ -1,5 +1,5 @@
 ### Factories
-**GameObject(uint, [array](array "")<T>)**
+**GameObject(uint, [array](array "")<T><uint>)**
 
 **GameObject(uint = 0, uint = 0)**
 

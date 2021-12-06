@@ -13,7 +13,7 @@
 **uint height() const**
 
 ### Operators
-**T&inout = [grid](grid "")<T>*[uint, uint]***
+**T&inout = [grid](grid "")<T><T>*[uint, uint]***
 
-**const T&inout = const [grid](grid "")<T>*[uint, uint]***
+**const T&inout = const [grid](grid "")<T><T>*[uint, uint]***
 

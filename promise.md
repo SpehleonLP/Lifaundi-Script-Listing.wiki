@@ -8,5 +8,5 @@ A [future](future) or [promise](promise) can be thought of as a value that will 
 ### Methods
 **void setValue(const T)**
 
-**[future](future "")<T>@ getFuture(const T)**
+**[future](future "")<T><T>@ getFuture(const T)**
 

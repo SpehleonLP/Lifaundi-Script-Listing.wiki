@@ -1,22 +1,16 @@
 # Methods
-### boolrandom([GameObject](GameObject ""
-)@&out  = 
+### bool random([GameObject](GameObject "")@&out  = 
 
-### boolfront([GameObject](GameObject ""
-)@&out  = 
+### bool front([GameObject](GameObject "")@&out  = 
 
-### [GameObjectRange](GameObjectRange ""
-)@shuffle() const
+### [GameObjectRange](GameObjectRange "")@ shuffle() const
 
-### voidpopFront()
+### void popFront()
 
 # Properties
-### [GameObject](GameObject ""
-)@ front
+### [GameObject](GameObject "")@ front
 
-### [vec2](vec2 ""
-) offset
+### [vec2](vec2 "") offset
 
-### [GameObject](GameObject ""
-)@ random
+### [GameObject](GameObject "")@ random
 

@@ -1,29 +1,23 @@
 # Factories
-### Creature(const [GameObject](GameObject ""
-)@  = 
+### Creature(const [GameObject](GameObject "")@  = 
 
-### Creature(const [string](string ""
-)  = 
+### Creature(const [string](string "")  = 
 
 # Methods
-### [Creature](Creature ""
-)@next() const
+### [Creature](Creature "")@ next() const
 
-### [Creature](Creature ""
-)@prev() const
+### [Creature](Creature "")@ prev() const
 
 # Properties
 ### bool birthRegistered
 
 ### bool born
 
-### [string](string ""
-) child
+### [string](string "") child
 
 ### bool concieved
 
-### [string](string ""
-) contact
+### [string](string "") contact
 
 ### bool deathRegistered
 
@@ -33,13 +27,11 @@
 
 ### bool exported
 
-### [string](string ""
-) father
+### [string](string "") father
 
 ### bool female
 
-### [string](string ""
-) homepage
+### [string](string "") homepage
 
 ### bool imported
 
@@ -47,20 +39,15 @@
 
 ### bool mated
 
-### [string](string ""
-) moniker
+### [string](string "") moniker
 
-### [string](string ""
-) mother
+### [string](string "") mother
 
-### [string](string ""
-) name
+### [string](string "") name
 
-### [string](string ""
-) notes
+### [string](string "") notes
 
-### [string](string ""
-) owner
+### [string](string "") owner
 
 ### bool pregnant
 
@@ -70,6 +57,5 @@
 
 ### bool spawned
 
-### [string](string ""
-) species
+### [string](string "") species
 

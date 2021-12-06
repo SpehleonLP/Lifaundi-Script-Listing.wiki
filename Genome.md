@@ -1,20 +1,19 @@
 # Methods
-### intattention() const
+### int attention() const
 
-### intdecision() const
+### int decision() const
 
-### floatgetChemical(int  = 
+### float getChemical(int  = 
 
-### floatadjustChemical(int  = 
+### float adjustChemical(int  = 
 
-### boolisAwake() const
+### bool isAwake() const
 
-### voiddie()
+### void die()
 
-### boolIsPregnant() const
+### bool IsPregnant() const
 
-### [GenomeSlot](GenomeSlot ""
-)@TransferEmbryo(int  = 0)
+### [GenomeSlot](GenomeSlot "")@ TransferEmbryo(int  = 0)
 
 # Properties
 ### int age
@@ -27,8 +26,7 @@
 
 ### float drive
 
-### [string](string ""
-) embryo
+### [string](string "") embryo
 
 ### float latency
 

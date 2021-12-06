@@ -2,57 +2,41 @@
 ### dictionary()
 
 # Methods
-### [dictionary](dictionary ""
-)&inoutopAssign(const [dictionary](dictionary ""
-)  = 
+### [dictionary](dictionary "")&inout opAssign(const [dictionary](dictionary "")  = 
 
-### voidset(const [string](string ""
-)  = 
+### void set(const [string](string "")  = 
 
-### boolget(const [string](string ""
-)  = 
+### bool get(const [string](string "")  = 
 
-### voidset(const [string](string ""
-)  = 
+### void set(const [string](string "")  = 
 
-### boolget(const [string](string ""
-)  = 
+### bool get(const [string](string "")  = 
 
-### voidset(const [string](string ""
-)  = 
+### void set(const [string](string "")  = 
 
-### boolget(const [string](string ""
-)  = 
+### bool get(const [string](string "")  = 
 
-### boolexists(const [string](string ""
-)  = 
+### bool exists(const [string](string "")  = 
 
-### boolisEmpty() const
+### bool isEmpty() const
 
-### uintgetSize() const
+### uint getSize() const
 
-### booldelete(const [string](string ""
-)  = 
+### bool delete(const [string](string "")  = 
 
-### voiddeleteAll()
+### void deleteAll()
 
-### [array](array ""
-)<T>@getKeys() const
+### [array](array "")<T>@ getKeys() const
 
-### [dictionaryValue](dictionaryValue ""
-)&inoutopIndex(const [string](string ""
-)  = 
+### [dictionaryValue](dictionaryValue "")&inout opIndex(const [string](string "")  = 
 
-### const [dictionaryValue](dictionaryValue ""
-)&inoutopIndex(const [string](string ""
-)  = 
+### const [dictionaryValue](dictionaryValue "")&inout opIndex(const [string](string "")  = 
 
-### boolempty() const
+### bool empty() const
 
-### uintsize() const
+### uint size() const
 
-### voiderase(const [string](string ""
-)  = 
+### void erase(const [string](string "")  = 
 
-### voidclear()
+### void clear()
 

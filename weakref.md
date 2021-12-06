@@ -4,23 +4,17 @@
 ### weakref(T@  = 
 
 # Methods
-### T@opImplCast()
+### T@ opImplCast()
 
-### T@get() const
+### T@ get() const
 
-### [weakref](weakref ""
-)<T>&inoutopHndlAssign(const [weakref](weakref ""
-)<T>  = 
+### [weakref](weakref "")<T>&inout opHndlAssign(const [weakref](weakref "")<T>  = 
 
-### [weakref](weakref ""
-)<T>&inoutopAssign(const [weakref](weakref ""
-)<T>  = 
+### [weakref](weakref "")<T>&inout opAssign(const [weakref](weakref "")<T>  = 
 
-### boolopEquals(const [weakref](weakref ""
-)<T>  = 
+### bool opEquals(const [weakref](weakref "")<T>  = 
 
-### [weakref](weakref ""
-)<T>&inoutopHndlAssign(T@  = 
+### [weakref](weakref "")<T>&inout opHndlAssign(T@  = 
 
-### boolopEquals(const T@  = 
+### bool opEquals(const T@  = 
 

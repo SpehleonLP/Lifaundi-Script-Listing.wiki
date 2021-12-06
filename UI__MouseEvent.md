@@ -9,6 +9,5 @@
 
 ### uint16 modifiers
 
-### [vec2](vec2 ""
-) scrolled
+### [vec2](vec2 "") scrolled
 

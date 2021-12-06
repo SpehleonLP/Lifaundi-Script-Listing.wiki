@@ -6,69 +6,65 @@
 ### array(uint length = 
 
 # Methods
-### T&inoutopIndex(uint index = 
+### T&inout opIndex(uint index = 
 
-### const T&inoutopIndex(uint index = 
+### const T&inout opIndex(uint index = 
 
-### [array](array ""
-)<T>&inoutopAssign(const [array](array ""
-)<T>  = 
+### [array](array "")<T>&inout opAssign(const [array](array "")<T>  = 
 
-### voidinsertAt(uint index = 
+### void insertAt(uint index = 
 
-### voidinsertAt(uint index = 
+### void insertAt(uint index = 
 
-### voidinsertLast(const T value = 
+### void insertLast(const T value = 
 
-### voidremoveAt(uint index = 
+### void removeAt(uint index = 
 
-### voidremoveLast()
+### void removeLast()
 
-### voidremoveRange(uint start = 
+### void removeRange(uint start = 
 
-### uintlength() const
+### uint length() const
 
-### voidreserve(uint length = 
+### void reserve(uint length = 
 
-### voidresize(uint length = 
+### void resize(uint length = 
 
-### voidsortAsc()
+### void sortAsc()
 
-### voidsortAsc(uint startAt = 
+### void sortAsc(uint startAt = 
 
-### voidsortDesc()
+### void sortDesc()
 
-### voidsortDesc(uint startAt = 
+### void sortDesc(uint startAt = 
 
-### voidreverse()
+### void reverse()
 
-### intfind(const T value = 
+### int find(const T value = 
 
-### intfind(uint startAt = 
+### int find(uint startAt = 
 
-### intfindByRef(const T value = 
+### int findByRef(const T value = 
 
-### intfindByRef(uint startAt = 
+### int findByRef(uint startAt = 
 
-### boolopEquals(const [array](array ""
-)<T>  = 
+### bool opEquals(const [array](array "")<T>  = 
 
-### boolisEmpty() const
+### bool isEmpty() const
 
-### voidsort([less](less ""
-)  = 
+### void sort([less](less "")  = 
 
-### uintsize() const
+### uint size() const
 
-### boolempty() const
+### bool empty() const
 
-### voidpush\_back(const T  = 
+### void push\_back(const T  = 
 
-### voidpop\_back()
+### void pop\_back()
 
-### voidinsert(uint index = 
+### void insert(uint index = 
 
-### voidinsert(uint index = 
+### void insert(uint index = 
 
-### voiderase(uint  = 
+### void erase(uint  = 
 

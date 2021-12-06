@@ -3,20 +3,17 @@
 
 ### LightInfo()
 
-### LightInfo([vec3](vec3 ""
-) color = 
+### LightInfo([vec3](vec3 "") color = 
 
 # Methods
-### floatcurrentIntensity() const
+### float currentIntensity() const
 
 # Properties
-### [vec3](vec3 ""
-) color
+### [vec3](vec3 "") color
 
 ### float hz
 
-### [vec2](vec2 ""
-) intensity
+### [vec2](vec2 "") intensity
 
 ### float offset
 

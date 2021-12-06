@@ -1,11 +1,11 @@
 # Methods
-### boolgetValue(T&out  = 
+### bool getValue(T&out  = 
 
-### boolvalid() const
+### bool valid() const
 
-### boolready() const
+### bool ready() const
 
-### voidwait()
+### void wait()
 
-### voidwaitFor(float  = 
+### void waitFor(float  = 
 

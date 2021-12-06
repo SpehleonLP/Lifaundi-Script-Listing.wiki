@@ -1,22 +1,20 @@
 # Methods
-### intnoLines() const
+### int noLines() const
 
-### voidsetText(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
+### void setText(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
 
-### voidsetTextln(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
+### void setTextln(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
 
-### voidappend(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
+### void append(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
 
-### voidappendln(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
+### void appendln(?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null, ?  = null)
 
-### [string](string ""
-)getText()
+### [string](string "") getText()
 
-### voidclear()
+### void clear()
 
 # Properties
-### [string](string ""
-) background
+### [string](string "") background
 
 ### uint16 clickScript
 
@@ -24,11 +22,9 @@
 
 ### int fontId
 
-### [string](string ""
-) fontName
+### [string](string "") fontName
 
-### [vec2](vec2 ""
-) fontScale
+### [vec2](vec2 "") fontScale
 
 ### bool hide
 
@@ -44,40 +40,31 @@
 
 ### bool lockScale
 
-### [vec2](vec2 ""
-) maxSize
+### [vec2](vec2 "") maxSize
 
-### [vec2](vec2 ""
-) minFontScale
+### [vec2](vec2 "") minFontScale
 
-### [vec2](vec2 ""
-) minSize
+### [vec2](vec2 "") minSize
 
 ### bool multiline
 
 ### bool readOnly
 
-### [quat](quat ""
-) rotation
+### [quat](quat "") rotation
 
-### [vec3](vec3 ""
-) scaling
+### [vec3](vec3 "") scaling
 
-### [string](string ""
-) style
+### [string](string "") style
 
 ### float textHeight
 
-### [vec2](vec2 ""
-) textSize
+### [vec2](vec2 "") textSize
 
 ### float textWidth
 
-### [vec4](vec4 ""
-) tint
+### [vec4](vec4 "") tint
 
-### [vec3](vec3 ""
-) translation
+### [vec3](vec3 "") translation
 
 ### int8 verticalAlignment
 

@@ -1,6 +1,5 @@
 # Methods
-### boolInstall([Location](Location ""
-)  = 
+### bool Install([Location](Location "")  = 
 
-### boolRemove()
+### bool Remove()
 

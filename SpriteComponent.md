@@ -1,29 +1,22 @@
 # Methods
-### boolisAnimating() const
+### bool isAnimating() const
 
-### voidover()
+### void over()
 
-### boolplayAnimation(const [string](string ""
-)  = 
+### bool playAnimation(const [string](string "")  = 
 
-### boolplayAnimation(const [array](array ""
-)<T>  = 
+### bool playAnimation(const [array](array "")<T>  = 
 
-### [vec2](vec2 ""
-)attachment(const [string](string ""
-)  = 
+### [vec2](vec2 "") attachment(const [string](string "")  = 
 
 # Properties
-### [string](string ""
-) animation
+### [string](string "") animation
 
 ### uint16 clickScript
 
-### [vec2](vec2 ""
-) dimensions
+### [vec2](vec2 "") dimensions
 
-### [string](string ""
-) file
+### [string](string "") file
 
 ### int frame
 
@@ -33,17 +26,13 @@
 
 ### bool paused
 
-### [quat](quat ""
-) rotation
+### [quat](quat "") rotation
 
-### [vec3](vec3 ""
-) scaling
+### [vec3](vec3 "") scaling
 
-### [vec4](vec4 ""
-) tint
+### [vec4](vec4 "") tint
 
-### [vec3](vec3 ""
-) translation
+### [vec3](vec3 "") translation
 
 ### float width
 

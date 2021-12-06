@@ -1,93 +1,63 @@
 # Methods
-### voidAddInput(const [string](string ""
-)  = 
+### void AddInput(const [string](string "")  = 
 
-### voidAddInput(const [string](string ""
-)  = 
+### void AddInput(const [string](string "")  = 
 
-### voidAddInput(const [string](string ""
-)  = 
+### void AddInput(const [string](string "")  = 
 
-### voidAddInput(const [string](string ""
-)  = 
+### void AddInput(const [string](string "")  = 
 
-### voidAddOutput(const [string](string ""
-)  = 
+### void AddOutput(const [string](string "")  = 
 
-### voidAddOutput(const [string](string ""
-)  = 
+### void AddOutput(const [string](string "")  = 
 
-### voidAddOutput(const [string](string ""
-)  = 
+### void AddOutput(const [string](string "")  = 
 
-### voidAddOutput(const [string](string ""
-)  = 
+### void AddOutput(const [string](string "")  = 
 
-### boolAddTransferPort(const [string](string ""
-)  = 
+### bool AddTransferPort(const [string](string "")  = 
 
-### voidRemovePort(const [string](string ""
-)  = 
+### void RemovePort(const [string](string "")  = 
 
-### boolGetInputSource(const [string](string ""
-)  = 
+### bool GetInputSource(const [string](string "")  = 
 
-### boolIsConnected(const [string](string ""
-)  = 
+### bool IsConnected(const [string](string "")  = 
 
-### boolDisconnect(const [string](string ""
-)  = 
+### bool Disconnect(const [string](string "")  = 
 
-### intDisconnect(float chance = 
+### int Disconnect(float chance = 
 
-### boolGetValue(const [string](string ""
-)  = 
+### bool GetValue(const [string](string "")  = 
 
-### boolGetValue(const [string](string ""
-)  = 
+### bool GetValue(const [string](string "")  = 
 
-### boolGetValue(const [string](string ""
-)  = 
+### bool GetValue(const [string](string "")  = 
 
-### voidSetValue(const [string](string ""
-)  = 
+### void SetValue(const [string](string "")  = 
 
-### voidSetValue(const [string](string ""
-)  = 
+### void SetValue(const [string](string "")  = 
 
-### voidSetValue(const [string](string ""
-)  = 
+### void SetValue(const [string](string "")  = 
 
-### voidSendPulse(const [string](string ""
-)  = 
+### void SendPulse(const [string](string "")  = 
 
-### voidSendPulse(const [string](string ""
-)  = 
+### void SendPulse(const [string](string "")  = 
 
-### voidSendPulse(const [string](string ""
-)  = 
+### void SendPulse(const [string](string "")  = 
 
-### boolHasInput(const [string](string ""
-)  = 
+### bool HasInput(const [string](string "")  = 
 
-### boolHasOutput(const [string](string ""
-)  = 
+### bool HasOutput(const [string](string "")  = 
 
-### boolHasChannel(const [string](string ""
-)  = 
+### bool HasChannel(const [string](string "")  = 
 
-### boolHasPort(const [string](string ""
-)  = 
+### bool HasPort(const [string](string "")  = 
 
-### [PortType](PortType ""
-)GetPortInfo(const [string](string ""
-)  = 
+### [PortType](PortType "") GetPortInfo(const [string](string "")  = 
 
-### boolIsPortInput(const [string](string ""
-)  = 
+### bool IsPortInput(const [string](string "")  = 
 
-### boolIsPortOutput(const [string](string ""
-)  = 
+### bool IsPortOutput(const [string](string "")  = 
 
 # Properties
 ### uint noConnections

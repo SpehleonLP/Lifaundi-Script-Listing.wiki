@@ -2,30 +2,27 @@
 ### ScriptObject()
 
 # Methods
-### [GameObject](GameObject ""
-)@opCast()
+### [GameObject](GameObject "")@ opCast()
 
-### boolhasCoroutine()
+### bool hasCoroutine()
 
-### voidkill()
+### void kill()
 
-### boolsubscribe([ScriptObject](ScriptObject ""
-)@  = 
+### bool subscribe([ScriptObject](ScriptObject "")@  = 
 
-### boolunsubscribe([ScriptObject](ScriptObject ""
-)@  = 
+### bool unsubscribe([ScriptObject](ScriptObject "")@  = 
 
-### boolpublish(int  = 
+### bool publish(int  = 
 
-### boolhasCallback(int  = 
+### bool hasCallback(int  = 
 
-### boolsend(int id = 
+### bool send(int id = 
 
-### voidopCast(?&out  = 
+### void opCast(?&out  = 
 
-### boolget\_bad()
+### bool get\_bad()
 
-### boolget\_IsPaused()
+### bool get\_IsPaused()
 
 # Properties
 ### bool timerActive
@@ -38,6 +35,5 @@
 
 ### int typeId
 
-### [string](string ""
-) typeName
+### [string](string "") typeName
 

@@ -1,24 +1,17 @@
 # Methods
-### boolloadBackground([string](string ""
-)  = 
+### bool loadBackground([string](string "")  = 
 
-### uintgetPassengers([CategoryFilter](CategoryFilter ""
-)  = false)
+### uint getPassengers([CategoryFilter](CategoryFilter "")  = false)
 
-### uintdropPassengers([CategoryFilter](CategoryFilter ""
-)  = true)
+### uint dropPassengers([CategoryFilter](CategoryFilter "")  = true)
 
-### uintgetPassengers(const [string](string ""
-)  = 
+### uint getPassengers(const [string](string "")  = 
 
-### uintdropPassengers(const [string](string ""
-)  = 
+### uint dropPassengers(const [string](string "")  = 
 
-### boolgetPassenger([GameObject](GameObject ""
-)@  = 
+### bool getPassenger([GameObject](GameObject "")@  = 
 
-### booldropPassenger([GameObject](GameObject ""
-)@  = 
+### bool dropPassenger([GameObject](GameObject "")@  = 
 
 # Properties
 ### bool canSeeIn
@@ -29,20 +22,17 @@
 
 ### int capacity
 
-### [Box2F](Box2F ""
-) dimensions
+### [Box2F](Box2F "") dimensions
 
 ### bool greedy
 
-### [CategoryFilter](CategoryFilter ""
-) greedyFilter
+### [CategoryFilter](CategoryFilter "") greedyFilter
 
 ### bool leaky
 
 ### void offet
 
-### [vec2](vec2 ""
-) offset
+### [vec2](vec2 "") offset
 
 ### void size
 

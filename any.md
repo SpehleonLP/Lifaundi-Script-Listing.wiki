@@ -8,19 +8,17 @@
 ### any(const double  = 
 
 # Methods
-### [any](any ""
-)&inoutopAssign([any](any ""
-)  = 
+### [any](any "")&inout opAssign([any](any "")  = 
 
-### voidstore(?  = 
+### void store(?  = 
 
-### voidstore(const int64  = 
+### void store(const int64  = 
 
-### voidstore(const double  = 
+### void store(const double  = 
 
-### boolretrieve(?&out  = 
+### bool retrieve(?&out  = 
 
-### boolretrieve(int64&out  = 
+### bool retrieve(int64&out  = 
 
-### boolretrieve(double&out  = 
+### bool retrieve(double&out  = 
 

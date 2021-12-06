@@ -1,70 +1,56 @@
 # Overview
 Used to load a metaroom from a file.
 # Methods
-### [Location](Location ""
-)opImplConv() const
+### [Location](Location "") opImplConv() const
 
-### intsize() const
+### int size() const
 
-### intFindRoom([vec2](vec2 ""
-)  = 
+### int FindRoom([vec2](vec2 "")  = 
 
-### intFindClosestRoom([vec2](vec2 ""
-)  = 
+### int FindClosestRoom([vec2](vec2 "")  = 
 
-### intget\_wallType(int  = 
+### int get\_wallType(int  = 
 
-### voidset\_wallType(int  = 
+### void set\_wallType(int  = 
 
-### [vec2](vec2 ""
-)get\_vertex(int  = 
+### [vec2](vec2 "") get\_vertex(int  = 
 
-### [vec2](vec2 ""
-)get\_ray(int  = 
+### [vec2](vec2 "") get\_ray(int  = 
 
-### [vec2](vec2 ""
-)get\_normal(int  = 
+### [vec2](vec2 "") get\_normal(int  = 
 
-### floatget\_length(int  = 
+### float get\_length(int  = 
 
-### voidset\_gravity(int  = 
+### void set\_gravity(int  = 
 
-### [vec2](vec2 ""
-)ReloadGravity(int  = 
+### [vec2](vec2 "") ReloadGravity(int  = 
 
-### floatGetPermeability(int  = 
+### float GetPermeability(int  = 
 
-### voidSetPermeability(int  = 
+### void SetPermeability(int  = 
 
-### floatAdjustSmellLevel(int  = 
+### float AdjustSmellLevel(int  = 
 
-### voidSetSmellLevel(int  = 
+### void SetSmellLevel(int  = 
 
-### floatGetSmellLevel(int  = 
+### float GetSmellLevel(int  = 
 
-### [vec2](vec2 ""
-)GetSmellGradient(int  = 
+### [vec2](vec2 "") GetSmellGradient(int  = 
 
-### [vec2](vec2 ""
-)GetMostSmellyNeighbor(int  = 
+### [vec2](vec2 "") GetMostSmellyNeighbor(int  = 
 
-### [vec2](vec2 ""
-)GetLeastSmellylNeighbor(int  = 
+### [vec2](vec2 "") GetLeastSmellylNeighbor(int  = 
 
 # Properties
 ### float area
 
-### [Atmosphere](Atmosphere ""
-)@ atmosphere
+### [Atmosphere](Atmosphere "")@ atmosphere
 
-### [Box2F](Box2F ""
-) boundingBox
+### [Box2F](Box2F "") boundingBox
 
-### [vec2](vec2 ""
-) center
+### [vec2](vec2 "") center
 
-### [vec2](vec2 ""
-) gravity
+### [vec2](vec2 "") gravity
 
 ### int roomType
 

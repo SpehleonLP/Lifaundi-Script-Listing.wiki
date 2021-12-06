@@ -1,39 +1,30 @@
 # Methods
-### boolisAnimating()
+### bool isAnimating()
 
-### [BlendTree](BlendTree ""
-)@loadBlendTree(const [string](string ""
-)  = 
+### [BlendTree](BlendTree "")@ loadBlendTree(const [string](string "")  = 
 
-### [string](string ""
-)blendTreeName() const
+### [string](string "") blendTreeName() const
 
-### [BlendTree](BlendTree ""
-)@getBlendTree() const
+### [BlendTree](BlendTree "")@ getBlendTree() const
 
-### boolplayAnimation(const [string](string ""
-)  = 
+### bool playAnimation(const [string](string "")  = 
 
-### boolplayAnimation([Regex](Regex ""
-)@  = 
+### bool playAnimation([Regex](Regex "")@  = 
 
-### voidclearAnimation()
+### void clearAnimation()
 
-### boolclearBlendTree()
+### bool clearBlendTree()
 
 # Properties
-### [string](string ""
-) animation
+### [string](string "") animation
 
-### [string](string ""
-) animation
+### [string](string "") animation
 
 ### uint16 clickScript
 
 ### uint count
 
-### [string](string ""
-) file
+### [string](string "") file
 
 ### bool hide
 
@@ -41,20 +32,15 @@
 
 ### bool isDecal
 
-### [string](string ""
-) name
+### [string](string "") name
 
 ### bool paused
 
-### [quat](quat ""
-) rotation
+### [quat](quat "") rotation
 
-### [vec3](vec3 ""
-) scaling
+### [vec3](vec3 "") scaling
 
-### [vec4](vec4 ""
-) tint
+### [vec4](vec4 "") tint
 
-### [vec3](vec3 ""
-) translation
+### [vec3](vec3 "") translation
 

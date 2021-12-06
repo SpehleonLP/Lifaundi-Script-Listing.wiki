@@ -1,19 +1,14 @@
 # Methods
-### voidopCmp([GenomeSlot](GenomeSlot ""
-)  = 
+### void opCmp([GenomeSlot](GenomeSlot "")  = 
 
-### voidtakeFrom([GenomeSlot](GenomeSlot ""
-)@  = 
+### void takeFrom([GenomeSlot](GenomeSlot "")@  = 
 
-### boolempty() const
+### bool empty() const
 
-### voidopShl\_r([GameObject](GameObject ""
-)@  = 
+### void opShl\_r([GameObject](GameObject "")@  = 
 e.g. 'object << genome'; loads genome into the object, (assuming object has no genome set).  Blocking.
-### [Future](Future ""
-)<T>@initialConcentrations() const
+### [Future](Future "")<T>@ initialConcentrations() const
 
 # Properties
-### [string](string ""
-) moniker
+### [string](string "") moniker
 

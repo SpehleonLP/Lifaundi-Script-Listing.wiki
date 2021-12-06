@@ -11,51 +11,32 @@ w = cos(angle/2)
 
 ### quat(float  = 
 
-### quat(const [vec3](vec3 ""
-)  = 
+### quat(const [vec3](vec3 "")  = 
 
-### quat([quat](quat ""
-)  = 
+### quat([quat](quat "")  = 
 
 # Methods
-### [quat](quat ""
-)opAdd(const [quat](quat ""
-)  = 
+### [quat](quat "") opAdd(const [quat](quat "")  = 
 
-### [quat](quat ""
-)opMul(const [quat](quat ""
-)  = 
+### [quat](quat "") opMul(const [quat](quat "")  = 
 
-### [vec3](vec3 ""
-)opMul(const [vec3](vec3 ""
-)  = 
+### [vec3](vec3 "") opMul(const [vec3](vec3 "")  = 
 
-### [vec4](vec4 ""
-)opMul(const [vec4](vec4 ""
-)  = 
+### [vec4](vec4 "") opMul(const [vec4](vec4 "")  = 
 
-### [quat](quat ""
-)&inoutopAddAssign(const [quat](quat ""
-)  = 
+### [quat](quat "")&inout opAddAssign(const [quat](quat "")  = 
 
-### [quat](quat ""
-)&inoutopMulAssign(const [quat](quat ""
-)  = 
+### [quat](quat "")&inout opMulAssign(const [quat](quat "")  = 
 
-### [quat](quat ""
-)opMul(float  = 
+### [quat](quat "") opMul(float  = 
 
-### [quat](quat ""
-)opDiv(float  = 
+### [quat](quat "") opDiv(float  = 
 
-### [quat](quat ""
-)&inoutopMulAssign(float  = 
+### [quat](quat "")&inout opMulAssign(float  = 
 
-### [quat](quat ""
-)&inoutopDivAssign(float  = 
+### [quat](quat "")&inout opDivAssign(float  = 
 
-### [quat](quat ""
-)opMul\_r(float  = 
+### [quat](quat "") opMul\_r(float  = 
 
 # Properties
 ### float w

@@ -1,132 +1,94 @@
 # Constructors
 ### string()
 
-### string(const [string](string ""
-)  = 
+### string(const [string](string "")  = 
 
 ### string(?  = 
 
 # Methods
-### [string](string ""
-)&inoutopAssign(const [string](string ""
-)  = 
+### [string](string "")&inout opAssign(const [string](string "")  = 
 
-### [string](string ""
-)&inoutopAddAssign(const [string](string ""
-)  = 
+### [string](string "")&inout opAddAssign(const [string](string "")  = 
 
-### boolopEquals(const [string](string ""
-)  = 
+### bool opEquals(const [string](string "")  = 
 
-### intopCmp(const [string](string ""
-)  = 
+### int opCmp(const [string](string "")  = 
 
-### [string](string ""
-)opAdd(const [string](string ""
-)  = 
+### [string](string "") opAdd(const [string](string "")  = 
 
-### uintlength() const
+### uint length() const
 
-### voidresize(uint  = 
+### void resize(uint  = 
 
-### boolisEmpty() const
+### bool isEmpty() const
 
-### uint8&inoutopIndex(uint  = 
+### uint8&inout opIndex(uint  = 
 
-### const uint8&inoutopIndex(uint  = 
+### const uint8&inout opIndex(uint  = 
 
-### [string](string ""
-)&inoutopAssign(double  = 
+### [string](string "")&inout opAssign(double  = 
 
-### [string](string ""
-)&inoutopAddAssign(double  = 
+### [string](string "")&inout opAddAssign(double  = 
 
-### [string](string ""
-)opAdd(double  = 
+### [string](string "") opAdd(double  = 
 
-### [string](string ""
-)opAdd\_r(double  = 
+### [string](string "") opAdd\_r(double  = 
 
-### [string](string ""
-)&inoutopAssign(float  = 
+### [string](string "")&inout opAssign(float  = 
 
-### [string](string ""
-)&inoutopAddAssign(float  = 
+### [string](string "")&inout opAddAssign(float  = 
 
-### [string](string ""
-)opAdd(float  = 
+### [string](string "") opAdd(float  = 
 
-### [string](string ""
-)opAdd\_r(float  = 
+### [string](string "") opAdd\_r(float  = 
 
-### [string](string ""
-)&inoutopAssign(int64  = 
+### [string](string "")&inout opAssign(int64  = 
 
-### [string](string ""
-)&inoutopAddAssign(int64  = 
+### [string](string "")&inout opAddAssign(int64  = 
 
-### [string](string ""
-)opAdd(int64  = 
+### [string](string "") opAdd(int64  = 
 
-### [string](string ""
-)opAdd\_r(int64  = 
+### [string](string "") opAdd\_r(int64  = 
 
-### [string](string ""
-)&inoutopAssign(uint64  = 
+### [string](string "")&inout opAssign(uint64  = 
 
-### [string](string ""
-)&inoutopAddAssign(uint64  = 
+### [string](string "")&inout opAddAssign(uint64  = 
 
-### [string](string ""
-)opAdd(uint64  = 
+### [string](string "") opAdd(uint64  = 
 
-### [string](string ""
-)opAdd\_r(uint64  = 
+### [string](string "") opAdd\_r(uint64  = 
 
-### [string](string ""
-)&inoutopAssign(bool  = 
+### [string](string "")&inout opAssign(bool  = 
 
-### [string](string ""
-)&inoutopAddAssign(bool  = 
+### [string](string "")&inout opAddAssign(bool  = 
 
-### [string](string ""
-)opAdd(bool  = 
+### [string](string "") opAdd(bool  = 
 
-### [string](string ""
-)opAdd\_r(bool  = 
+### [string](string "") opAdd\_r(bool  = 
 
-### [string](string ""
-)substr(uint start = 0, int count = - 1) const
+### [string](string "") substr(uint start = 0, int count = - 1) const
 
-### intfindFirst(const [string](string ""
-)  = 
+### int findFirst(const [string](string "")  = 
 
-### intfindFirstOf(const [string](string ""
-)  = 
+### int findFirstOf(const [string](string "")  = 
 
-### intfindFirstNotOf(const [string](string ""
-)  = 
+### int findFirstNotOf(const [string](string "")  = 
 
-### intfindLast(const [string](string ""
-)  = 
+### int findLast(const [string](string "")  = 
 
-### intfindLastOf(const [string](string ""
-)  = 
+### int findLastOf(const [string](string "")  = 
 
-### intfindLastNotOf(const [string](string ""
-)  = 
+### int findLastNotOf(const [string](string "")  = 
 
-### voidinsert(uint pos = 
+### void insert(uint pos = 
 
-### voiderase(uint pos = 
+### void erase(uint pos = 
 
-### uintsize() const
+### uint size() const
 
-### boolempty() const
+### bool empty() const
 
-### intfind(const [string](string ""
-)  = 
+### int find(const [string](string "")  = 
 
-### intrfind(const [string](string ""
-)  = 
+### int rfind(const [string](string "")  = 
 

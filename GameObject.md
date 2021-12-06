@@ -4,142 +4,109 @@
 ### GameObject(uint  = 0, uint  = 0)
 
 # Methods
-### boolhasCoroutine()
+### bool hasCoroutine()
 
-### voidkill()
+### void kill()
 
-### boolsubscribe([ScriptObject](ScriptObject ""
-)@  = 
+### bool subscribe([ScriptObject](ScriptObject "")@  = 
 
-### boolunsubscribe([ScriptObject](ScriptObject ""
-)@  = 
+### bool unsubscribe([ScriptObject](ScriptObject "")@  = 
 
-### boolpublish(int  = 
+### bool publish(int  = 
 
-### boolhasCallback(int  = 
+### bool hasCallback(int  = 
 
-### boolsend(int id = 
+### bool send(int id = 
 
-### voidopCast(?&out  = 
+### void opCast(?&out  = 
 
-### boolget\_bad()
+### bool get\_bad()
 
-### boolget\_IsPaused()
+### bool get\_IsPaused()
 
-### [ScriptObject](ScriptObject ""
-)@opImplCast()
+### [ScriptObject](ScriptObject "")@ opImplCast()
 
-### [GameObject](GameObject ""
-)@clone()
+### [GameObject](GameObject "")@ clone()
 
-### [CameraComponent](CameraComponent ""
-)@camera()
+### [CameraComponent](CameraComponent "")@ camera()
 
-### const [CameraComponent](CameraComponent ""
-)@camera() const
+### const [CameraComponent](CameraComponent "")@ camera() const
 
-### boolIsOnScreen() const
+### bool IsOnScreen() const
 
-### boolisTouching([GameObject](GameObject ""
-)@  = 
+### bool isTouching([GameObject](GameObject "")@  = 
 
-### boolisVisible([GameObject](GameObject ""
-)@  = 
+### bool isVisible([GameObject](GameObject "")@  = 
 
-### boolplaySound([string](string ""
-)  = 
+### bool playSound([string](string "")  = 
 
-### boolloopSound([string](string ""
-)  = 
+### bool loopSound([string](string "")  = 
 
-### voidstopSound()
+### void stopSound()
 
-### boolstimulate([GameObject](GameObject ""
-)@  = 
+### bool stimulate([GameObject](GameObject "")@  = 
 
-### intstimulate([GameObjectRange](GameObjectRange ""
-)@  = 
+### int stimulate([GameObjectRange](GameObjectRange "")@  = 
 
-### boolvocalize([string](string ""
-)  = 
+### bool vocalize([string](string "")  = 
 
-### voidshout([string](string ""
-)  = 
+### void shout([string](string "")  = 
 
-### voidshout([string](string ""
-)  = 
+### void shout([string](string "")  = 
 
-### voidshout([string](string ""
-)  = 
+### void shout([string](string "")  = 
 
-### boolIsSomewhere() const
+### bool IsSomewhere() const
 
-### boolInVehicle() const
+### bool InVehicle() const
 
-### boolIsAttached() const
+### bool IsAttached() const
 
-### boolIsAutonomous() const
+### bool IsAutonomous() const
 
-### boolAttachTo([GameObject](GameObject ""
-)@  = 
+### bool AttachTo([GameObject](GameObject "")@  = 
 
-### boolFloatRelative([GameObject](GameObject ""
-)@  = 
+### bool FloatRelative([GameObject](GameObject "")@  = 
 
-### boolIsRelativeTo([GameObject](GameObject ""
-)@  = 
+### bool IsRelativeTo([GameObject](GameObject "")@  = 
 
-### [GameObject](GameObject ""
-)@GetAttached() const
+### [GameObject](GameObject "")@ GetAttached() const
 
-### [GameObject](GameObject ""
-)@GetVehicle() const
+### [GameObject](GameObject "")@ GetVehicle() const
 
-### [vec2](vec2 ""
-)GetPosition() const
+### [vec2](vec2 "") GetPosition() const
 
-### voidSetPosition([vec2](vec2 ""
-)  = 
+### void SetPosition([vec2](vec2 "")  = 
 
-### [quat](quat ""
-)GetRotation() const
+### [quat](quat "") GetRotation() const
 
-### voidSetRotation([quat](quat ""
-)  = 
+### void SetRotation([quat](quat "")  = 
 
-### floatGetScaling() const
+### float GetScaling() const
 
-### voidSetScaling(float  = 
+### void SetScaling(float  = 
 
-### [vec2](vec2 ""
-)GetVelocity() const
+### [vec2](vec2 "") GetVelocity() const
 
-### voidSetVelocity([vec2](vec2 ""
-)  = 
+### void SetVelocity([vec2](vec2 "")  = 
 
-### voidSetForwardVelocity([vec2](vec2 ""
-)  = 
+### void SetForwardVelocity([vec2](vec2 "")  = 
 
-### [vec2](vec2 ""
-)GetForwardVelocity()
+### [vec2](vec2 "") GetForwardVelocity()
 
-### [vec3](vec3 ""
-)GetOmega() const
+### [vec3](vec3 "") GetOmega() const
 
-### voidSetOmega([vec3](vec3 ""
-)  = 
+### void SetOmega([vec3](vec3 "")  = 
 
-### boolSafePosition([vec2](vec2 ""
-)  = 
+### bool SafePosition([vec2](vec2 "")  = 
 
-### boolSafeTransform([Location](Location ""
-)  = 
+### bool SafeTransform([Location](Location "")  = 
 
-### uintnoSmells() const
+### uint noSmells() const
 
-### boolisEmitting() const
+### bool isEmitting() const
 
-### voidclearSmell(int  = - 1)
+### void clearSmell(int  = - 1)
 
 # Properties
 ### float angDrag
@@ -148,8 +115,7 @@
 
 ### bool carryable
 
-### [Category](Category ""
-) category
+### [Category](Category "") category
 
 ### bool creaturePermission
 
@@ -163,11 +129,9 @@
 
 ### float friction
 
-### [GameObject](GameObject ""
-)@ heldBy
+### [GameObject](GameObject "")@ heldBy
 
-### [GameObject](GameObject ""
-)@ holding
+### [GameObject](GameObject "")@ holding
 
 ### bool immobile
 
@@ -197,13 +161,11 @@
 
 ### float top
 
-### [Location](Location ""
-) transform
+### [Location](Location "") transform
 
 ### int typeId
 
-### [string](string ""
-) typeName
+### [string](string "") typeName
 
 ### int voice
 

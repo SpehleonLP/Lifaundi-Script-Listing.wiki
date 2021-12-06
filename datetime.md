@@ -1,46 +1,34 @@
 # Constructors
 ### datetime()
 
-### datetime(const [datetime](datetime ""
-)  = 
+### datetime(const [datetime](datetime "")  = 
 
 ### datetime(uint  = 
 
 # Methods
-### [datetime](datetime ""
-)&inoutopAssign(const [datetime](datetime ""
-)  = 
+### [datetime](datetime "")&inout opAssign(const [datetime](datetime "")  = 
 
-### boolsetDate(uint year = 
+### bool setDate(uint year = 
 
-### boolsetTime(uint hour = 
+### bool setTime(uint hour = 
 
-### doubleopSub(const [datetime](datetime ""
-)  = 
+### double opSub(const [datetime](datetime "")  = 
 
-### [datetime](datetime ""
-)opAdd(int64 seconds = 
+### [datetime](datetime "") opAdd(int64 seconds = 
 
-### [datetime](datetime ""
-)opAdd\_r(int64 seconds = 
+### [datetime](datetime "") opAdd\_r(int64 seconds = 
 
-### [datetime](datetime ""
-)&inoutopAddAssign(int64 seconds = 
+### [datetime](datetime "")&inout opAddAssign(int64 seconds = 
 
-### [datetime](datetime ""
-)opSub(int64 seconds = 
+### [datetime](datetime "") opSub(int64 seconds = 
 
-### [datetime](datetime ""
-)opSub\_r(int64 seconds = 
+### [datetime](datetime "") opSub\_r(int64 seconds = 
 
-### [datetime](datetime ""
-)&inoutopSubAssign(int64 seconds = 
+### [datetime](datetime "")&inout opSubAssign(int64 seconds = 
 
-### boolopEquals(const [datetime](datetime ""
-)  = 
+### bool opEquals(const [datetime](datetime "")  = 
 
-### intopCmp(const [datetime](datetime ""
-)  = 
+### int opCmp(const [datetime](datetime "")  = 
 
 # Properties
 ### uint day

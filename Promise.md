@@ -2,8 +2,7 @@
 ### Promise()
 
 # Methods
-### voidsetValue(const T  = 
+### void setValue(const T  = 
 
-### [Future](Future ""
-)<T>@getFuture(const T  = 
+### [Future](Future "")<T>@ getFuture(const T  = 
 

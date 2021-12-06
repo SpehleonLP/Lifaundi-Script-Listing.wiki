@@ -4,30 +4,21 @@
 ### const_weakref(const T@  = 
 
 # Methods
-### const T@opImplCast() const
+### const T@ opImplCast() const
 
-### const T@get() const
+### const T@ get() const
 
-### [const_weakref](const_weakref ""
-)<T>&inoutopHndlAssign(const [const_weakref](const_weakref ""
-)<T>  = 
+### [const_weakref](const_weakref "")<T>&inout opHndlAssign(const [const_weakref](const_weakref "")<T>  = 
 
-### [const_weakref](const_weakref ""
-)<T>&inoutopAssign(const [const_weakref](const_weakref ""
-)<T>  = 
+### [const_weakref](const_weakref "")<T>&inout opAssign(const [const_weakref](const_weakref "")<T>  = 
 
-### boolopEquals(const [const_weakref](const_weakref ""
-)<T>  = 
+### bool opEquals(const [const_weakref](const_weakref "")<T>  = 
 
-### [const_weakref](const_weakref ""
-)<T>&inoutopHndlAssign(const T@  = 
+### [const_weakref](const_weakref "")<T>&inout opHndlAssign(const T@  = 
 
-### boolopEquals(const T@  = 
+### bool opEquals(const T@  = 
 
-### [const_weakref](const_weakref ""
-)<T>&inoutopHndlAssign(const [weakref](weakref ""
-)<T>  = 
+### [const_weakref](const_weakref "")<T>&inout opHndlAssign(const [weakref](weakref "")<T>  = 
 
-### boolopEquals(const [weakref](weakref ""
-)<T>  = 
+### bool opEquals(const [weakref](weakref "")<T>  = 
 

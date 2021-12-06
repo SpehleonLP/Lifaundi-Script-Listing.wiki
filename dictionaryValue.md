@@ -2,31 +2,23 @@
 ### dictionaryValue()
 
 # Methods
-### [dictionaryValue](dictionaryValue ""
-)&inoutopAssign(const [dictionaryValue](dictionaryValue ""
-)  = 
+### [dictionaryValue](dictionaryValue "")&inout opAssign(const [dictionaryValue](dictionaryValue "")  = 
 
-### [dictionaryValue](dictionaryValue ""
-)&inoutopHndlAssign(const ?  = 
+### [dictionaryValue](dictionaryValue "")&inout opHndlAssign(const ?  = 
 
-### [dictionaryValue](dictionaryValue ""
-)&inoutopHndlAssign(const [dictionaryValue](dictionaryValue ""
-)  = 
+### [dictionaryValue](dictionaryValue "")&inout opHndlAssign(const [dictionaryValue](dictionaryValue "")  = 
 
-### [dictionaryValue](dictionaryValue ""
-)&inoutopAssign(const ?  = 
+### [dictionaryValue](dictionaryValue "")&inout opAssign(const ?  = 
 
-### [dictionaryValue](dictionaryValue ""
-)&inoutopAssign(double  = 
+### [dictionaryValue](dictionaryValue "")&inout opAssign(double  = 
 
-### [dictionaryValue](dictionaryValue ""
-)&inoutopAssign(int64  = 
+### [dictionaryValue](dictionaryValue "")&inout opAssign(int64  = 
 
-### voidopCast(?&out  = 
+### void opCast(?&out  = 
 
-### voidopConv(?&out  = 
+### void opConv(?&out  = 
 
-### int64opConv()
+### int64 opConv()
 
-### doubleopConv()
+### double opConv()
 

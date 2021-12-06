@@ -1,21 +1,16 @@
 # Factories
-### Regex([string](string ""
-)  = 
+### Regex([string](string "")  = 
 
 # Methods
-### [string](string ""
-)&inoutget\_pattern()
+### [string](string "")&inout get\_pattern()
 
-### intget\_capturingGroups()
+### int get\_capturingGroups()
 
-### intget\_programSize()
+### int get\_programSize()
 
-### boolmatch([string](string ""
-)  = 
+### bool match([string](string "")  = 
 
-### boolcheckRewriteString([string](string ""
-)  = 
+### bool checkRewriteString([string](string "")  = 
 
-### boolrewrite([string](string ""
-)&out  = 
+### bool rewrite([string](string "")&out  = 
 

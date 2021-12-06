@@ -1,164 +1,120 @@
 # Methods
-### boolempty() const
+### bool empty() const
 
-### uintsize() const
+### uint size() const
 
-### voidclearAll() const
+### void clearAll() const
 
-### voidclearArrays() const
+### void clearArrays() const
 
-### voidclearAnimation() const
+### void clearAnimation() const
 
-### boolflushChanges() const
+### bool flushChanges() const
 
-### boolcanRender() const
+### bool canRender() const
 
-### [string](string ""
-)getError() const
+### [string](string "") getError() const
 
-### voidgetRoots([array](array ""
-)<T>@&out  = 
+### void getRoots([array](array "")<T>@&out  = 
 
-### voidgetTranslations([array](array ""
-)<T>@&out  = 
+### void getTranslations([array](array "")<T>@&out  = 
 
-### voidgetRotations([array](array ""
-)<T>@&out  = 
+### void getRotations([array](array "")<T>@&out  = 
 
-### voidgetScalings([array](array ""
-)<T>@&out  = 
+### void getScalings([array](array "")<T>@&out  = 
 
-### voidgetColors([array](array ""
-)<T>@&out  = 
+### void getColors([array](array "")<T>@&out  = 
 
-### voidsetRoots([array](array ""
-)<T>@  = 
+### void setRoots([array](array "")<T>@  = 
 
-### voidsetTranslations([array](array ""
-)<T>@  = 
+### void setTranslations([array](array "")<T>@  = 
 
-### voidsetRotations([array](array ""
-)<T>@  = 
+### void setRotations([array](array "")<T>@  = 
 
-### voidsetScalings([array](array ""
-)<T>@  = 
+### void setScalings([array](array "")<T>@  = 
 
-### voidsetColors([array](array ""
-)<T>@  = 
+### void setColors([array](array "")<T>@  = 
 
-### voidanimateTranslations([array](array ""
-)<T>@  = 
+### void animateTranslations([array](array "")<T>@  = 
 
-### voidanimateRotations([array](array ""
-)<T>@  = 
+### void animateRotations([array](array "")<T>@  = 
 
-### voidanimateScalings([array](array ""
-)<T>@  = 
+### void animateScalings([array](array "")<T>@  = 
 
-### voidanimateColors([array](array ""
-)<T>@  = 
+### void animateColors([array](array "")<T>@  = 
 
-### voidsetFPS(float fps = 
+### void setFPS(float fps = 
 
-### floatgetFPS() const
+### float getFPS() const
 
-### uintgetChildren(uint  = 
+### uint getChildren(uint  = 
 
-### uintgetChildren(uint  = 
+### uint getChildren(uint  = 
 
-### uintgetDepth(uint  = 
+### uint getDepth(uint  = 
 
-### voidforwardRotations([array](array ""
-)<T>&out  = 
+### void forwardRotations([array](array "")<T>&out  = 
 
-### voidforwardScalings([array](array ""
-)<T>&out  = 
+### void forwardScalings([array](array "")<T>&out  = 
 
-### voidforwardColors([array](array ""
-)<T>&out  = 
+### void forwardColors([array](array "")<T>&out  = 
 
-### voidinverseRotations([array](array ""
-)<T>&inout  = 
+### void inverseRotations([array](array "")<T>&inout  = 
 
-### voidinverseScalings([array](array ""
-)<T>&inout  = 
+### void inverseScalings([array](array "")<T>&inout  = 
 
-### voidinverseColors([array](array ""
-)<T>&inout  = 
+### void inverseColors([array](array "")<T>&inout  = 
 
-### voidcurrentTranslations([array](array ""
-)<T>&inout  = 
+### void currentTranslations([array](array "")<T>&inout  = 
 
-### voidcurrentRotations([array](array ""
-)<T>&inout  = 
+### void currentRotations([array](array "")<T>&inout  = 
 
-### voidcurrentScalings([array](array ""
-)<T>&inout  = 
+### void currentScalings([array](array "")<T>&inout  = 
 
-### voidcurrentColors([array](array ""
-)<T>&inout  = 
+### void currentColors([array](array "")<T>&inout  = 
 
-### voidgetMeshes([array](array ""
-)<T>@&out  = 
+### void getMeshes([array](array "")<T>@&out  = 
 
-### voidsetMeshes([array](array ""
-)<T>@  = 
+### void setMeshes([array](array "")<T>@  = 
 
-### intgetNodeId([string](string ""
-)  = 
+### int getNodeId([string](string "")  = 
 
-### intgetNodeId([Regex](Regex ""
-)@  = 
+### int getNodeId([Regex](Regex "")@  = 
 
-### const [string](string ""
-)&inoutgetNodeName(int id = 
+### const [string](string "")&inout getNodeName(int id = 
 
-### intgetMeshId([string](string ""
-)  = 
+### int getMeshId([string](string "")  = 
 
-### intgetMeshId([Regex](Regex ""
-)@  = 
+### int getMeshId([Regex](Regex "")@  = 
 
-### const [string](string ""
-)&inoutgetMeshName(int id = 
+### const [string](string "")&inout getMeshName(int id = 
 
-### boolrelativeNodeTransform(int  = 
+### bool relativeNodeTransform(int  = 
 
-### voidgetMorphs([array](array ""
-)<T>@&out  = 
+### void getMorphs([array](array "")<T>@&out  = 
 
-### voidsetMorphs([array](array ""
-)<T>@  = 
+### void setMorphs([array](array "")<T>@  = 
 
-### voidanimateMorphs([array](array ""
-)<T>@  = 
+### void animateMorphs([array](array "")<T>@  = 
 
-### voidforwardMorphs([array](array ""
-)<T>&out  = 
+### void forwardMorphs([array](array "")<T>&out  = 
 
-### voidinverseMorphs([array](array ""
-)<T>&inout  = 
+### void inverseMorphs([array](array "")<T>&inout  = 
 
-### voidcurrentMorphs([array](array ""
-)<T>&inout  = 
+### void currentMorphs([array](array "")<T>&inout  = 
 
 # Properties
 ### uint16 clickScript
 
-### [string](string ""
-) file
+### [string](string "") file
 
 ### bool hide
 
-### [quat](quat ""
-) rotation
+### [quat](quat "") rotation
 
-### [vec3](vec3 ""
-) scaling
+### [vec3](vec3 "") scaling
 
-### [vec4](vec4 ""
-) tint
+### [vec4](vec4 "") tint
 
-### [vec3](vec3 ""
-) translation
+### [vec3](vec3 "") translation
 

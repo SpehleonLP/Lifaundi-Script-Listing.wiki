@@ -2,16 +2,13 @@
 ### GridLayout(uint theme = 
 
 # Methods
-### voidinsertGrid([string](string ""
-) parent = 
+### void insertGrid([string](string "") parent = 
 
-### boolremoveGrid([string](string ""
-)  = 
+### bool removeGrid([string](string "")  = 
 
-### booldoesContainGrid([string](string ""
-)  = 
+### bool doesContainGrid([string](string "")  = 
 
-### boolremove(?  = 
+### bool remove(?  = 
 
-### booldoesContain(?  = 
+### bool doesContain(?  = 
 

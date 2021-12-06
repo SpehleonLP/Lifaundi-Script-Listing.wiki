@@ -6,13 +6,13 @@
 ### grid(uint  = 
 
 # Methods
-### T&inoutopIndex(uint  = 
+### T&inout opIndex(uint  = 
 
-### const T&inoutopIndex(uint  = 
+### const T&inout opIndex(uint  = 
 
-### voidresize(uint width = 
+### void resize(uint width = 
 
-### uintwidth() const
+### uint width() const
 
-### uintheight() const
+### uint height() const
 

@@ -1,19 +1,19 @@
-# Constructors
-** LightInfo()**
+### Constructors
+**LightInfo()**
 
-** LightInfo()**
+**LightInfo()**
 
-** LightInfo([vec3](vec3 "") color, [vec2](vec2 "") intensity, float hz = - 1, float offset = 0)**
+**LightInfo([vec3](vec3 "") color, [vec2](vec2 "") intensity, float hz = - 1, float offset = 0)**
 
-# Methods
+### Methods
 **float currentIntensity() const**
 
-# Properties
+### Properties
 **[vec3](vec3 "") color**
 
-**float hz**
-
 **[vec2](vec2 "") intensity**
+
+**float hz**
 
 **float offset**
 

@@ -1,11 +1,11 @@
-## Factories
+### Factories
 **grid()**
 
 **grid(uint, uint)**
 
 **grid(uint, uint, const T)**
 
-# Methods
+### Methods
 **T&inout opIndex(uint, uint)**
 
 **const T&inout opIndex(uint, uint) const**

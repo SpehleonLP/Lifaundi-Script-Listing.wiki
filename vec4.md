@@ -1,27 +1,27 @@
-## Overview
+### Overview
 Represents a 4D point/vector; an x,y,z,w set.
-# Constructors
-** vec4()**
+### Constructors
+**vec4()**
 
-** vec4()**
+**vec4()**
 
-** vec4(float)**
+**vec4(float)**
 
-** vec4(float, float, float, float)**
+**vec4(float, float, float, float)**
 
-** vec4([vec3](vec3 ""), float)**
+**vec4([vec3](vec3 ""), float)**
 
-** vec4(float, [vec3](vec3 ""))**
+**vec4(float, [vec3](vec3 ""))**
 
-** vec4([vec2](vec2 ""), [vec2](vec2 ""))**
+**vec4([vec2](vec2 ""), [vec2](vec2 ""))**
 
-** vec4([vec2](vec2 ""), float, float)**
+**vec4([vec2](vec2 ""), float, float)**
 
-** vec4(float, [vec2](vec2 ""), float)**
+**vec4(float, [vec2](vec2 ""), float)**
 
-** vec4(float, float, [vec2](vec2 ""))**
+**vec4(float, float, [vec2](vec2 ""))**
 
-# Methods
+### Methods
 **[vec4](vec4 "")&inout opAddAssign(const [vec4](vec4 ""))**
 
 **[vec4](vec4 "")&inout opSubAssign(const [vec4](vec4 ""))**
@@ -64,20 +64,20 @@ Represents a 4D point/vector; an x,y,z,w set.
 
 **[vec4](vec4 "") opNeg() const**
 
-# Properties
-**float a**
-
-**float b**
-
-**float g**
-
-**float r**
-
-**float w**
-
+### Properties
 **float x**
 
 **float y**
 
 **float z**
+
+**float w**
+
+**float r**
+
+**float g**
+
+**float b**
+
+**float a**
 

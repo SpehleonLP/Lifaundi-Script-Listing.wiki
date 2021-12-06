@@ -1,4 +1,4 @@
-## Factories
+### Factories
 **any()**
 
 **any(?)**
@@ -7,7 +7,7 @@
 
 **any(const double)**
 
-# Methods
+### Methods
 **[any](any "")&inout opAssign([any](any ""))**
 
 **void store(?)**

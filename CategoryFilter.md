@@ -1,13 +1,13 @@
-# Constructors
-** CategoryFilter()**
+### Constructors
+**CategoryFilter()**
 
-** CategoryFilter()**
+**CategoryFilter()**
 
-** CategoryFilter(bool)**
+**CategoryFilter(bool)**
 
-** CategoryFilter([Category](Category ""))**
+**CategoryFilter([Category](Category ""))**
 
-# Methods
+### Methods
 **[CategoryFilter](CategoryFilter "") opEquals([CategoryFilter](CategoryFilter ""))**
 
 **[CategoryFilter](CategoryFilter "") opEquals([Category](Category ""))**

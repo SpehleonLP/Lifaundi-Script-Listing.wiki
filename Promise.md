@@ -1,7 +1,7 @@
-## Factories
+### Factories
 **Promise()**
 
-# Methods
+### Methods
 **void setValue(const T)**
 
 **[Future](Future "")<T>@ getFuture(const T)**

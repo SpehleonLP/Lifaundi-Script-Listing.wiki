@@ -1,9 +1,9 @@
-## Factories
+### Factories
 **GameObject(uint, [array](array "")<T>)**
 
 **GameObject(uint = 0, uint = 0)**
 
-# Methods
+### Methods
 **bool hasCoroutine()**
 
 **void kill()**
@@ -108,64 +108,96 @@
 
 **void clearSmell(int = - 1)**
 
-# Properties
-**float angDrag**
-
-**float bottom**
-
-**bool carryable**
-
-**[Category](Category "") category**
-
-**bool creaturePermission**
+### Properties
+**float timerPeriod**
 
 **float density**
 
 **float drag**
 
-**float drawDistance**
+**float friction**
 
 **float elasticity**
 
-**float friction**
-
-**[GameObject](GameObject "")@ heldBy**
-
-**[GameObject](GameObject "")@ holding**
-
-**bool immobile**
-
-**bool invisible**
-
-**float left**
-
-**bool lockRotation**
-
-**bool mousable**
-
-**bool portable**
-
-**float right**
-
-**float smell**
-
-**bool sufferGravity**
-
-**bool timerActive**
-
-**bool timerOneShot**
+**float angDrag**
 
 **float timerPeriod**
 
 **bool timerPolite**
 
-**float top**
+**bool timerActive**
 
-**[Location](Location "") transform**
+**bool timerOneShot**
+
+**bool timerPolite**
+
+**bool timerActive**
+
+**bool timerOneShot**
 
 **int typeId**
 
 **[string](string "") typeName**
 
+**[Category](Category "") category**
+
+**bool creaturePermission**
+
+**bool mousable**
+
+**bool carryable**
+
+**bool portable**
+
+**bool sufferGravity**
+
+**bool invisible**
+
+**bool immobile**
+
+**bool mousable**
+
+**bool portable**
+
+**bool carryable**
+
+**bool sufferGravity**
+
+**bool immobile**
+
+**bool invisible**
+
+**[GameObject](GameObject "")@ holding**
+
+**[GameObject](GameObject "")@ heldBy**
+
+**[GameObject](GameObject "")@ holding**
+
+**[GameObject](GameObject "")@ heldBy**
+
 **int voice**
+
+**[Location](Location "") transform**
+
+**bool lockRotation**
+
+**float drawDistance**
+
+**float top**
+
+**float bottom**
+
+**float left**
+
+**float right**
+
+**float top**
+
+**float bottom**
+
+**float left**
+
+**float right**
+
+**float smell**
 

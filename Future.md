@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **bool getValue(T&out)**
 
 **bool valid() const**

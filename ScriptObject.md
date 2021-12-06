@@ -1,7 +1,7 @@
-## Factories
+### Factories
 **ScriptObject()**
 
-# Methods
+### Methods
 **[GameObject](GameObject "")@ opCast()**
 
 **bool hasCoroutine()**
@@ -24,14 +24,20 @@
 
 **bool get\_IsPaused()**
 
-# Properties
+### Properties
+**float timerPeriod**
+
+**bool timerPolite**
+
 **bool timerActive**
 
 **bool timerOneShot**
 
-**float timerPeriod**
-
 **bool timerPolite**
+
+**bool timerActive**
+
+**bool timerOneShot**
 
 **int typeId**
 

@@ -1,7 +1,7 @@
-## Factories
+### Factories
 **Atmosphere(float Br = .0025, float Bm = .0003, float g = .9800, [vec3](vec3 "") nitrogen = vec3 ( .650 , .570 , .475 ), float turbidity = 0)**
 
-# Methods
+### Methods
 **void mixNitrogen([vec3](vec3 "") factor, float time, float delay = 0)**
 
 **void mixSunColor([vec3](vec3 "") factor, float time, float delay = 0)**
@@ -18,18 +18,32 @@
 
 **void stop()**
 
-# Properties
-**float Bm**
+### Properties
+**[vec3](vec3 "") nitrogen**
+
+**[vec3](vec3 "") sunColor**
+
+**[vec3](vec3 "") sunDir**
+
+**float g**
 
 **float Br**
 
-**float g**
+**float Bm**
+
+**float turbidity**
 
 **[vec3](vec3 "") nitrogen**
 
 **[vec3](vec3 "") sunColor**
 
 **[vec3](vec3 "") sunDir**
+
+**float g**
+
+**float Br**
+
+**float Bm**
 
 **float turbidity**
 

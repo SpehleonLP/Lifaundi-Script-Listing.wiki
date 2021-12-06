@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **int attention() const**
 
 **int decision() const**
@@ -15,24 +15,34 @@
 
 **[GenomeSlot](GenomeSlot "")@ TransferEmbryo(int = 0)**
 
-# Properties
-**int age**
+### Properties
+**bool zombie**
+
+**bool paused**
+
+**bool zombie**
+
+**bool paused**
 
 **bool asleep**
 
+**bool dreaming**
+
+**bool unconcious**
+
 **bool dead**
 
+**bool asleep**
+
 **bool dreaming**
+
+**bool unconcious**
+
+**float latency**
+
+**int age**
 
 **float drive**
 
 **[string](string "") embryo**
-
-**float latency**
-
-**bool paused**
-
-**bool unconcious**
-
-**bool zombie**
 

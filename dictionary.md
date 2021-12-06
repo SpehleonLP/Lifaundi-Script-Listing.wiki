@@ -1,7 +1,7 @@
-## Factories
+### Factories
 **dictionary()**
 
-# Methods
+### Methods
 **[dictionary](dictionary "")&inout opAssign(const [dictionary](dictionary ""))**
 
 **void set(const [string](string ""), const ?)**

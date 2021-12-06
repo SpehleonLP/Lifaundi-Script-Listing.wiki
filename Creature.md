@@ -1,61 +1,65 @@
-## Factories
+### Factories
 **Creature(const [GameObject](GameObject "")@)**
 
 **Creature(const [string](string ""))**
 
-# Methods
+### Methods
 **[Creature](Creature "")@ next() const**
 
 **[Creature](Creature "")@ prev() const**
 
-# Properties
-**bool birthRegistered**
-
-**bool born**
-
-**[string](string "") child**
-
-**bool concieved**
-
-**[string](string "") contact**
-
-**bool deathRegistered**
-
-**bool despawned**
-
-**bool died**
-
-**bool exported**
-
-**[string](string "") father**
-
-**bool female**
-
-**[string](string "") homepage**
-
-**bool imported**
-
-**bool male**
-
-**bool mated**
-
+### Properties
 **[string](string "") moniker**
 
 **[string](string "") mother**
 
-**[string](string "") name**
+**[string](string "") father**
 
-**[string](string "") notes**
+**[string](string "") species**
 
-**[string](string "") owner**
+**[string](string "") child**
+
+**bool male**
+
+**bool female**
+
+**bool concieved**
+
+**bool born**
+
+**bool died**
+
+**bool mated**
+
+**bool exported**
+
+**bool imported**
+
+**bool spawned**
+
+**bool despawned**
+
+**bool birthRegistered**
+
+**bool deathRegistered**
+
+**bool sick**
 
 **bool pregnant**
 
 **bool selected**
 
-**bool sick**
+**[string](string "") name**
 
-**bool spawned**
+**[string](string "") owner**
 
-**[string](string "") species**
+**[string](string "") contact**
+
+**[string](string "") homepage**
+
+**[string](string "") notes**
+
+**[string](string "") name**
+
+**[string](string "") notes**
 

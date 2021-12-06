@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **bool isAnimating() const**
 
 **void over()**
@@ -9,30 +9,36 @@
 
 **[vec2](vec2 "") attachment(const [string](string "")) const**
 
-# Properties
-**[string](string "") animation**
+### Properties
+**[vec4](vec4 "") tint**
 
 **uint16 clickScript**
 
-**[vec2](vec2 "") dimensions**
-
-**[string](string "") file**
-
-**int frame**
-
-**float height**
-
 **bool hide**
-
-**bool paused**
-
-**[quat](quat "") rotation**
-
-**[vec3](vec3 "") scaling**
-
-**[vec4](vec4 "") tint**
 
 **[vec3](vec3 "") translation**
 
+**[vec3](vec3 "") scaling**
+
+**[quat](quat "") rotation**
+
+**[vec3](vec3 "") translation**
+
+**[vec3](vec3 "") scaling**
+
+**[quat](quat "") rotation**
+
+**[string](string "") file**
+
+**bool paused**
+
+**[string](string "") animation**
+
 **float width**
+
+**float height**
+
+**[vec2](vec2 "") dimensions**
+
+**int frame**
 

@@ -1,11 +1,11 @@
-## Factories
+### Factories
 **array()**
 
 **array(uint length)**
 
 **array(uint length, const T value)**
 
-# Methods
+### Methods
 **T&inout opIndex(uint index)**
 
 **const T&inout opIndex(uint index) const**

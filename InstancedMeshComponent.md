@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **bool empty() const**
 
 **uint size() const**
@@ -103,18 +103,24 @@
 
 **void currentMorphs([array](array "")<T>&inout) const**
 
-# Properties
-**uint16 clickScript**
+### Properties
+**[vec4](vec4 "") tint**
 
-**[string](string "") file**
+**uint16 clickScript**
 
 **bool hide**
 
-**[quat](quat "") rotation**
+**[vec3](vec3 "") translation**
 
 **[vec3](vec3 "") scaling**
 
-**[vec4](vec4 "") tint**
+**[quat](quat "") rotation**
 
 **[vec3](vec3 "") translation**
+
+**[vec3](vec3 "") scaling**
+
+**[quat](quat "") rotation**
+
+**[string](string "") file**
 

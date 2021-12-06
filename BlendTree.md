@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **void mixParameter([string](string ""), float, float)**
 
 **void set\_parameter([string](string ""), float) const**
@@ -19,18 +19,22 @@
 
 **void clearEditable()**
 
-# Properties
+### Properties
+**bool sleepy**
+
+**float parameter**
+
+**[string](string "") treeName**
+
+**[string](string "") meshName**
+
+**[string](string "") mask**
+
 **bool additive**
 
 **[string](string "") mask**
 
-**[string](string "") meshName**
-
-**float parameter**
-
-**bool sleepy**
-
-**[string](string "") treeName**
-
 **float weight**
+
+**bool additive**
 

@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **bool random([GameObject](GameObject "")@&out, [vec2](vec2 "")&out) const**
 
 **bool front([GameObject](GameObject "")@&out, [vec2](vec2 "")&out) const**
@@ -7,10 +7,10 @@
 
 **void popFront()**
 
-# Properties
+### Properties
+**[GameObject](GameObject "")@ random**
+
 **[GameObject](GameObject "")@ front**
 
 **[vec2](vec2 "") offset**
-
-**[GameObject](GameObject "")@ random**
 

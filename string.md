@@ -1,11 +1,11 @@
-# Constructors
-** string()**
+### Constructors
+**string()**
 
-** string(const [string](string ""))**
+**string(const [string](string ""))**
 
-** string(?, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
+**string(?, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
 
-# Methods
+### Methods
 **[string](string "")&inout opAssign(const [string](string ""))**
 
 **[string](string "")&inout opAddAssign(const [string](string ""))**

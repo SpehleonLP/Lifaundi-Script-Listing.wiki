@@ -1,11 +1,11 @@
-# Constructors
-** datetime()**
+### Constructors
+**datetime()**
 
-** datetime(const [datetime](datetime ""))**
+**datetime(const [datetime](datetime ""))**
 
-** datetime(uint, uint, uint, uint = 0, uint = 0, uint = 0)**
+**datetime(uint, uint, uint, uint = 0, uint = 0, uint = 0)**
 
-# Methods
+### Methods
 **[datetime](datetime "")&inout opAssign(const [datetime](datetime ""))**
 
 **bool setDate(uint year, uint month, uint day)**
@@ -30,16 +30,16 @@
 
 **int opCmp(const [datetime](datetime "")) const**
 
-# Properties
+### Properties
+**uint year**
+
+**uint month**
+
 **uint day**
 
 **uint hour**
 
 **uint minute**
 
-**uint month**
-
 **uint second**
-
-**uint year**
 

@@ -1,9 +1,9 @@
-# Constructors
-** const_weakref()**
+### Constructors
+**const_weakref()**
 
-** const_weakref(const T@)**
+**const_weakref(const T@)**
 
-# Methods
+### Methods
 **const T@ opImplCast() const**
 
 **const T@ get() const**

@@ -1,21 +1,21 @@
-## Overview
+### Overview
 Represents a 3D point/vector; an x,y,z triple.
-# Constructors
-** vec3()**
+### Constructors
+**vec3()**
 
-** vec3()**
+**vec3()**
 
-** vec3(float, float, float)**
+**vec3(float, float, float)**
 
-** vec3(float)**
+**vec3(float)**
 
-** vec3([vec2](vec2 ""), float)**
+**vec3([vec2](vec2 ""), float)**
 
-** vec3(float, [vec2](vec2 ""))**
+**vec3(float, [vec2](vec2 ""))**
 
-** vec3([vec4](vec4 ""))**
+**vec3([vec4](vec4 ""))**
 
-# Methods
+### Methods
 **[vec3](vec3 "")&inout opAddAssign(const [vec3](vec3 ""))**
 
 **[vec3](vec3 "")&inout opSubAssign(const [vec3](vec3 ""))**
@@ -60,20 +60,20 @@ Represents a 3D point/vector; an x,y,z triple.
 
 **[vec2](vec2 "") opImplCast() const**
 
-# Properties
+### Properties
 **float x**
+
+**float y**
+
+**float z**
 
 **[vec2](vec2 "") xy**
 
 **[vec2](vec2 "") xz**
 
-**float y**
-
 **[vec2](vec2 "") yx**
 
 **[vec2](vec2 "") yz**
-
-**float z**
 
 **[vec2](vec2 "") zx**
 

@@ -1,7 +1,7 @@
-## Factories
+### Factories
 **Regex([string](string ""))**
 
-# Methods
+### Methods
 **[string](string "")&inout get\_pattern()**
 
 **int get\_capturingGroups()**

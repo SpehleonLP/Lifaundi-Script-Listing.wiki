@@ -1,9 +1,5 @@
-# Properties
-**bool isPressEvent**
-
-**bool isPressed**
-
-**bool isReleaseEvent**
+### Properties
+**uint scancode**
 
 **int keycode**
 
@@ -11,5 +7,9 @@
 
 **uint8 repeat**
 
-**uint scancode**
+**bool isPressed**
+
+**bool isPressEvent**
+
+**bool isReleaseEvent**
 

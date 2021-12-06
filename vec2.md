@@ -1,15 +1,15 @@
-## Overview
+### Overview
 Represents a 2D point/vector; an x,y pair.
-# Constructors
-** vec2()**
+### Constructors
+**vec2()**
 
-** vec2()**
+**vec2()**
 
-** vec2([vec2](vec2 ""))**
+**vec2([vec2](vec2 ""))**
 
-** vec2(float, float)**
+**vec2(float, float)**
 
-# Methods
+### Methods
 **[vec2](vec2 "")&inout opAddAssign(const [vec2](vec2 ""))**
 
 **[vec2](vec2 "")&inout opSubAssign(const [vec2](vec2 ""))**
@@ -52,7 +52,7 @@ Represents a 2D point/vector; an x,y pair.
 
 **[vec2](vec2 "") opNeg() const**
 
-# Properties
+### Properties
 **float x**
 
 **float y**

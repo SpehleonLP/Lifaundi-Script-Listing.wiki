@@ -1,17 +1,23 @@
-# Properties
-**[GameObject](GameObject "")@ camera**
+### Properties
+**[vec4](vec4 "") tint**
 
 **uint16 clickScript**
 
 **bool hide**
 
-**[quat](quat "") rotation**
+**[vec2](vec2 "") size**
+
+**[vec3](vec3 "") translation**
 
 **[vec3](vec3 "") scaling**
 
-**[vec2](vec2 "") size**
-
-**[vec4](vec4 "") tint**
+**[quat](quat "") rotation**
 
 **[vec3](vec3 "") translation**
+
+**[vec3](vec3 "") scaling**
+
+**[quat](quat "") rotation**
+
+**[GameObject](GameObject "")@ camera**
 

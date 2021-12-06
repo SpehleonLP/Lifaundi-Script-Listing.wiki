@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **int noLines() const**
 
 **void setText(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
@@ -13,24 +13,22 @@
 
 **void clear()**
 
-# Properties
-**[string](string "") background**
+### Properties
+**int8 horizontalAlignment**
+
+**int8 verticalAlignment**
+
+**[vec4](vec4 "") tint**
 
 **uint16 clickScript**
 
-**bool focus**
-
-**int fontId**
-
-**[string](string "") fontName**
+**bool hide**
 
 **[vec2](vec2 "") fontScale**
 
-**bool hide**
+**[vec2](vec2 "") minFontScale**
 
-**int8 horizontalAlignment**
-
-**int indentLevel**
+**bool lockScale**
 
 **float kerning**
 
@@ -38,35 +36,43 @@
 
 **float lineHeight**
 
-**bool lockScale**
-
-**[vec2](vec2 "") maxSize**
-
-**[vec2](vec2 "") minFontScale**
-
-**[vec2](vec2 "") minSize**
-
-**bool multiline**
-
-**bool readOnly**
-
-**[quat](quat "") rotation**
-
-**[vec3](vec3 "") scaling**
-
-**[string](string "") style**
-
 **float textHeight**
-
-**[vec2](vec2 "") textSize**
 
 **float textWidth**
 
-**[vec4](vec4 "") tint**
+**[vec2](vec2 "") textSize**
 
 **[vec3](vec3 "") translation**
 
-**int8 verticalAlignment**
+**[vec3](vec3 "") scaling**
+
+**[quat](quat "") rotation**
+
+**[vec3](vec3 "") translation**
+
+**[vec3](vec3 "") scaling**
+
+**[quat](quat "") rotation**
+
+**[vec2](vec2 "") maxSize**
+
+**[vec2](vec2 "") minSize**
+
+**bool readOnly**
 
 **bool wordWrap**
+
+**bool multiline**
+
+**int indentLevel**
+
+**[string](string "") fontName**
+
+**int fontId**
+
+**[string](string "") style**
+
+**[string](string "") background**
+
+**bool focus**
 

@@ -1,6 +1,6 @@
-## Overview
+### Overview
 Used to load a metaroom from a file.
-# Methods
+### Methods
 **[Location](Location "") opImplConv() const**
 
 **int size() const**
@@ -41,16 +41,16 @@ Used to load a metaroom from a file.
 
 **[vec2](vec2 "") GetLeastSmellylNeighbor(int, int, float = 0.f) const**
 
-# Properties
-**float area**
-
-**[Atmosphere](Atmosphere "")@ atmosphere**
-
+### Properties
 **[Box2F](Box2F "") boundingBox**
+
+**int roomType**
 
 **[vec2](vec2 "") center**
 
+**float area**
+
 **[vec2](vec2 "") gravity**
 
-**int roomType**
+**[Atmosphere](Atmosphere "")@ atmosphere**
 

@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **bool isAnimating()**
 
 **[BlendTree](BlendTree "")@ loadBlendTree(const [string](string ""), [AnimationCallback](AnimationCallback "")@ cb = null, [string](string "") boneNames = string ( ))**
@@ -15,32 +15,38 @@
 
 **bool clearBlendTree()**
 
-# Properties
-**[string](string "") animation**
-
-**[string](string "") animation**
+### Properties
+**[vec4](vec4 "") tint**
 
 **uint16 clickScript**
 
-**uint count**
-
-**[string](string "") file**
-
 **bool hide**
 
-**int index**
-
-**bool isDecal**
-
-**[string](string "") name**
-
-**bool paused**
-
-**[quat](quat "") rotation**
+**[vec3](vec3 "") translation**
 
 **[vec3](vec3 "") scaling**
 
-**[vec4](vec4 "") tint**
+**[quat](quat "") rotation**
 
 **[vec3](vec3 "") translation**
+
+**[vec3](vec3 "") scaling**
+
+**[quat](quat "") rotation**
+
+**[string](string "") file**
+
+**bool paused**
+
+**[string](string "") animation**
+
+**[Regex](Regex "")@ animation**
+
+**bool isDecal**
+
+**int index**
+
+**[string](string "") name**
+
+**uint count**
 

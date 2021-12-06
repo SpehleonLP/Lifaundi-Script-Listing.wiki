@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **void opCmp([GenomeSlot](GenomeSlot "")) const**
 
 **void takeFrom([GenomeSlot](GenomeSlot "")@)**
@@ -9,6 +9,6 @@
 e.g. 'object << genome'; loads genome into the object, (assuming object has no genome set).  Blocking.
 **[Future](Future "")<T>@ initialConcentrations() const**
 
-# Properties
+### Properties
 **[string](string "") moniker**
 

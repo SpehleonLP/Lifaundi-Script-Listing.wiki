@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **bool loadBackground([string](string ""))**
 
 **uint getPassengers([CategoryFilter](CategoryFilter "") = false)**
@@ -13,26 +13,26 @@
 
 **bool dropPassenger([GameObject](GameObject "")@)**
 
-# Properties
+### Properties
+**bool leaky**
+
+**bool greedy**
+
+**bool canSeeWithin**
+
 **bool canSeeIn**
 
 **bool canSeeOut**
 
-**bool canSeeWithin**
+**[CategoryFilter](CategoryFilter "") greedyFilter**
 
 **int capacity**
 
 **[Box2F](Box2F "") dimensions**
 
-**bool greedy**
-
-**[CategoryFilter](CategoryFilter "") greedyFilter**
-
-**bool leaky**
+**[vec2](vec2 "") offset**
 
 **void offet**
-
-**[vec2](vec2 "") offset**
 
 **void size**
 

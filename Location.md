@@ -1,15 +1,15 @@
-## Overview
+### Overview
 Locations represent metaroom/position pairs.
-# Constructors
-** Location()**
+### Constructors
+**Location()**
 
-** Location(const [Location](Location ""))**
+**Location(const [Location](Location ""))**
 
-** Location(const [Location](Location ""), const [vec2](vec2 "") offset)**
+**Location(const [Location](Location ""), const [vec2](vec2 "") offset)**
 
-** Location(const [GameObject](GameObject "")@)**
+**Location(const [GameObject](GameObject "")@)**
 
-# Methods
+### Methods
 **bool opEquals(const [Location](Location "")) const**
 
 **[Location](Location "")&inout opAssign(const [Location](Location ""))**
@@ -36,6 +36,6 @@ Locations represent metaroom/position pairs.
 
 **[Location](Location "") opCall([vec2](vec2 "")) const**
 
-# Properties
+### Properties
 **[vec2](vec2 "") position**
 

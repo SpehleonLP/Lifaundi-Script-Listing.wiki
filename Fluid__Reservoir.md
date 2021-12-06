@@ -1,7 +1,7 @@
-## Factories
+### Factories
 **Fluid::Reservoir([vec2](vec2 ""))**
 
-# Methods
+### Methods
 **bool addPipe([Fluid::Reservoir](Fluid__Reservoir "")@, float myHeight = .5f, float itHeight = .5f, float radius = .2f, float length = 1.f)**
 
 **bool getPipe([Fluid::Reservoir](Fluid__Reservoir "")@, float&out h1, float&out h2, float&out radius, float&out length)**
@@ -42,26 +42,36 @@
 
 **void addFluid(float amount, float temp, float ph, float salt, float vitamin, float mineral)**
 
-# Properties
+### Properties
+**[vec2](vec2 "") size**
+
 **float height**
 
-**float mineral**
-
-**float noLiters**
+**float width**
 
 **float ph**
 
 **float salt**
 
-**[vec2](vec2 "") size**
+**float vitamin**
+
+**float mineral**
 
 **float temperature**
 
+**float ph**
+
+**float salt**
+
 **float vitamin**
+
+**float mineral**
+
+**float temperature**
 
 **float waterArea**
 
 **float waterLevel**
 
-**float width**
+**float noLiters**
 

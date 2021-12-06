@@ -1,4 +1,4 @@
-# Methods
+### Methods
 **void AddInput(const [string](string ""), bool value, [vec3](vec3 "") position, [vec3](vec3 "") direction, int message)**
 
 **void AddInput(const [string](string ""), int value, [vec3](vec3 "") position, [vec3](vec3 "") direction, int message)**
@@ -59,7 +59,7 @@
 
 **bool IsPortOutput(const [string](string "")) const**
 
-# Properties
+### Properties
 **uint noConnections**
 
 **uint noInputs**

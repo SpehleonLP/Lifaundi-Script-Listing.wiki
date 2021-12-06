@@ -1,9 +1,9 @@
-# Constructors
-** weakref()**
+### Constructors
+**weakref()**
 
-** weakref(T@)**
+**weakref(T@)**
 
-# Methods
+### Methods
 **T@ opImplCast()**
 
 **T@ get() const**

@@ -1,21 +1,21 @@
-## Overview
+### Overview
 Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
 w = cos(angle/2)
-# Constructors
-** quat()**
+### Constructors
+**quat()**
 
-** quat(float, float, float, float)**
+**quat(float, float, float, float)**
 
-** quat(float, const [vec3](vec3 ""))**
+**quat(float, const [vec3](vec3 ""))**
 
-** quat(const [vec3](vec3 ""), float)**
+**quat(const [vec3](vec3 ""), float)**
 
-** quat([quat](quat ""))**
+**quat([quat](quat ""))**
 
-# Methods
+### Methods
 **[quat](quat "") opAdd(const [quat](quat "")) const**
 
 **[quat](quat "") opMul(const [quat](quat "")) const**
@@ -38,12 +38,12 @@ w = cos(angle/2)
 
 **[quat](quat "") opMul\_r(float) const**
 
-# Properties
-**float w**
-
+### Properties
 **float x**
 
 **float y**
 
 **float z**
+
+**float w**
 

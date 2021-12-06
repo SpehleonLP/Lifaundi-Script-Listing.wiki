@@ -42,13 +42,13 @@ Represents a 4D point/vector; an x,y,z,w set.
 **float a**
 
 ### Global Functions
-**vec4(const [vec4](vec4 ""))**
+**float length(const [vec4](vec4 ""))**
 
-**vec4(const [vec4](vec4 ""))**
+**float length2(const [vec4](vec4 ""))**
 
-**vec4(const [vec4](vec4 ""))**
+**[vec4](vec4 "") normalize(const [vec4](vec4 ""))**
 
-**vec4(const [vec4](vec4 ""), const [vec4](vec4 ""))**
+**float dot(const [vec4](vec4 ""), const [vec4](vec4 ""))**
 
-**vec4(const [vec4](vec4 ""), const [vec4](vec4 ""), float)**
+**[vec4](vec4 "") mix(const [vec4](vec4 ""), const [vec4](vec4 ""), float)**
 

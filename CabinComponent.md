@@ -28,7 +28,7 @@
 
 **int capacity**
 
-**[Box2F](Box2F "") dimensions**
+**[box2F](box2F "") dimensions**
 
 **[vec2](vec2 "") offset**
 

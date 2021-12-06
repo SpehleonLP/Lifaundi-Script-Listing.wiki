@@ -38,15 +38,15 @@ Represents a 3D point/vector; an x,y,z triple.
 **[vec2](vec2 "") zy**
 
 ### Global Functions
-**vec3(const [vec3](vec3 ""))**
+**float length(const [vec3](vec3 ""))**
 
-**vec3(const [vec3](vec3 ""))**
+**float length2(const [vec3](vec3 ""))**
 
-**vec3(const [vec3](vec3 ""))**
+**[vec3](vec3 "") normalize(const [vec3](vec3 ""))**
 
-**vec3(const [vec3](vec3 ""), const [vec3](vec3 ""))**
+**[vec3](vec3 "") cross(const [vec3](vec3 ""), const [vec3](vec3 ""))**
 
-**vec3(const [vec3](vec3 ""), const [vec3](vec3 ""))**
+**float dot(const [vec3](vec3 ""), const [vec3](vec3 ""))**
 
-**vec3(const [vec3](vec3 ""), const [vec3](vec3 ""), float)**
+**[vec3](vec3 "") mix(const [vec3](vec3 ""), const [vec3](vec3 ""), float)**
 

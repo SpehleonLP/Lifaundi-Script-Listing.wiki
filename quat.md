@@ -27,3 +27,20 @@ w = cos(angle/2)
 
 **const float w**
 
+### Global Functions
+**float length(const [quat](quat ""))**
+
+**float length2(const [quat](quat ""))**
+
+**[quat](quat "") conjugate(const [quat](quat ""))**
+
+**[quat](quat "") inverse(const [quat](quat ""))**
+
+**[quat](quat "") normalize(const [quat](quat ""))**
+
+**[quat](quat "") cross(const [quat](quat ""), const [quat](quat ""))**
+
+**float dot(const [quat](quat ""), const [quat](quat ""))**
+
+**[quat](quat "") mix(const [quat](quat ""), const [quat](quat ""), float)**
+

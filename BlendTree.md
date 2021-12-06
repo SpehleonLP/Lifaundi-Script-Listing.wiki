@@ -32,9 +32,5 @@
 
 **bool additive**
 
-**[string](string "") mask**
-
 **float weight**
-
-**bool additive**
 

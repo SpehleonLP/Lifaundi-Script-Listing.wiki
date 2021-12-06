@@ -20,10 +20,6 @@
 
 **bool paused**
 
-**bool zombie**
-
-**bool paused**
-
 **bool asleep**
 
 **bool dreaming**
@@ -31,12 +27,6 @@
 **bool unconcious**
 
 **bool dead**
-
-**bool asleep**
-
-**bool dreaming**
-
-**bool unconcious**
 
 **float latency**
 

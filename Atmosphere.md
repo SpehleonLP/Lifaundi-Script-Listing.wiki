@@ -33,17 +33,3 @@
 
 **float turbidity**
 
-**[vec3](vec3 "") nitrogen**
-
-**[vec3](vec3 "") sunColor**
-
-**[vec3](vec3 "") sunDir**
-
-**float g**
-
-**float Br**
-
-**float Bm**
-
-**float turbidity**
-

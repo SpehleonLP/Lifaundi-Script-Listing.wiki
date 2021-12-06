@@ -121,14 +121,6 @@
 
 **float angDrag**
 
-**float timerPeriod**
-
-**bool timerPolite**
-
-**bool timerActive**
-
-**bool timerOneShot**
-
 **bool timerPolite**
 
 **bool timerActive**
@@ -155,22 +147,6 @@
 
 **bool immobile**
 
-**bool mousable**
-
-**bool portable**
-
-**bool carryable**
-
-**bool sufferGravity**
-
-**bool immobile**
-
-**bool invisible**
-
-**[GameObject](GameObject "")@ holding**
-
-**[GameObject](GameObject "")@ heldBy**
-
 **[GameObject](GameObject "")@ holding**
 
 **[GameObject](GameObject "")@ heldBy**
@@ -182,14 +158,6 @@
 **bool lockRotation**
 
 **float drawDistance**
-
-**float top**
-
-**float bottom**
-
-**float left**
-
-**float right**
 
 **float top**
 

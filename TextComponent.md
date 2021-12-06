@@ -48,12 +48,6 @@
 
 **[quat](quat "") rotation**
 
-**[vec3](vec3 "") translation**
-
-**[vec3](vec3 "") scaling**
-
-**[quat](quat "") rotation**
-
 **[vec2](vec2 "") maxSize**
 
 **[vec2](vec2 "") minSize**

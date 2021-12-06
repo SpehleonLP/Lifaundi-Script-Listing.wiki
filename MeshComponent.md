@@ -28,12 +28,6 @@
 
 **[quat](quat "") rotation**
 
-**[vec3](vec3 "") translation**
-
-**[vec3](vec3 "") scaling**
-
-**[quat](quat "") rotation**
-
 **[string](string "") file**
 
 **bool paused**

@@ -20,17 +20,3 @@
 
 **bool castShadows**
 
-**[vec3](vec3 "") direction**
-
-**float spotlight**
-
-**float directionConstant**
-
-**float radius**
-
-**float solidity**
-
-**bool on**
-
-**bool castShadows**
-

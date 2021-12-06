@@ -59,7 +59,3 @@
 
 **[string](string "") notes**
 
-**[string](string "") name**
-
-**[string](string "") notes**
-

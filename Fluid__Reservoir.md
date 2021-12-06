@@ -59,16 +59,6 @@
 
 **float temperature**
 
-**float ph**
-
-**float salt**
-
-**float vitamin**
-
-**float mineral**
-
-**float temperature**
-
 **float waterArea**
 
 **float waterLevel**

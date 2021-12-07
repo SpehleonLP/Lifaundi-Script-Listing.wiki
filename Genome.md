@@ -13,6 +13,9 @@
 
 **int MATE([Genome](Genome "")@, [Genome](Genome "")@, int = 1, float = .5)**
 
+### Factories
+**Genome([GameObject](GameObject "")@)**
+
 ### Methods
 **int attention() const**
 

@@ -3,6 +3,9 @@
 
 **void over([SpriteComponent](SpriteComponent "")@)**
 
+### Factories
+**SpriteComponent([GameObject](GameObject "")@, int = - 1)**
+
 ### Methods
 **bool isAnimating() const**
 
@@ -12,24 +15,34 @@
 
 **bool playAnimation(const [array](array "")<T><uint16>, float fps = 20.f, int loops = 0, int16 loopStart = - 1, int16 loopEnd = - 1)**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") attachment(const [string](string "")) const**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") attachment(const [string](string "")) const**
 
 ### Properties
-**[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.") tint**
+**[vec4](vec4 "
+Represents a 4D point/vector; an x,y,z,w set.
+") tint**
 
 **uint16 clickScript**
 
 **bool hide**
 
-**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") translation**
+**[vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") translation**
 
-**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") scaling**
+**[vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") scaling**
 
-**[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**[quat](quat "
+Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
-w = cos(angle/2)") rotation**
+w = cos(angle/2)
+") rotation**
 
 **[string](string "") file**
 
@@ -41,7 +54,9 @@ w = cos(angle/2)") rotation**
 
 **float height**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") dimensions**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") dimensions**
 
 **int frame**
 

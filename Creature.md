@@ -3,6 +3,10 @@
 
 **Creature(const [string](string ""))**
 
+**Creature()**
+
+**Creature()**
+
 ### Methods
 **[Creature](Creature "")@ next() const**
 

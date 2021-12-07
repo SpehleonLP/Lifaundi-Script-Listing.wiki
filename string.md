@@ -12,7 +12,9 @@
 **double parseFloat(const [string](string ""), uint&out byteCount = 0)**
 
 **[string](string "") normalize([string](string ""))**
+
 Normalize unicode string, (compatibility decomposition followed by cannonical composition)
+
 ### Constructors
 **string()**
 

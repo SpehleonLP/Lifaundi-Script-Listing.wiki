@@ -3,6 +3,9 @@
 
 **[GameObject](GameObject "")@ GetVehicle([GameObject](GameObject "")@)**
 
+### Factories
+**CabinComponent([GameObject](GameObject "")@)**
+
 ### Methods
 **bool loadBackground([string](string ""))**
 
@@ -35,7 +38,11 @@
 
 **[box2F](box2F "") dimensions**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") offset**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") offset**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") size**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") size**
 

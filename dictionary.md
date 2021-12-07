@@ -1,5 +1,7 @@
 ### Overview
+
 The dictionary object maps string values to values or objects of other types.
+
 ### Factories
 **dictionary()**
 
@@ -37,11 +39,21 @@ The dictionary object maps string values to values or objects of other types.
 **void clear()**
 
 ### Operators
-**[dictionary](dictionary "The dictionary object maps string values to values or objects of other types.")&inout = [dictionary](dictionary "The dictionary object maps string values to values or objects of other types.") *=* const [dictionary](dictionary "The dictionary object maps string values to values or objects of other types.")**
+**[dictionary](dictionary "
+The dictionary object maps string values to values or objects of other types.
+")&inout = [dictionary](dictionary "
+The dictionary object maps string values to values or objects of other types.
+") *=* const [dictionary](dictionary "
+The dictionary object maps string values to values or objects of other types.
+")**
 
-**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionary](dictionary "The dictionary object maps string values to values or objects of other types.")*[const [string](string "")]***
+**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionary](dictionary "
+The dictionary object maps string values to values or objects of other types.
+")*[const [string](string "")]***
 
-**const [dictionaryValue](dictionary#dictionaryValue "")&inout = const [dictionary](dictionary "The dictionary object maps string values to values or objects of other types.")*[const [string](string "")]***
+**const [dictionaryValue](dictionary#dictionaryValue "")&inout = const [dictionary](dictionary "
+The dictionary object maps string values to values or objects of other types.
+")*[const [string](string "")]***
 
 # dictionaryValue
 ### Constructors

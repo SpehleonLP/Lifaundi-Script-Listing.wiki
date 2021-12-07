@@ -3,24 +3,63 @@
 
 **[PortComponent](PortComponent "")@ GetPorts([GameObject](GameObject "")@)**
 
+### Factories
+**PortComponent([GameObject](GameObject "")@)**
+
 ### Methods
-**void AddInput(const [string](string ""), bool value, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction, int message)**
+**void AddInput(const [string](string ""), bool value, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction, int message)**
 
-**void AddInput(const [string](string ""), int value, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction, int message)**
+**void AddInput(const [string](string ""), int value, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction, int message)**
 
-**void AddInput(const [string](string ""), float value, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction, int message)**
+**void AddInput(const [string](string ""), float value, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction, int message)**
 
-**void AddInput(const [string](string ""), [Fluid::Reservoir](Fluid__Reservoir "")@ reservoir, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction, int message)**
+**void AddInput(const [string](string ""), [Fluid::Reservoir](Fluid__Reservoir "")@ reservoir, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction, int message)**
 
-**void AddOutput(const [string](string ""), bool value, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction)**
+**void AddOutput(const [string](string ""), bool value, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction)**
 
-**void AddOutput(const [string](string ""), int value, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction)**
+**void AddOutput(const [string](string ""), int value, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction)**
 
-**void AddOutput(const [string](string ""), float value, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction)**
+**void AddOutput(const [string](string ""), float value, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction)**
 
-**void AddOutput(const [string](string ""), [Fluid::Reservoir](Fluid__Reservoir "")@ reservoir, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction)**
+**void AddOutput(const [string](string ""), [Fluid::Reservoir](Fluid__Reservoir "")@ reservoir, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction)**
 
-**bool AddTransferPort(const [string](string ""), [GameObject](GameObject "")@, const [string](string ""), [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction)**
+**bool AddTransferPort(const [string](string ""), [GameObject](GameObject "")@, const [string](string ""), [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") position, [vec3](vec3 "
+Represents a 3D point/vector; an x,y,z triple.
+") direction)**
 
 **void RemovePort(const [string](string ""))**
 

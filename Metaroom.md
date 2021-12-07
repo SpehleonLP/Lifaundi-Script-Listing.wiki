@@ -1,7 +1,11 @@
 ### Overview
+
 Used to load a metaroom from a file.
+
 ### Global Functions
-**[Metaroom](Metaroom "")@ Get([Location](Location "Locations represent metaroom/position pairs."))**
+**[Metaroom](Metaroom "")@ Get([Location](Location "
+Locations represent metaroom/position pairs.
+"))**
 
 **[Metaroom](Metaroom "")@ Get([GameObject](GameObject "")@)**
 
@@ -25,28 +29,55 @@ Used to load a metaroom from a file.
 
 **bool DestroySmellLink([Metaroom](Metaroom "")@, int, [Metaroom](Metaroom "")@, int)**
 
+### Factories
+**Metaroom([Location](Location "
+Locations represent metaroom/position pairs.
+"))**
+
+**Metaroom([GameObject](GameObject "")@)**
+
+**Metaroom([string](string ""))**
+
+**Metaroom([string](string ""), [string](string "") RoomSystem = "", [string](string "") Background = "")**
+
+**Metaroom([string](string ""), [string](string "") RoomSystem = "", [string](string "") Background = "")**
+
 ### Methods
 **int size() const**
 
-**int FindRoom([vec2](vec2 "Represents a 2D point/vector; an x,y pair.")) const**
+**int FindRoom([vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+")) const**
 
-**int FindClosestRoom([vec2](vec2 "Represents a 2D point/vector; an x,y pair.")) const**
+**int FindClosestRoom([vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+")) const**
 
 **int get\_wallType(int, int) const**
 
 **void set\_wallType(int, int, int)**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") get\_vertex(int, int) const**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") get\_vertex(int, int) const**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") get\_ray(int, int) const**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") get\_ray(int, int) const**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") get\_normal(int, int) const**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") get\_normal(int, int) const**
 
 **float get\_length(int, int) const**
 
-**void set\_gravity(int, [vec2](vec2 "Represents a 2D point/vector; an x,y pair.")) const**
+**void set\_gravity(int, [vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+")) const**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") ReloadGravity(int) const**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") ReloadGravity(int) const**
 
 **float GetPermeability(int, int) const**
 
@@ -58,25 +89,39 @@ Used to load a metaroom from a file.
 
 **float GetSmellLevel(int, int) const**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") GetSmellGradient(int, int, float = 0.f) const**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") GetSmellGradient(int, int, float = 0.f) const**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") GetMostSmellyNeighbor(int, int, float = 0.f) const**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") GetMostSmellyNeighbor(int, int, float = 0.f) const**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") GetLeastSmellylNeighbor(int, int, float = 0.f) const**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") GetLeastSmellylNeighbor(int, int, float = 0.f) const**
 
 ### Operators
-**[Location](Location "Locations represent metaroom/position pairs.") = const [Metaroom](Metaroom "Used to load a metaroom from a file.")**
+**[Location](Location "
+Locations represent metaroom/position pairs.
+") = const [Metaroom](Metaroom "
+Used to load a metaroom from a file.
+")**
 
 ### Properties
 **[box2F](box2F "") boundingBox**
 
 **int roomType**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") center**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") center**
 
 **float area**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") gravity**
+**[vec2](vec2 "
+Represents a 2D point/vector; an x,y pair.
+") gravity**
 
 **[Atmosphere](Atmosphere "")@ atmosphere**
 

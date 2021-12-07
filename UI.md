@@ -6,7 +6,7 @@
 
 **const bool isOutput**
 
-**const [vec3](vec3 "") position**
+**const [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position**
 
 **[GameObject](GameObject "")@ object**
 
@@ -42,7 +42,7 @@
 
 **const bool isScroll**
 
-**const [vec2](vec2 "") scrolled**
+**const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.") scrolled**
 
 **const uint16 modifiers**
 
@@ -73,9 +73,9 @@
 
 **void UI::ClickHoverObject()**
 
-**[vec2](vec2 "") UI::GetWindowSize()**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") UI::GetWindowSize()**
 
-**[Location](Location "") UI::GetMouseLocation()**
+**[Location](Location "Locations represent metaroom/position pairs.") UI::GetMouseLocation()**
 
 # ModifierKeys
 ### Constructors

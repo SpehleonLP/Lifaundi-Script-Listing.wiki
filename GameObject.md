@@ -70,33 +70,41 @@
 
 **[GameObject](GameObject "")@ GetVehicle() const**
 
-**[vec2](vec2 "") GetPosition() const**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") GetPosition() const**
 
-**void SetPosition([vec2](vec2 ""))**
+**void SetPosition([vec2](vec2 "Represents a 2D point/vector; an x,y pair."))**
 
-**[quat](quat "") GetRotation() const**
+**[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+ x = axis.x * sin(angle/2) 
+y = axis.y * sin(angle/2) 
+z = axis.z * sin(angle/2) 
+w = cos(angle/2)") GetRotation() const**
 
-**void SetRotation([quat](quat ""))**
+**void SetRotation([quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+ x = axis.x * sin(angle/2) 
+y = axis.y * sin(angle/2) 
+z = axis.z * sin(angle/2) 
+w = cos(angle/2)"))**
 
 **float GetScaling() const**
 
 **void SetScaling(float)**
 
-**[vec2](vec2 "") GetVelocity() const**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") GetVelocity() const**
 
-**void SetVelocity([vec2](vec2 ""))**
+**void SetVelocity([vec2](vec2 "Represents a 2D point/vector; an x,y pair."))**
 
-**void SetForwardVelocity([vec2](vec2 ""))**
+**void SetForwardVelocity([vec2](vec2 "Represents a 2D point/vector; an x,y pair."))**
 
-**[vec2](vec2 "") GetForwardVelocity()**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") GetForwardVelocity()**
 
-**[vec3](vec3 "") GetOmega() const**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") GetOmega() const**
 
-**void SetOmega([vec3](vec3 ""))**
+**void SetOmega([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple."))**
 
-**bool SafePosition([vec2](vec2 ""))**
+**bool SafePosition([vec2](vec2 "Represents a 2D point/vector; an x,y pair."))**
 
-**bool SafeTransform([Location](Location ""))**
+**bool SafeTransform([Location](Location "Locations represent metaroom/position pairs."))**
 
 **uint noSmells() const**
 
@@ -154,7 +162,7 @@
 
 **int voice**
 
-**[Location](Location "") transform**
+**[Location](Location "Locations represent metaroom/position pairs.") transform**
 
 **bool lockRotation**
 

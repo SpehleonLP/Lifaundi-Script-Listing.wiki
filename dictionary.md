@@ -37,34 +37,34 @@ The dictionary object maps string values to values or objects of other types.
 **void clear()**
 
 ### Operators
-**[dictionary](dictionary "")&inout = [dictionary](dictionary "") *=* const [dictionary](dictionary "")**
+**[dictionary](dictionary "The dictionary object maps string values to values or objects of other types.")&inout = [dictionary](dictionary "The dictionary object maps string values to values or objects of other types.") *=* const [dictionary](dictionary "The dictionary object maps string values to values or objects of other types.")**
 
-**[dictionaryValue](dictionaryValue "")&inout = [dictionary](dictionary "")*[const [string](string "")]***
+**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionary](dictionary "The dictionary object maps string values to values or objects of other types.")*[const [string](string "")]***
 
-**const [dictionaryValue](dictionaryValue "")&inout = const [dictionary](dictionary "")*[const [string](string "")]***
+**const [dictionaryValue](dictionary#dictionaryValue "")&inout = const [dictionary](dictionary "The dictionary object maps string values to values or objects of other types.")*[const [string](string "")]***
 
 # dictionaryValue
 ### Constructors
 **dictionaryValue()**
 
 ### Operators
-**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* const [dictionaryValue](dictionaryValue "")**
+**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionaryValue](dictionary#dictionaryValue "") *=* const [dictionaryValue](dictionary#dictionaryValue "")**
 
-**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *@=* const ?**
+**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionaryValue](dictionary#dictionaryValue "") *@=* const ?**
 
-**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *@=* const [dictionaryValue](dictionaryValue "")**
+**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionaryValue](dictionary#dictionaryValue "") *@=* const [dictionaryValue](dictionary#dictionaryValue "")**
 
-**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* const ?**
+**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionaryValue](dictionary#dictionaryValue "") *=* const ?**
 
-**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* double**
+**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionaryValue](dictionary#dictionaryValue "") *=* double**
 
-**[dictionaryValue](dictionaryValue "")&inout = [dictionaryValue](dictionaryValue "") *=* int64**
+**[dictionaryValue](dictionary#dictionaryValue "")&inout = [dictionaryValue](dictionary#dictionaryValue "") *=* int64**
 
 **void opCast(?&out)**
 
 **void opConv(?&out)**
 
-**int64 = *int64*([dictionaryValue](dictionaryValue ""))**
+**int64 = *int64*([dictionaryValue](dictionary#dictionaryValue ""))**
 
-**double = *double*([dictionaryValue](dictionaryValue ""))**
+**double = *double*([dictionaryValue](dictionary#dictionaryValue ""))**
 

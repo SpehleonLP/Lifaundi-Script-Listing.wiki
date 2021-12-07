@@ -6,9 +6,9 @@
 ### Methods
 **bool loadBackground([string](string ""))**
 
-**uint getPassengers([CategoryFilter](CategoryFilter "") = false)**
+**uint getPassengers([CategoryFilter](Category#CategoryFilter "") = false)**
 
-**uint dropPassengers([CategoryFilter](CategoryFilter "") = true)**
+**uint dropPassengers([CategoryFilter](Category#CategoryFilter "") = true)**
 
 **uint getPassengers(const [string](string ""))**
 
@@ -29,13 +29,13 @@
 
 **bool canSeeOut**
 
-**[CategoryFilter](CategoryFilter "") greedyFilter**
+**[CategoryFilter](Category#CategoryFilter "") greedyFilter**
 
 **int capacity**
 
 **[box2F](box2F "") dimensions**
 
-**[vec2](vec2 "") offset**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") offset**
 
-**[vec2](vec2 "") size**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") size**
 

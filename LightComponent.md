@@ -2,14 +2,14 @@
 **[LightComponent](LightComponent "")@ GetLight([GameObject](GameObject "")@)**
 
 ### Methods
-**[LightInfo](LightInfo "") getChannel(uint id) const**
+**[LightInfo](LightComponent#LightInfo "") getChannel(uint id) const**
 
-**void setChannel(uint id, [LightInfo](LightInfo ""))**
+**void setChannel(uint id, [LightInfo](LightComponent#LightInfo ""))**
 
 ### Properties
-**[vec3](vec3 "") offset**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") offset**
 
-**[vec3](vec3 "") direction**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction**
 
 **float spotlight**
 
@@ -29,15 +29,15 @@
 
 **LightInfo()**
 
-**LightInfo([vec3](vec3 "") color, [vec2](vec2 "") intensity, float hz = - 1, float offset = 0)**
+**LightInfo([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") color, [vec2](vec2 "Represents a 2D point/vector; an x,y pair.") intensity, float hz = - 1, float offset = 0)**
 
 ### Methods
 **float currentIntensity() const**
 
 ### Properties
-**[vec3](vec3 "") color**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") color**
 
-**[vec2](vec2 "") intensity**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") intensity**
 
 **float hz**
 

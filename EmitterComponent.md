@@ -5,11 +5,15 @@
 **void over() const**
 
 ### Properties
-**[vec3](vec3 "") translation**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") translation**
 
-**[vec3](vec3 "") scaling**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") scaling**
 
-**[quat](quat "") rotation**
+**[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+ x = axis.x * sin(angle/2) 
+y = axis.y * sin(angle/2) 
+z = axis.z * sin(angle/2) 
+w = cos(angle/2)") rotation**
 
 **[string](string "") datablock**
 

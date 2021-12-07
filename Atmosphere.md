@@ -1,12 +1,12 @@
 ### Factories
-**Atmosphere(float Br = .0025, float Bm = .0003, float g = .9800, [vec3](vec3 "") nitrogen = vec3 ( .650 , .570 , .475 ), float turbidity = 0)**
+**Atmosphere(float Br = .0025, float Bm = .0003, float g = .9800, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") nitrogen = vec3 ( .650 , .570 , .475 ), float turbidity = 0)**
 
 ### Methods
-**void mixNitrogen([vec3](vec3 "") factor, float time, float delay = 0)**
+**void mixNitrogen([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") factor, float time, float delay = 0)**
 
-**void mixSunColor([vec3](vec3 "") factor, float time, float delay = 0)**
+**void mixSunColor([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") factor, float time, float delay = 0)**
 
-**void mixSunDir([vec3](vec3 "") factor, float time, float delay = 0)**
+**void mixSunDir([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") factor, float time, float delay = 0)**
 
 **void mixG(float factor, float time, float delay = 0)**
 
@@ -19,11 +19,11 @@
 **void stop()**
 
 ### Properties
-**[vec3](vec3 "") nitrogen**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") nitrogen**
 
-**[vec3](vec3 "") sunColor**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") sunColor**
 
-**[vec3](vec3 "") sunDir**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") sunDir**
 
 **float g**
 

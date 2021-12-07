@@ -82,7 +82,7 @@
 
 **[GameObjectPtr](GameObjectPtr "")@ GetAttention(const [GameObject](GameObject "")@ it)**
 
-**bool Distance([GameObject](GameObject "")@, [GameObject](GameObject "")@, [vec2](vec2 "")&out)**
+**bool Distance([GameObject](GameObject "")@, [GameObject](GameObject "")@, [vec2](vec2 "Represents a 2D point/vector; an x,y pair.")&out)**
 
 **bool Inject([GameObject](GameObject "")@, int, float, uint8 = 0, float = 0.f, uint8 = 0, float = 0.f, uint8 = 0, float = 0.f)**
 
@@ -110,7 +110,7 @@
 
 **bool RoomPlayEvent([string](string ""))**
 
-**bool SoundEffect([Location](Location ""), [string](string ""), float volume = 1.f, float pitch = 0.f, float frequency = 0.f, float delay = 0.f)**
+**bool SoundEffect([Location](Location "Locations represent metaroom/position pairs."), [string](string ""), float volume = 1.f, float pitch = 0.f, float frequency = 0.f, float delay = 0.f)**
 
 [Fluid::Nutrient](Fluid__Nutrient)
 

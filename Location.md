@@ -1,50 +1,50 @@
 ### Overview
 Locations represent metaroom/position pairs.
 ### Global Functions
-**bool GetDistance([Location](Location ""), [Location](Location ""), [vec2](vec2 "")&out)**
+**bool GetDistance([Location](Location "Locations represent metaroom/position pairs."), [Location](Location "Locations represent metaroom/position pairs."), [vec2](vec2 "Represents a 2D point/vector; an x,y pair.")&out)**
 
-**bool SameSection([Location](Location ""), [Location](Location ""))**
+**bool SameSection([Location](Location "Locations represent metaroom/position pairs."), [Location](Location "Locations represent metaroom/position pairs."))**
 
-**bool CastRay([CollisionData](CollisionData "")&out, [Location](Location ""), [vec2](vec2 ""), int = 0)**
+**bool CastRay([CollisionData](CollisionData "")&out, [Location](Location "Locations represent metaroom/position pairs."), [vec2](vec2 "Represents a 2D point/vector; an x,y pair."), int = 0)**
 
-**bool CastParticle([CollisionData](CollisionData "")&out, [Location](Location ""), [vec2](vec2 ""), int = 0)**
+**bool CastParticle([CollisionData](CollisionData "")&out, [Location](Location "Locations represent metaroom/position pairs."), [vec2](vec2 "Represents a 2D point/vector; an x,y pair."), int = 0)**
 
 ### Constructors
 **Location()**
 
-**Location(const [Location](Location ""))**
+**Location(const [Location](Location "Locations represent metaroom/position pairs."))**
 
-**Location(const [Location](Location ""), const [vec2](vec2 "") offset)**
+**Location(const [Location](Location "Locations represent metaroom/position pairs."), const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.") offset)**
 
 **Location(const [GameObject](GameObject "")@)**
 
 ### Operators
-**bool opEquals(const [Location](Location "")) const**
+**bool opEquals(const [Location](Location "Locations represent metaroom/position pairs.")) const**
 
-**[Location](Location "")&inout = [Location](Location "") *=* const [Location](Location "")**
+**[Location](Location "Locations represent metaroom/position pairs.")&inout = [Location](Location "Locations represent metaroom/position pairs.") *=* const [Location](Location "Locations represent metaroom/position pairs.")**
 
-**[Location](Location "")&inout = [Location](Location "") *+=* const [Location](Location "")**
+**[Location](Location "Locations represent metaroom/position pairs.")&inout = [Location](Location "Locations represent metaroom/position pairs.") *+=* const [Location](Location "Locations represent metaroom/position pairs.")**
 
-**[Location](Location "")&inout = [Location](Location "") *-=* const [Location](Location "")**
+**[Location](Location "Locations represent metaroom/position pairs.")&inout = [Location](Location "Locations represent metaroom/position pairs.") *-=* const [Location](Location "Locations represent metaroom/position pairs.")**
 
-**[Location](Location "") = const [Location](Location "") *+* const [Location](Location "")**
+**[Location](Location "Locations represent metaroom/position pairs.") = const [Location](Location "Locations represent metaroom/position pairs.") *+* const [Location](Location "Locations represent metaroom/position pairs.")**
 
-**[Location](Location "") = const [Location](Location "") *-* const [Location](Location "")**
+**[Location](Location "Locations represent metaroom/position pairs.") = const [Location](Location "Locations represent metaroom/position pairs.") *-* const [Location](Location "Locations represent metaroom/position pairs.")**
 
-**[Location](Location "")&inout = [Location](Location "") *+=* const [vec2](vec2 "")**
+**[Location](Location "Locations represent metaroom/position pairs.")&inout = [Location](Location "Locations represent metaroom/position pairs.") *+=* const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.")**
 
-**[Location](Location "")&inout = [Location](Location "") *-=* const [vec2](vec2 "")**
+**[Location](Location "Locations represent metaroom/position pairs.")&inout = [Location](Location "Locations represent metaroom/position pairs.") *-=* const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.")**
 
-**[Location](Location "") = const [Location](Location "") *+* const [vec2](vec2 "")**
+**[Location](Location "Locations represent metaroom/position pairs.") = const [Location](Location "Locations represent metaroom/position pairs.") *+* const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.")**
 
-**[Location](Location "") = const [Location](Location "") *-* const [vec2](vec2 "")**
+**[Location](Location "Locations represent metaroom/position pairs.") = const [Location](Location "Locations represent metaroom/position pairs.") *-* const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.")**
 
-**[Location](Location "") = const [vec2](vec2 "") *-* const [Location](Location "")**
+**[Location](Location "Locations represent metaroom/position pairs.") = const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.") *-* const [Location](Location "Locations represent metaroom/position pairs.")**
 
-**[Location](Location "") = const [Location](Location "")*(float a, float b)***
+**[Location](Location "Locations represent metaroom/position pairs.") = const [Location](Location "Locations represent metaroom/position pairs.")*(float a, float b)***
 
-**[Location](Location "") = const [Location](Location "")*([vec2](vec2 ""))***
+**[Location](Location "Locations represent metaroom/position pairs.") = const [Location](Location "Locations represent metaroom/position pairs.")*([vec2](vec2 "Represents a 2D point/vector; an x,y pair."))***
 
 ### Properties
-**[vec2](vec2 "") position**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") position**
 

@@ -1,5 +1,5 @@
 ### Factories
-**Fluid::Reservoir([vec2](vec2 ""))**
+**Fluid::Reservoir([vec2](vec2 "Represents a 2D point/vector; an x,y pair."))**
 
 ### Methods
 **bool addPipe([Fluid::Reservoir](Fluid__Reservoir "")@, float myHeight = .5f, float itHeight = .5f, float radius = .2f, float length = 1.f)**
@@ -43,7 +43,7 @@
 **void addFluid(float amount, float temp, float ph, float salt, float vitamin, float mineral)**
 
 ### Properties
-**const [vec2](vec2 "") size**
+**const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.") size**
 
 **float height**
 

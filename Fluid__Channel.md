@@ -13,7 +13,7 @@
 **bool setPressureCallback([ScriptObject](ScriptObject "")@, int id, float minFlowRate, float maxFlowRate, int enterMessageNo, int exitMessageNo = - 1) const**
 
 ### Properties
-**[vec3](vec3 "") direction**
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") direction**
 
 **float radius**
 
@@ -29,7 +29,7 @@
 
 **float outletRadius**
 
-**[Location](Location "") transform**
+**[Location](Location "Locations represent metaroom/position pairs.") transform**
 
 **bool open**
 

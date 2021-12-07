@@ -4,10 +4,13 @@ The grid type is a template object that allow the scripts to declare 2D grids of
 **grid()**
 
 
+
 **grid(uint, uint)**
 
 
+
 **grid(uint, uint, const T)**
+
 
 
 ### Methods
@@ -15,10 +18,13 @@ The grid type is a template object that allow the scripts to declare 2D grids of
 **void resize(uint width, uint height)**
 
 
+
 **uint width() const**
 
 
+
 **uint height() const**
+
 
 
 ### Operators
@@ -26,6 +32,8 @@ The grid type is a template object that allow the scripts to declare 2D grids of
 **T&inout = [grid](grid "The grid type is a template object that allow the scripts to declare 2D grids of any type. In many ways it is similar to the array template object, but it is specialized for use with areas.")<T><T>*[uint, uint]***
 
 
+
 **const T&inout = const [grid](grid "The grid type is a template object that allow the scripts to declare 2D grids of any type. In many ways it is similar to the array template object, but it is specialized for use with areas.")<T><T>*[uint, uint]***
+
 
 

@@ -7,15 +7,20 @@ A [future](future) or [promise](promise) can be thought of as a value that will 
 **bool getValue(T&out)**
 
 
+
 **bool valid() const**
+
 
 
 **bool ready() const**
 
 
+
 **void wait()**
 
 
+
 **void waitFor(float)**
+
 
 

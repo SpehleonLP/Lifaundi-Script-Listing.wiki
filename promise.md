@@ -6,11 +6,14 @@ A [future](future) or [promise](promise) can be thought of as a value that will 
 **promise()**
 
 
+
 ### Methods
 
 **void setValue(const T)**
 
 
+
 **[future](future "")<T><T>@ getFuture(const T)**
+
 
 

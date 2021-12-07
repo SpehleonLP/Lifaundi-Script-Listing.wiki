@@ -4,55 +4,34 @@
 
 ### Properties
 **const uint8 partNo**
-
 **const [string](string "") port**
-
 **const bool isOutput**
+**const [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.
 
-**const [vec3](vec3 "
-Represents a 3D point/vector; an x,y,z triple.
 ") position**
-
 **[GameObject](GameObject "")@ object**
-
 **[Components](Components "") partType**
-
 **bool isInput**
-
 **bool isPort**
-
 ## KeyEvent
 ### Properties
 **const uint scancode**
-
 **const int keycode**
-
 **const uint16 modifiers**
-
 **const uint8 repeat**
-
 **bool isPressed**
-
 **bool isPressEvent**
-
 **bool isReleaseEvent**
-
 ## MouseEvent
 ### Properties
 **const uint8 button**
-
 **const uint8 clicks**
-
 **const bool isPressed**
-
 **const bool isScroll**
+**const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.
 
-**const [vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
 ") scrolled**
-
 **const uint16 modifiers**
-
 ## Functions
 **[UI::ModifierKeys](UI__ModifierKeys "") UI::GetModState()**
 
@@ -80,12 +59,12 @@ Represents a 2D point/vector; an x,y pair.
 
 **void UI::ClickHoverObject()**
 
-**[vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 ") UI::GetWindowSize()**
 
-**[Location](Location "
-Locations represent metaroom/position pairs.
+**[Location](Location "Locations represent metaroom/position pairs.
+
 ") UI::GetMouseLocation()**
 
 # ModifierKeys

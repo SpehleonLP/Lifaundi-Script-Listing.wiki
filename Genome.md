@@ -35,25 +35,15 @@
 
 ### Properties
 **bool zombie**
-
 **bool paused**
-
 **bool asleep**
-
 **bool dreaming**
-
 **bool unconcious**
-
 **bool dead**
-
 **const float latency**
-
 **int age**
-
 **float drive**
-
 **[string](string "") embryo**
-
 # Age
 | Name | Value | Description |
 | --- | --- | --- |

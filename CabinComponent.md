@@ -23,26 +23,16 @@
 
 ### Properties
 **bool leaky**
-
 **bool greedy**
-
 **bool canSeeWithin**
-
 **bool canSeeIn**
-
 **bool canSeeOut**
-
 **[CategoryFilter](Category#CategoryFilter "") greedyFilter**
-
 **int capacity**
-
 **[box2F](box2F "") dimensions**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
 
-**[vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
 ") offset**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
 
-**[vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
 ") size**
-

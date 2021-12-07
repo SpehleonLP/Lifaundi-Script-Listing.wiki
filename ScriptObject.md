@@ -27,14 +27,8 @@
 
 ### Properties
 **const float timerPeriod**
-
 **bool timerPolite**
-
 **bool timerActive**
-
 **bool timerOneShot**
-
 **int typeId**
-
 **[string](string "") typeName**
-

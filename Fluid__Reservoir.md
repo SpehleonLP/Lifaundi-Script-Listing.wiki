@@ -1,6 +1,6 @@
 ### Factories
-**Fluid::Reservoir([vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**Fluid::Reservoir([vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 "))**
 
 ### Methods
@@ -45,27 +45,16 @@ Represents a 2D point/vector; an x,y pair.
 **void addFluid(float amount, float temp, float ph, float salt, float vitamin, float mineral)**
 
 ### Properties
-**const [vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 ") size**
-
 **float height**
-
 **float width**
-
 **float ph**
-
 **float salt**
-
 **float vitamin**
-
 **float mineral**
-
 **float temperature**
-
 **float waterArea**
-
 **float waterLevel**
-
 **float noLiters**
-

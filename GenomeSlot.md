@@ -18,10 +18,9 @@
 **void opCmp([GenomeSlot](GenomeSlot "")) const**
 
 **void = [GameObject](GameObject "")@ *<<* [GenomeSlot](GenomeSlot "")**
-e.g. 'object << genome'; loads genome into the object, (assuming object has no genome set).  Blocking.
-### Properties
-**[string](string "") moniker**
 
+e.g. 'object << genome'; loads genome into the object, (assuming object has no genome set).  Blocking.### Properties
+**[string](string "") moniker**
 # Type
 | Name | Value | Description |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 ### Overview
-
 The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
 
 ### Constructors
 **weakref()**
@@ -11,34 +11,34 @@ The weakref type is a template type for holding weak references to objects, i.e.
 **T@ get() const**
 
 ### Operators
-**T@ @= [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+**T@ @= [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
 ")<T><T>**
 
-**[weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
-")<T><T>&inout = [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
-")<T><T> *@=* const [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+**[weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
+")<T><T>&inout = [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
+")<T><T> *@=* const [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
 ")<T><T>**
 
-**[weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
-")<T><T>&inout = [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
-")<T><T> *=* const [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+**[weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
+")<T><T>&inout = [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
+")<T><T> *=* const [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
 ")<T><T>**
 
-**bool opEquals(const [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+**bool opEquals(const [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
 ")<T><T>) const**
 
-**[weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
-")<T><T>&inout = [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+**[weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
+")<T><T>&inout = [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
 ")<T><T> *@=* T@**
 
 **bool opEquals(const T@) const**
@@ -65,11 +65,11 @@ The weakref type is a template type for holding weak references to objects, i.e.
 
 **bool opEquals(const T@) const**
 
-**[const_weakref](weakref#const_weakref "")<T><T>&inout = [const_weakref](weakref#const_weakref "")<T><T> *@=* const [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+**[const_weakref](weakref#const_weakref "")<T><T>&inout = [const_weakref](weakref#const_weakref "")<T><T> *@=* const [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
 ")<T><T>**
 
-**bool opEquals(const [weakref](weakref "
-The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+**bool opEquals(const [weakref](weakref "The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
+
 ")<T><T>) const**
 

@@ -78,64 +78,64 @@
 
 **[GameObject](GameObject "")@ GetVehicle() const**
 
-**[vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 ") GetPosition() const**
 
-**void SetPosition([vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**void SetPosition([vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 "))**
 
-**[quat](quat "
-Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
 w = cos(angle/2)
+
 ") GetRotation() const**
 
-**void SetRotation([quat](quat "
-Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**void SetRotation([quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
 w = cos(angle/2)
+
 "))**
 
 **float GetScaling() const**
 
 **void SetScaling(float)**
 
-**[vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 ") GetVelocity() const**
 
-**void SetVelocity([vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**void SetVelocity([vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 "))**
 
-**void SetForwardVelocity([vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**void SetForwardVelocity([vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 "))**
 
-**[vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 ") GetForwardVelocity()**
 
-**[vec3](vec3 "
-Represents a 3D point/vector; an x,y,z triple.
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.
+
 ") GetOmega() const**
 
-**void SetOmega([vec3](vec3 "
-Represents a 3D point/vector; an x,y,z triple.
+**void SetOmega([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.
+
 "))**
 
-**bool SafePosition([vec2](vec2 "
-Represents a 2D point/vector; an x,y pair.
+**bool SafePosition([vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+
 "))**
 
-**bool SafeTransform([Location](Location "
-Locations represent metaroom/position pairs.
+**bool SafeTransform([Location](Location "Locations represent metaroom/position pairs.
+
 "))**
 
 **uint noSmells() const**
@@ -151,64 +151,34 @@ Locations represent metaroom/position pairs.
 
 ### Properties
 **const float timerPeriod**
-
 **float density**
-
 **float drag**
-
 **float friction**
-
 **float elasticity**
-
 **float angDrag**
-
 **bool timerPolite**
-
 **bool timerActive**
-
 **bool timerOneShot**
-
 **int typeId**
-
 **[string](string "") typeName**
-
 **[Category](Category "") category**
-
 **bool creaturePermission**
-
 **bool mousable**
-
 **bool carryable**
-
 **bool portable**
-
 **bool sufferGravity**
-
 **bool invisible**
-
 **bool immobile**
-
 **[GameObject](GameObject "")@ holding**
-
 **[GameObject](GameObject "")@ heldBy**
-
 **int voice**
+**[Location](Location "Locations represent metaroom/position pairs.
 
-**[Location](Location "
-Locations represent metaroom/position pairs.
 ") transform**
-
 **bool lockRotation**
-
 **float drawDistance**
-
 **float top**
-
 **float bottom**
-
 **float left**
-
 **float right**
-
 **float smell**
-

@@ -28,50 +28,30 @@
 **const float PortComponent::WarnDistance**
 
 ### Functions
-**[string](string "") formatInt(int64 val, const [string](string "") options = "", uint width = 0)**
-
-**[string](string "") formatUInt(uint64 val, const [string](string "") options = "", uint width = 0)**
-
-**[string](string "") formatFloat(double val, const [string](string "") options = "", uint width = 0, uint precision = 0)**
-
-**int64 parseInt(const [string](string ""), uint base = 10, uint&out byteCount = 0)**
-
-**uint64 parseUInt(const [string](string ""), uint base = 10, uint&out byteCount = 0)**
-
-**double parseFloat(const [string](string ""), uint&out byteCount = 0)**
-
-**int64 clamp(int64, int64, int64)**
-
-**int64 min(int64, int64)**
-
-**int64 max(int64, int64)**
-
-**[string](string "") normalize([string](string ""))**
-
 **bool hasCoroutine()**
-
+Objects may run two scripts at once, but only one can be in a suspended state.  This is true if the suspended slot is already occupied. i.e. if we suspend that script will abort.
 **bool isCoroutine()**
-
+Objects may run two scripts at once, but only one can be in a suspended state.  This is true if we occupy the suspended slot. i.e. if another script suspends we will abort.
 **void Lock()**
-
+Prevent the object running the script from starting any new scripts.
 **void Unlock()**
-
+Allow the object running the script to start new scripts.
 **bool CompileDelegate(?&out delegate, const [string](string ""))**
 
 **void wait(float)**
 
 **bool Broadcast(int id, ? _P1_ = null, ? _P2_ = null, float delay = 0.f)**
-
+Send a message to anyone with a subscription to null for the given message Id.
 **void throw(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
-
+Throw an error.
 **void assert(bool, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
-
+Throw an error if the condition is true.
 **[string](string "") GetExceptionString()**
-
+Retrieve an error thrown by another function, if used outside a try/catch block this will always be an empty string.
 **void LOG(int level, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
-
+Write to the log file.
 **void LOG\_IF(int level, bool, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
-
+Write to the log file if the condition is true.
 **void Print(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
 
 **void Println(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
@@ -92,9 +72,21 @@
 
 **int Nudge([GameObjectRange](GameObjectRange "")@, int noun, int verb, float strength)**
 
-**[Creature](Creature "")@ firstCreature()**
+**[string](string "") get\_OwnerName()**
 
-**[Creature](Creature "")@ lastCreature()**
+**[string](string "") get\_OwnerContact()**
+
+**[string](string "") get\_OwnerHomepage()**
+
+**void set\_OwnerName(const [string](string ""))**
+
+**void set\_OwnerContact(const [string](string ""))**
+
+**void set\_OwnerHomePage(const [string](string ""))**
+
+**[Creature](Creature "")@ Creature::First()**
+
+**[Creature](Creature "")@ Creature::Last()**
 
 **int typeinfo(const [string](string ""))**
 

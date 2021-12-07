@@ -1,3 +1,18 @@
+### Global Functions
+**[string](string "") formatInt(int64 val, const [string](string "") options = "", uint width = 0)**
+
+**[string](string "") formatUInt(uint64 val, const [string](string "") options = "", uint width = 0)**
+
+**[string](string "") formatFloat(double val, const [string](string "") options = "", uint width = 0, uint precision = 0)**
+
+**int64 parseInt(const [string](string ""), uint base = 10, uint&out byteCount = 0)**
+
+**uint64 parseUInt(const [string](string ""), uint base = 10, uint&out byteCount = 0)**
+
+**double parseFloat(const [string](string ""), uint&out byteCount = 0)**
+
+**[string](string "") normalize([string](string ""))**
+Normalize unicode string, (compatibility decomposition followed by cannonical composition)
 ### Constructors
 **string()**
 

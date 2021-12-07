@@ -88,8 +88,6 @@
 
 [GridLayout](GridLayout)
 
-[LifeEvent](LifeEvent)
-
 [Location](Location)
 
 [Metaroom](Metaroom)

@@ -67,3 +67,9 @@
 
 **double math::mix(double, double, double)**
 
+**int64 math::clamp(int64, int64, int64)**
+
+**int64 math::min(int64, int64)**
+
+**int64 math::max(int64, int64)**
+

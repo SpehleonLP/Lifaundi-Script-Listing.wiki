@@ -1,25 +1,34 @@
 ### Global Functions
 **[EmitterComponent](EmitterComponent "")@ GetEmitter([GameObject](GameObject "")@, int = - 1)**
 
+
 ### Factories
 **EmitterComponent([GameObject](GameObject "")@, int = - 1)**
 
+
 ### Methods
+
 **void over() const**
 
+
 ### Properties
-**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.
 
-") translation**
-**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") translation**
 
-") scaling**
+
+**[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") scaling**
+
+
 **[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
-w = cos(angle/2)
+w = cos(angle/2)") rotation**
 
-") rotation**
+
 **[string](string "") datablock**
+
+
 **bool emitting**
+
+

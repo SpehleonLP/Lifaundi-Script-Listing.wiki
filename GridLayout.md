@@ -1,24 +1,24 @@
 ### Factories
-**GridLayout(uint theme, [array](array "")<T><[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+**GridLayout(uint theme, [array](array "")<T><[vec2](vec2 "Represents a 2D point/vector; an x,y pair.")> rows, [array](array "")<T><[vec2](vec2 "Represents a 2D point/vector; an x,y pair.")> columns)**
 
-")> rows, [array](array "")<T><[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
-
-")> columns)**
 
 **GridLayout()**
 
+
 ### Methods
-**void insertGrid([string](string "") parent, [box2F](box2F "") location, [string](string "") name, uint theme, [array](array "")<T><[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
 
-")> rows, [array](array "")<T><[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
+**void insertGrid([string](string "") parent, [box2F](box2F "") location, [string](string "") name, uint theme, [array](array "")<T><[vec2](vec2 "Represents a 2D point/vector; an x,y pair.")> rows, [array](array "")<T><[vec2](vec2 "Represents a 2D point/vector; an x,y pair.")> columns)**
 
-")> columns)**
 
 **bool removeGrid([string](string ""))**
 
+
 **bool doesContainGrid([string](string ""))**
+
 
 **bool remove(?)**
 
+
 **bool doesContain(?)**
+
 

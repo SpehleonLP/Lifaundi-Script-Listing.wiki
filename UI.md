@@ -2,74 +2,129 @@
 ### Factories
 **HoverObject()**
 
-### Properties
-**const uint8 partNo**
-**const [string](string "") port**
-**const bool isOutput**
-**const [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.
 
-") position**
+### Properties
+
+**const uint8 partNo**
+
+
+**const [string](string "") port**
+
+
+**const bool isOutput**
+
+
+**const [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") position**
+
+
 **[GameObject](GameObject "")@ object**
+
+
 **[Components](Components "") partType**
+
+
 **bool isInput**
+
+
 **bool isPort**
+
+
 ## KeyEvent
 ### Properties
+
 **const uint scancode**
+
+
 **const int keycode**
+
+
 **const uint16 modifiers**
+
+
 **const uint8 repeat**
+
+
 **bool isPressed**
+
+
 **bool isPressEvent**
+
+
 **bool isReleaseEvent**
+
+
 ## MouseEvent
 ### Properties
-**const uint8 button**
-**const uint8 clicks**
-**const bool isPressed**
-**const bool isScroll**
-**const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.
 
-") scrolled**
+**const uint8 button**
+
+
+**const uint8 clicks**
+
+
+**const bool isPressed**
+
+
+**const bool isScroll**
+
+
+**const [vec2](vec2 "Represents a 2D point/vector; an x,y pair.") scrolled**
+
+
 **const uint16 modifiers**
+
+
 ## Functions
+
 **[UI::ModifierKeys](UI__ModifierKeys "") UI::GetModState()**
+
 
 **bool UI::IsUiObject([GameObject](GameObject "")@)**
 
+
 **bool UI::IsMainCamera([GameObject](GameObject "")@)**
+
 
 **bool UI::IsPointer([GameObject](GameObject "")@)**
 
+
 **bool UI::IsScreenLayout([GridLayout](GridLayout "")@)**
+
 
 **bool UI::SetMainCamera([GameObject](GameObject "")@)**
 
+
 **[GameObject](GameObject "")@ UI::GetMainCamera()**
+
 
 **void UI::SetScreenLayout([GridLayout](GridLayout "")@)**
 
+
 **[GridLayout](GridLayout "")@ UI::GetScreenLayout()**
+
 
 **bool UI::SetPointer([GameObject](GameObject "")@)**
 
+
 **[GameObject](GameObject "")@ UI::GetPointer()**
+
 
 **[UI::HoverObject](UI__HoverObject "")@ UI::GetUnderPointer()**
 
+
 **void UI::ClickHoverObject()**
 
-**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.
 
-") UI::GetWindowSize()**
+**[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") UI::GetWindowSize()**
 
-**[Location](Location "Locations represent metaroom/position pairs.
 
-") UI::GetMouseLocation()**
+**[Location](Location "Locations represent metaroom/position pairs.") UI::GetMouseLocation()**
+
 
 # ModifierKeys
 ### Constructors
 **ModifierKeys()**
+
 
 | Name | Value | Description |
 | --- | --- | --- |

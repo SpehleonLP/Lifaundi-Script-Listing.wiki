@@ -12,15 +12,15 @@
 
 
 ### Factories
-**Agent([string](string "") path)**
+**[Agent](Agent "")@ GetAgent([string](string "") path)**
 
 
 
-**Agent(int id)**
+**[Agent](Agent "")@ GetAgent(int id)**
 
 
 
-**Agent([string](string "") author, [string](string "") agent, float minVersion = 0)**
+**[Agent](Agent "")@ GetAgent([string](string "") author, [string](string "") agent, float minVersion = 0)**
 
 
 

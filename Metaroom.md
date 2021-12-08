@@ -50,23 +50,23 @@ Used to load a metaroom from a file.
 
 
 ### Factories
-**Metaroom([Location](Location "Locations represent metaroom/position pairs."))**
+**[Metaroom](Metaroom "")@ Get([Location](Location "Locations represent metaroom/position pairs."))**
 
 
 
-**Metaroom([GameObject](GameObject "")@)**
+**[Metaroom](Metaroom "")@ Get([GameObject](GameObject "")@)**
 
 
 
-**Metaroom([string](string ""))**
+**[Metaroom](Metaroom "")@ GetIfLoaded([string](string ""))**
 
 
 
-**Metaroom([string](string ""), [string](string "") RoomSystem = "", [string](string "") Background = "")**
+**[Metaroom](Metaroom "")@ CreateIfNotLoaded([string](string ""), [string](string "") RoomSystem = "", [string](string "") Background = "")**
 
 
 
-**Metaroom([string](string ""), [string](string "") RoomSystem = "", [string](string "") Background = "")**
+**[Metaroom](Metaroom "")@ GetOrCreate([string](string ""), [string](string "") RoomSystem = "", [string](string "") Background = "")**
 
 
 

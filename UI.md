@@ -1,6 +1,6 @@
 ## HoverObject
 ### Factories
-**HoverObject()**
+**[UI::HoverObject](UI__HoverObject "")@ GetUnderPointer()**
 
 
 
@@ -160,7 +160,7 @@ The minimum (x) and maximum (y) intensity of the light during flashing.
 
 # ModifierKeys
 ### Constructors
-**ModifierKeys()**
+**[UI::ModifierKeys](UI__ModifierKeys "") GetModState()**
 
 
 

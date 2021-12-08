@@ -10,7 +10,7 @@ Ports may be used to transfer data from one agent to another, many functions are
 
 
 ### Factories
-**PortComponent([GameObject](GameObject "")@)**
+**[PortComponent](PortComponent "")@ GetPorts([GameObject](GameObject "")@)**
 
 
 

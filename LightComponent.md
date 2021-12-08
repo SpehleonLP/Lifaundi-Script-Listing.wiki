@@ -4,7 +4,7 @@
 
 
 ### Factories
-**LightComponent([GameObject](GameObject "")@)**
+**[LightComponent](LightComponent "")@ GetLight([GameObject](GameObject "")@)**
 
 
 
@@ -59,10 +59,6 @@ The minimum (x) and maximum (y) intensity of the light during flashing.
 
 # LightInfo
 ### Constructors
-**LightInfo()**
-
-
-
 **LightInfo()**
 
 

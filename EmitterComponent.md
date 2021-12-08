@@ -4,7 +4,7 @@
 
 
 ### Factories
-**EmitterComponent([GameObject](GameObject "")@, int = - 1)**
+**[EmitterComponent](EmitterComponent "")@ GetEmitter([GameObject](GameObject "")@, int = - 1)**
 
 
 

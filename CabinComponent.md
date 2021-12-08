@@ -10,7 +10,7 @@ The cabin is the area in which agents inside the vehicle are kept. The rectangle
 
 
 ### Factories
-**CabinComponent([GameObject](GameObject "")@)**
+**[CabinComponent](CabinComponent "")@ GetCabin([GameObject](GameObject "")@)**
 
 
 

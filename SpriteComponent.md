@@ -8,7 +8,7 @@
 
 
 ### Factories
-**SpriteComponent([GameObject](GameObject "")@, int = - 1)**
+**[SpriteComponent](SpriteComponent "")@ GetSprite([GameObject](GameObject "")@, int = - 1)**
 
 
 

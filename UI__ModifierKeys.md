@@ -1,5 +1,5 @@
 ### Constructors
-**ModifierKeys()**
+**[UI::ModifierKeys](UI__ModifierKeys "") GetModState()**
 
 
 

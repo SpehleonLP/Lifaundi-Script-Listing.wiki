@@ -7,19 +7,19 @@
 
 
 
-**GameObject([GameObject](GameObject "")@)**
+**[GameObject](GameObject "")@ GetVehicle([GameObject](GameObject "")@)**
 
 
 
-**GameObject()**
+**[GameObject](GameObject "")@ GetSelected()**
 
 
 
-**GameObject()**
+**[GameObject](GameObject "")@ GetMainCamera()**
 
 
 
-**GameObject()**
+**[GameObject](GameObject "")@ GetPointer()**
 
 
 

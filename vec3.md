@@ -30,10 +30,6 @@ Represents a 3D point/vector; an x,y,z triple.
 
 
 
-**vec3()**
-
-
-
 **vec3(float, float, float)**
 
 

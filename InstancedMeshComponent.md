@@ -4,7 +4,7 @@
 
 
 ### Factories
-**InstancedMeshComponent([GameObject](GameObject "")@, int = - 1)**
+**[InstancedMeshComponent](InstancedMeshComponent "")@ GetInstancedMesh([GameObject](GameObject "")@, int = - 1)**
 
 
 

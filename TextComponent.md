@@ -4,7 +4,7 @@
 
 
 ### Factories
-**TextComponent([GameObject](GameObject "")@, int = - 1)**
+**[TextComponent](TextComponent "")@ GetText([GameObject](GameObject "")@, int = - 1)**
 
 
 

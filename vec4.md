@@ -26,10 +26,6 @@ Represents a 4D point/vector; an x,y,z,w set.
 
 
 
-**vec4()**
-
-
-
 **vec4(float)**
 
 

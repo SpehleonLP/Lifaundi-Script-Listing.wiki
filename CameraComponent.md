@@ -4,7 +4,7 @@
 
 
 ### Factories
-**CameraComponent([GameObject](GameObject "")@)**
+**[CameraComponent](CameraComponent "")@ GetCamera([GameObject](GameObject "")@)**
 
 
 

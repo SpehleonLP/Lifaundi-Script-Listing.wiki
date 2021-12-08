@@ -7,11 +7,11 @@
 
 
 
-**Creature()**
+**[Creature](Creature "")@ First()**
 
 
 
-**Creature()**
+**[Creature](Creature "")@ Last()**
 
 
 

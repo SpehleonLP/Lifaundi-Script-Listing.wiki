@@ -1,5 +1,5 @@
 ### Factories
-**GameObjectPtr(const [GameObject](GameObject "")@ it)**
+**[GameObjectPtr](GameObjectPtr "")@ GetAttention(const [GameObject](GameObject "")@ it)**
 
 
 

@@ -4,7 +4,7 @@
 
 
 ### Factories
-**ScreenComponent([GameObject](GameObject "")@, int = - 1)**
+**[ScreenComponent](ScreenComponent "")@ GetScreen([GameObject](GameObject "")@, int = - 1)**
 
 
 

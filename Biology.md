@@ -30,7 +30,7 @@ Access the biological state of a currently living thing, such as a creature or a
 Mate two genomes with each other; requires one to be producing sperm and the other to be producing eggs. If successful, the sperm is transmitted to the female and there is a chance of conception. The returned number is the number of eggs fertilized. Retrieve the newly created genome's moniker with getEmbryoMoniker(n), extract it from the mother and prepare for egg laying with TransferEmbryo(n).
 
 ### Factories
-**Biology([GameObject](GameObject "")@)**
+**[Biology](Biology "")@ GetBiology([GameObject](GameObject "")@)**
 
 
 

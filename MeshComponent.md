@@ -8,7 +8,7 @@
 
 
 ### Factories
-**MeshComponent([GameObject](GameObject "")@, int = - 1)**
+**[MeshComponent](MeshComponent "")@ GetMesh([GameObject](GameObject "")@, int = - 1)**
 
 
 
@@ -127,11 +127,11 @@ The blend tree is allowed to run coroutines to keep track of animation state sep
 
 
 ### Factories
-**BlendTree([GameObject](GameObject "")@, int = - 1)**
+**[BlendTree](BlendTree "")@ GetBlendTree([GameObject](GameObject "")@, int = - 1)**
 
 
 
-**BlendTree([MeshComponent](MeshComponent "")@)**
+**[BlendTree](BlendTree "")@ GetBlendTree([MeshComponent](MeshComponent "")@)**
 
 
 

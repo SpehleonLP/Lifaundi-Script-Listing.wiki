@@ -1,19 +1,19 @@
 ### Overview
 regexes from the [re2 library](https://github.com/google/re2/wiki/Syntax)
 ### Global Functions
-**bool FullMatch([string](string ""), const [regex](regex "")@, ..., uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
+**bool FullMatch([string](string ""), const [regex](regex "")@, ...)**
 
 
 
-**bool PartialMatch([string](string ""), const [regex](regex "")@, ..., uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
+**bool PartialMatch([string](string ""), const [regex](regex "")@, ...)**
 
 
 
-**int Consume([string](string ""), const [regex](regex "")@, ..., uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
+**int Consume([string](string ""), const [regex](regex "")@, ...)**
 
 
 
-**int FindAndConsume([string](string ""), const [regex](regex "")@, ..., uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
+**int FindAndConsume([string](string ""), const [regex](regex "")@, ...)**
 
 
 

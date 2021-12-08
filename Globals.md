@@ -82,7 +82,7 @@ Allow the object running the script to start new scripts.
 
 
 
-**bool Broadcast(int id, ..., float delay = 0.f)**
+**bool Broadcast(int id, ? _P1_ = null, ? _P2_ = null, float delay = 0.f)**
 
 Send a message to anyone with a subscription to null for the given message Id.
 

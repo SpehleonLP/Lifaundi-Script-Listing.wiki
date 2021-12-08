@@ -72,7 +72,7 @@ Cycle through each port and disconnect with this probability.
 
 
 
-**bool GetValue(const [string](string ""), ) const**
+**bool GetValue(const [string](string ""), int&out) const**
 
 
 

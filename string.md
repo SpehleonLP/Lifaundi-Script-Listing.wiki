@@ -36,7 +36,7 @@ Normalize unicode string, (compatibility decomposition followed by cannonical co
 
 
 
-**string(?, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
+**string(?, ...)**
 
 
 

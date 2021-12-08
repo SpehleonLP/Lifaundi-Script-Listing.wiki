@@ -1,11 +1,11 @@
 ### Overview
 The weakref type is a template type for holding weak references to objects, i.e. the references that will not keep the referred object alive.
 ### Constructors
-**weakref()**
+**weakref(int)**
 
 
 
-**weakref(T@)**
+**weakref(int, T@)**
 
 
 
@@ -43,11 +43,11 @@ The weakref type is a template type for holding weak references to objects, i.e.
 
 # const_weakref
 ### Constructors
-**const_weakref()**
+**const_weakref(int)**
 
 
 
-**const_weakref(const T@)**
+**const_weakref(int, const T@)**
 
 
 

@@ -82,15 +82,15 @@ Allow the object running the script to start new scripts.
 
 
 
-**bool Broadcast(int id, ? _P1_ = null, ? _P2_ = null, float delay = 0.f)**
+**bool Broadcast(int id, ..., float delay = 0.f)**
 
 Send a message to anyone with a subscription to null for the given message Id.
 
-**void throw(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
+**void throw(...)**
 
 Throw an error.
 
-**void assert(bool, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
+**void assert(bool, ...)**
 
 Throw an error if the condition is true.
 
@@ -98,19 +98,19 @@ Throw an error if the condition is true.
 
 Retrieve an error thrown by another function, if used outside a try/catch block this will always be an empty string.
 
-**void LOG(int level, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
+**void LOG\_F(int level, ...)**
 
-Write to the log file.
+Write to the log file. Passthrough to [loguru](https://github.com/emilk/loguru)
 
-**void LOG\_IF(int level, bool, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
+**void LOG\_IF\_F(int level, bool, ...)**
 
-Write to the log file if the condition is true.
+Write to the log file if the condition is true. Passthrough to [loguru](https://github.com/emilk/loguru)
 
-**void Print(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
+**void Print(...)**
 
 
 
-**void Println(? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null, ? = null)**
+**void Println(...)**
 
 
 

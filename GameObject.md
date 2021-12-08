@@ -41,7 +41,7 @@ Tell an object that you want to receive any messages it publishes.
 
 
 
-**bool publish(int, ? _P1_ = null, ? _P2 = null, float delay = 0.f)**
+**bool publish(int, ..., float delay = 0.f)**
 
 Send a message number to any object that has subscribed to this object. E.g. a weather service object can publish updates to anyone interested.
 
@@ -49,7 +49,7 @@ Send a message number to any object that has subscribed to this object. E.g. a w
 
 
 
-**bool send(int id, [ScriptObject](ScriptObject "")@ to, ? _P1_ = null, ? _P2 = null, float delay = 0.f)**
+**bool send(int id, [ScriptObject](ScriptObject "")@ to, ..., float delay = 0.f)**
 
 
 

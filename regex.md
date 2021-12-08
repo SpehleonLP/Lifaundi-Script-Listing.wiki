@@ -1,19 +1,19 @@
 ### Overview
 regexes from the [re2 library](https://github.com/google/re2/wiki/Syntax)
 ### Global Functions
-**bool FullMatch([string](string ""), const [regex](regex "")@, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
+**bool FullMatch([string](string ""), const [regex](regex "")@, ..., uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
 
 
 
-**bool PartialMatch([string](string ""), const [regex](regex "")@, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
+**bool PartialMatch([string](string ""), const [regex](regex "")@, ..., uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
 
 
 
-**int Consume([string](string ""), const [regex](regex "")@, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
+**int Consume([string](string ""), const [regex](regex "")@, ..., uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
 
 
 
-**int FindAndConsume([string](string ""), const [regex](regex "")@, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, ?&out = null, uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
+**int FindAndConsume([string](string ""), const [regex](regex "")@, ..., uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF)**
 
 
 
@@ -56,18 +56,6 @@ regexes from the [re2 library](https://github.com/google/re2/wiki/Syntax)
 
 ### Methods
 
-**[string](string "")&inout get\_pattern()**
-
-
-
-**int get\_capturingGroups()**
-
-
-
-**int get\_programSize()**
-
-
-
 **bool match([string](string ""), uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF, [re2::Anchor](regex#re2__Anchor "") match = re2 :: Anchor :: Anywhere, [string](string "")[]@ submatch = null)**
 
 
@@ -77,6 +65,20 @@ regexes from the [re2 library](https://github.com/google/re2/wiki/Syntax)
 
 
 **bool rewrite([string](string "")&out, [string](string ""), [string](string "")[]@ vec)**
+
+
+
+### Properties
+
+**[string](string "") pattern**
+
+
+
+**int capturingGroups**
+
+
+
+**int programSize**
 
 
 

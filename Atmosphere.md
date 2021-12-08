@@ -5,6 +5,8 @@ Properties are the current state used, to change these either change directly or
 
 The mix functions change the current state to the desired state over time seconds, and wait delay seconds before starting.
 
+Based on an implementation by [algts](https://githubmemory.com/repo/algts/opengl_sky).
+
 
 ### Factories
 **Atmosphere(float Br = .0025, float Bm = .0003, float g = .9800, [vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") nitrogen = vec3 ( .650 , .570 , .475 ), float turbidity = 0)**

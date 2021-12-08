@@ -1,13 +1,13 @@
 ### Factories
-**array()**
+**array(int)**
 
 
 
-**array(uint length)**
+**array(int, uint length)**
 
 
 
-**array(uint length, const T value)**
+**array(int, uint length, const T value)**
 
 
 

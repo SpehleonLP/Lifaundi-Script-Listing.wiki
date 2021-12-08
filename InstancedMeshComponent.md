@@ -1,8 +1,3 @@
-### Global Functions
-**[InstancedMeshComponent](InstancedMeshComponent "")@ GetInstancedMesh([GameObject](GameObject "")@, int = - 1)**
-
-
-
 ### Factories
 **[InstancedMeshComponent](InstancedMeshComponent "")@ GetInstancedMesh([GameObject](GameObject "")@, int = - 1)**
 
@@ -42,71 +37,71 @@
 
 
 
-**void getRoots([array](array "")<T><uint16>@&out) const**
+**void getRoots(uint16[]@) const**
 
 
 
-**void getTranslations([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>@&out) const**
+**void getTranslations([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]@) const**
 
 
 
-**void getRotations([array](array "")<T><[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**void getRotations([quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
-w = cos(angle/2)")>@&out) const**
+w = cos(angle/2)")[]@) const**
 
 
 
-**void getScalings([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>@&out) const**
+**void getScalings([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]@) const**
 
 
 
-**void getColors([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>@&out) const**
+**void getColors([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]@) const**
 
 
 
-**void setRoots([array](array "")<T><uint16>@)**
+**void setRoots(uint16[]@)**
 
 
 
-**void setTranslations([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>@)**
+**void setTranslations([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]@)**
 
 
 
-**void setRotations([array](array "")<T><[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**void setRotations([quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
-w = cos(angle/2)")>@)**
+w = cos(angle/2)")[]@)**
 
 
 
-**void setScalings([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>@)**
+**void setScalings([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]@)**
 
 
 
-**void setColors([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>@)**
+**void setColors([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]@)**
 
 
 
-**void animateTranslations([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>@, [array](array "")<T><float>@ times, [array](array "")<T><float>@ values, int loops = 0)**
+**void animateTranslations([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]@, float[]@ times, float[]@ values, int loops = 0)**
 
 
 
-**void animateRotations([array](array "")<T><[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**void animateRotations([quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
-w = cos(angle/2)")>@, [array](array "")<T><float>@ times, [array](array "")<T><float>@ values, int loops = 0)**
+w = cos(angle/2)")[]@, float[]@ times, float[]@ values, int loops = 0)**
 
 
 
-**void animateScalings([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>@, [array](array "")<T><float>@ times, [array](array "")<T><float>@ values, int loops = 0)**
+**void animateScalings([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]@, float[]@ times, float[]@ values, int loops = 0)**
 
 
 
-**void animateColors([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>@, [array](array "")<T><float>@ times, [array](array "")<T><float>@ values, int loops = 0)**
+**void animateColors([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]@, float[]@ times, float[]@ values, int loops = 0)**
 
 
 
@@ -122,7 +117,7 @@ w = cos(angle/2)")>@, [array](array "")<T><float>@ times, [array](array "")<T><f
 
 
 
-**uint getChildren(uint, [array](array "")<T><uint16>&out) const**
+**uint getChildren(uint, uint16[]) const**
 
 
 
@@ -130,63 +125,63 @@ w = cos(angle/2)")>@, [array](array "")<T><float>@ times, [array](array "")<T><f
 
 
 
-**void forwardRotations([array](array "")<T><[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**void forwardRotations([quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
-w = cos(angle/2)")>&out) const**
+w = cos(angle/2)")[]) const**
 
 
 
-**void forwardScalings([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>&out) const**
+**void forwardScalings([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]) const**
 
 
 
-**void forwardColors([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>&out) const**
+**void forwardColors([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]) const**
 
 
 
-**void inverseRotations([array](array "")<T><[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**void inverseRotations([quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
-w = cos(angle/2)")>&inout) const**
+w = cos(angle/2)")[]) const**
 
 
 
-**void inverseScalings([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>&inout) const**
+**void inverseScalings([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]) const**
 
 
 
-**void inverseColors([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>&inout) const**
+**void inverseColors([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]) const**
 
 
 
-**void currentTranslations([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>&inout) const**
+**void currentTranslations([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]) const**
 
 
 
-**void currentRotations([array](array "")<T><[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
+**void currentRotations([quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
 y = axis.y * sin(angle/2) 
 z = axis.z * sin(angle/2) 
-w = cos(angle/2)")>&inout) const**
+w = cos(angle/2)")[]) const**
 
 
 
-**void currentScalings([array](array "")<T><[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")>&inout) const**
+**void currentScalings([vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.")[]) const**
 
 
 
-**void currentColors([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>&inout) const**
+**void currentColors([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]) const**
 
 
 
-**void getMeshes([array](array "")<T><uint16>@&out) const**
+**void getMeshes(uint16[]@) const**
 
 
 
-**void setMeshes([array](array "")<T><uint16>@)**
+**void setMeshes(uint16[]@)**
 
 
 
@@ -222,27 +217,27 @@ w = cos(angle/2)")&out rotation, [vec3](vec3 "Represents a 3D point/vector; an x
 
 
 
-**void getMorphs([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>@&out) const**
+**void getMorphs([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]@) const**
 
 
 
-**void setMorphs([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>@)**
+**void setMorphs([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]@)**
 
 
 
-**void animateMorphs([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>@, [array](array "")<T><float>@ times, [array](array "")<T><float>@ values, int loops = 0)**
+**void animateMorphs([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]@, float[]@ times, float[]@ values, int loops = 0)**
 
 
 
-**void forwardMorphs([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>&out) const**
+**void forwardMorphs([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]) const**
 
 
 
-**void inverseMorphs([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>&inout) const**
+**void inverseMorphs([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]) const**
 
 
 
-**void currentMorphs([array](array "")<T><[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")>&inout) const**
+**void currentMorphs([vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.")[]) const**
 
 
 
@@ -250,23 +245,23 @@ w = cos(angle/2)")&out rotation, [vec3](vec3 "Represents a 3D point/vector; an x
 
 **[vec4](vec4 "Represents a 4D point/vector; an x,y,z,w set.") tint**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **uint16 clickScript**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool hide**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") translation**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") scaling**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[quat](quat "Represents a 3D rotation; can be thought of as an angle/axis pair. In specific: 
  x = axis.x * sin(angle/2) 
@@ -274,9 +269,9 @@ y = axis.y * sin(angle/2)
 z = axis.z * sin(angle/2) 
 w = cos(angle/2)") rotation**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[string](string "") file**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 

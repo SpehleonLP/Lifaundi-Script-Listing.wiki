@@ -11,9 +11,9 @@
 
 **[GameObject](GameObject "")@ object**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool good**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 

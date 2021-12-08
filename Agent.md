@@ -1,16 +1,3 @@
-### Global Functions
-**[Agent](Agent "")@ GetAgent([string](string "") path)**
-
-
-
-**[Agent](Agent "")@ GetAgent(int id)**
-
-
-
-**[Agent](Agent "")@ GetAgent([string](string "") author, [string](string "") agent, float minVersion = 0)**
-
-
-
 ### Factories
 **[Agent](Agent "")@ GetAgent([string](string "") path)**
 

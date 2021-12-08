@@ -49,29 +49,29 @@ The mix functions change the current state to the desired state over time second
 
 **[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") nitrogen**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") sunColor**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec3](vec3 "Represents a 3D point/vector; an x,y,z triple.") sunDir**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float g**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float Br**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float Bm**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float turbidity**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 

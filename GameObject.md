@@ -1,5 +1,5 @@
 ### Factories
-**GameObject(uint, [array](array "")<T><uint>)**
+**GameObject(uint, uint[])**
 
 
 
@@ -251,117 +251,117 @@ stop emitting the given smell, -1 for all smells.
 
 **float density**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float drag**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float friction**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float elasticity**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float angDrag**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool timerPolite**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool timerActive**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool timerOneShot**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **int typeId**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[string](string "") typeName**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[Category](Category "") category**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool creaturePermission**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool mousable**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool carryable**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool portable**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool sufferGravity**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool invisible**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool immobile**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[GameObject](GameObject "")@ holding**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[GameObject](GameObject "")@ heldBy**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **int voice**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[Location](Location "Locations represent metaroom/position pairs.") transform**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool lockRotation**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float drawDistance**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float top**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float bottom**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float left**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float right**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float smell**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 

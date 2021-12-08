@@ -69,25 +69,25 @@ The datetime object provides a way to get the (system) date and time.
 
 **uint year**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **uint month**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **uint day**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **uint hour**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **uint minute**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **uint second**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 

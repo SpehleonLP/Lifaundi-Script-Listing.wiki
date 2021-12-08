@@ -33,19 +33,19 @@ regexes from the [re2 library](https://github.com/google/re2/wiki/Syntax)
 
 
 
-**[array](array "")<T><[string](string "")>@ GetFullMatches([array](array "")<T><[string](string "")>, const [regex](regex "")@)**
+**[string](string "")[]@ GetFullMatches([string](string "")[], const [regex](regex "")@)**
 
 
 
-**[array](array "")<T><[string](string "")>@ GetPartialMatches([array](array "")<T><[string](string "")>, const [regex](regex "")@)**
+**[string](string "")[]@ GetPartialMatches([string](string "")[], const [regex](regex "")@)**
 
 
 
-**[string](string "") SelectFullMatch([array](array "")<T><[string](string "")>, const [regex](regex "")@)**
+**[string](string "") SelectFullMatch([string](string "")[], const [regex](regex "")@)**
 
 
 
-**[string](string "") SelectPartialMatch([array](array "")<T><[string](string "")>, const [regex](regex "")@)**
+**[string](string "") SelectPartialMatch([string](string "")[], const [regex](regex "")@)**
 
 
 
@@ -68,7 +68,7 @@ regexes from the [re2 library](https://github.com/google/re2/wiki/Syntax)
 
 
 
-**bool match([string](string ""), uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF, [re2::Anchor](regex#re2__Anchor "") match = re2 :: Anchor :: Anywhere, [array](array "")<T><[string](string "")>@ submatch = null)**
+**bool match([string](string ""), uint64 begin = 0, uint64 end = 0xFFFFFFFFFFFFFFFF, [re2::Anchor](regex#re2__Anchor "") match = re2 :: Anchor :: Anywhere, [string](string "")[]@ submatch = null)**
 
 
 
@@ -76,7 +76,7 @@ regexes from the [re2 library](https://github.com/google/re2/wiki/Syntax)
 
 
 
-**bool rewrite([string](string "")&out, [string](string ""), [array](array "")<T><[string](string "")>@ vec)**
+**bool rewrite([string](string "")&out, [string](string ""), [string](string "")[]@ vec)**
 
 
 

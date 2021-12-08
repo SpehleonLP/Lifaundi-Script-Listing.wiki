@@ -5,10 +5,6 @@ Ports may be used to transfer data from one agent to another, many functions are
 
 
 
-**[PortComponent](PortComponent "")@ GetPorts([GameObject](GameObject "")@)**
-
-
-
 ### Factories
 **[PortComponent](PortComponent "")@ GetPorts([GameObject](GameObject "")@)**
 
@@ -144,15 +140,15 @@ If it is an output port, the value will be sent to any connected ports without c
 
 **uint noInputs**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **uint noOutputs**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **uint noPorts**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 # PortType
 | Name | Value | Description |

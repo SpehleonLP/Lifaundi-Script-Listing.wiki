@@ -93,41 +93,41 @@
 
 **float height**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float width**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float ph**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float salt**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float vitamin**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float mineral**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float temperature**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float waterArea**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float waterLevel**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float noLiters**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 

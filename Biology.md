@@ -1,10 +1,6 @@
 ### Overview
 Access the biological state of a currently living thing, such as a creature or a plant.
 ### Global Functions
-**[Biology](Biology "")@ GetBiology([GameObject](GameObject "")@)**
-
-
-
 **bool IsSameSpecies(const [Biology](Biology "")@, const [Biology](Biology "")@)**
 
 
@@ -80,27 +76,27 @@ Extract the child so it will no longer be held in the creature.
 
 **bool zombie**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool paused**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool asleep**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool dreaming**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool unconcious**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool dead**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **const float latency**
 
@@ -108,11 +104,11 @@ The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **int age**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float drive**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 # Age
 | Name | Value | Description |

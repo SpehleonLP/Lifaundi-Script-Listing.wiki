@@ -59,21 +59,21 @@ True of the object has allready been Kill()ed e.g. is trying to be deleted.
 
 **bool timerPolite**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool timerActive**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **bool timerOneShot**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **int typeId**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[string](string "") typeName**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 

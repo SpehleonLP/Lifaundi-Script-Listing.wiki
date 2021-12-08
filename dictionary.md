@@ -51,7 +51,7 @@ The dictionary object maps string values to values or objects of other types.
 
 
 
-**[array](array "")<T><[string](string "")>@ getKeys() const**
+**[string](string "")[]@ getKeys() const**
 
 
 

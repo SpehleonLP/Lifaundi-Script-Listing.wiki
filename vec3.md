@@ -144,37 +144,37 @@ Represents a 3D point/vector; an x,y,z triple.
 
 **float x**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float y**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **float z**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") xy**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") xz**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") yx**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") yz**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") zx**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") zy**
 
-The minimum (x) and maximum (y) intensity of the light during flashing.
+
 

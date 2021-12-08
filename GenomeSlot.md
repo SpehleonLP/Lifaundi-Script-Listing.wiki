@@ -43,7 +43,7 @@ e.g. 'object << genome'; loads genome into the object, (assuming object has no g
 
 **[string](string "") moniker**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 # Type
 | Name | Value | Description |

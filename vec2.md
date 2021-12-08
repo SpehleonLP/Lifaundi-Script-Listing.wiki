@@ -164,9 +164,9 @@ Represents a 2D point/vector; an x,y pair.
 
 **float x**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float y**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 

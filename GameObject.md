@@ -35,7 +35,7 @@
 
 **bool subscribe([ScriptObject](ScriptObject "")@, int, int = - 1)**
 
-
+Tell an object that you want to receive any messages it publishes.
 
 **bool unsubscribe([ScriptObject](ScriptObject "")@, int)**
 
@@ -43,7 +43,7 @@
 
 **bool publish(int, ? _P1_ = null, ? _P2 = null, float delay = 0.f)**
 
-
+Send a message number to any object that has subscribed to this object. E.g. a weather service object can publish updates to anyone interested.
 
 **bool hasCallback(int) const**
 
@@ -55,7 +55,7 @@
 
 **bool get\_bad()**
 
-
+True of the object has allready been Kill()ed e.g. is trying to be deleted.
 
 **bool get\_IsPaused()**
 
@@ -107,19 +107,19 @@
 
 **bool vocalize([string](string ""), float volume = 1.f, float pitch = .0f, float frequency = .0f, float delay = 0.f)**
 
-
+Create creature babble for the string with the object's voice number.
 
 **void shout([string](string ""))**
 
-
+Sends a spoken command to anyone that can see it.
 
 **void shout([string](string ""), [GameObject](GameObject "")@)**
 
-
+Sends a spoken command to a specific object.
 
 **void shout([string](string ""), [GameObjectRange](GameObjectRange "")@)**
 
-
+Sends a spoken command to a group of objects.
 
 **bool IsSomewhere() const**
 
@@ -231,7 +231,7 @@ w = cos(angle/2)"))**
 
 **void clearSmell(int = - 1)**
 
-
+stop emitting the given smell, -1 for all smells.
 
 ### Operators
 
@@ -251,117 +251,117 @@ w = cos(angle/2)"))**
 
 **float density**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float drag**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float friction**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float elasticity**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float angDrag**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool timerPolite**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool timerActive**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool timerOneShot**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **int typeId**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[string](string "") typeName**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[Category](Category "") category**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool creaturePermission**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool mousable**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool carryable**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool portable**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool sufferGravity**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool invisible**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool immobile**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[GameObject](GameObject "")@ holding**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[GameObject](GameObject "")@ heldBy**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **int voice**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[Location](Location "Locations represent metaroom/position pairs.") transform**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool lockRotation**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float drawDistance**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float top**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float bottom**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float left**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float right**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float smell**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 

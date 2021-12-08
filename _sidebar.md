@@ -1,11 +1,11 @@
 ### Components
+[Biology](Biology)
+
+
 [CabinComponent](CabinComponent)
 
 
 [CameraComponent](CameraComponent)
-
-
-[Genome](Genome)
 
 
 [LightComponent](LightComponent)

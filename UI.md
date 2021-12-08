@@ -24,19 +24,19 @@
 
 **[GameObject](GameObject "")@ object**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[Components](Components "") partType**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool isInput**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool isPort**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 ## KeyEvent
 ### Properties
@@ -59,15 +59,15 @@
 
 **bool isPressed**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool isPressEvent**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **bool isReleaseEvent**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 ## MouseEvent
 ### Properties

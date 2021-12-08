@@ -158,27 +158,27 @@ Used to load a metaroom from a file.
 
 **[box2F](box2F "") boundingBox**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **int roomType**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") center**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float area**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") gravity**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **[Atmosphere](Atmosphere "")@ atmosphere**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 # Direction
 | Name | Value | Description |

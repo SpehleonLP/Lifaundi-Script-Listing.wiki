@@ -5,7 +5,7 @@ Locations represent metaroom/position pairs.
 
 
 
-**bool SameSection([Location](Location "Locations represent metaroom/position pairs."), [Location](Location "Locations represent metaroom/position pairs."))**
+**bool SameMetaroom([Location](Location "Locations represent metaroom/position pairs."), [Location](Location "Locations represent metaroom/position pairs."))**
 
 
 
@@ -92,5 +92,5 @@ Locations represent metaroom/position pairs.
 
 **[vec2](vec2 "Represents a 2D point/vector; an x,y pair.") position**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 

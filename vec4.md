@@ -152,33 +152,33 @@ Represents a 4D point/vector; an x,y,z,w set.
 
 **float x**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float y**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float z**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float w**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float r**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float g**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float b**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 
 **float a**
 
-
+The minimum (x) and maximum (y) intensity of the light during flashing.
 

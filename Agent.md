@@ -19,5 +19,23 @@
 
 **bool Remove()**
 
+---
+
+# Agent JSON
+
+### Overview
+
+Agents are JSON files with scripts, resources and other things referenced in them.  All these resources and the agents can be compiled into lf_obj files; these files may be marked as injector-only, or available for use by other agents. 
+
+### Markdown
+
+
+
+
+
+
+
+
+
 
 

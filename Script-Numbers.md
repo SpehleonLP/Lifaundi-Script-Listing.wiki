@@ -101,7 +101,7 @@ where the int is the specific script number called from, the @from may be a Game
 |		|	203	|		|
 |		|	204	|		|
 |		|		|		|
-|	EnteredTheNowhere = NAVIGATION_START	|	220	|	Called on *this* when teleported to an invalid metaroom or metaroom got deleted.	|
+|	EnteredTheNowhere	|	220	|	Called on *this* when teleported to an invalid metaroom or metaroom got deleted.	|
 |		|		|		|
 |		|		|		|
 |	ChemicalsInjected	|	240	|		|

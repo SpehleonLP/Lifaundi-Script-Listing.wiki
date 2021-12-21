@@ -80,7 +80,7 @@ where the int is the specific script number called from, the @from may be a Game
 |		|		|		|
 |	JOYPAD_INTERFACE	|	140	|	to be defined	|
 |		|		|		|
-|	ClickedBackground = POINTER_INTERFACE	|	180	|	sent to the object registered as the UI pointer object when background is clicked	|
+|	ClickedBackground	|	180	|	sent to the object registered as the UI pointer object when background is clicked	|
 |	ClickedObject	|	181	|	sent to the object registered as the UI pointer object when object is clicked	|
 |	HoverBegin	|	182	|	called on *this* when the mouse starts hovering over it p1 is the part number	|
 |	HoverEnd	|	183	|	called on *this* when the mouse stops hovering over it p1 is the part number	|
